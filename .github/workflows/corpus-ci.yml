@@ -1,0 +1,39 @@
+# CI of the fake project. Some jobs behave oddly on purpose, by head branch, so that
+# every CI state has a pull request to show it.
+name: corpus-ci
+on:
+  pull_request:
+    branches: ["corpus/**"]
+permissions:
+  contents: read
+jobs:
+  unit-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -m unittest discover -s services/ingest -p 'test_*.py' -v
+  docs-preview:
+    # Always skipped: listed by Perusal with state "none".
+    if: false
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo never
+  slow-integration:
+    if: github.head_ref == 'corpus/pr/ci-running'
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - run: sleep 2400
+  cancels-itself:
+    if: github.head_ref == 'corpus/pr/ci-canceled'
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ github.run_id }}
+          REPO: ${{ github.repository }}
+        run: |
+          gh run cancel "$RUN" --repo "$REPO"
+          sleep 300

@@ -1,0 +1,53 @@
+# A second reviewer (github-actions[bot]) for the corpus, and the only way to leave a
+# commit status pending forever.
+name: corpus-bot
+on:
+  pull_request:
+    types: [opened]
+    branches: ["corpus/**"]
+permissions:
+  contents: read
+  pull-requests: write
+  statuses: write
+jobs:
+  review:
+    if: github.head_ref == 'corpus/pr/threads'
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          PR: ${{ github.event.pull_request.number }}
+          SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          line=$(gh api "repos/$REPO/contents/services/ingest/rates.py?ref=$SHA" \
+            -H 'Accept: application/vnd.github.raw' | grep -n 'def surcharge' | cut -d: -f1)
+          cat > review.json <<JSON
+          {"commit_id": "$SHA", "event": "REQUEST_CHANGES",
+           "body": "Bot review: one change requested before this can merge.",
+           "comments": [{"path": "services/ingest/rates.py", "line": $line, "side": "RIGHT",
+             "body": "bot: \`surcharge\` accepts a negative weight. Please refuse it, as \`quote\` does."}]}
+          JSON
+          gh api "repos/$REPO/pulls/$PR/reviews" --input review.json
+  pending-status:
+    if: github.head_ref == 'corpus/pr/ci-pending'
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          gh api "repos/$REPO/statuses/$SHA" -f state=pending -f context=corpus/deploy-preview \
+            -f description='Waiting for a preview that never comes'
+  external-status:
+    if: github.head_ref == 'corpus/pr/small-fix'
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          gh api "repos/$REPO/statuses/$SHA" -f state=success -f context=corpus/license-check \
+            -f description='All files carry a fake license'
