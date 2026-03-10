@@ -1,0 +1,20 @@
+:root {
+  --ink: #102030;
+  --paper: #fdfcf8;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--paper);
+  font-family: system-ui, sans-serif;
+}
+
+main {
+  max-width: 32rem;
+  margin: 3rem auto;
+}
+
+button {
+  padding: 0.5rem 1rem;
+}
