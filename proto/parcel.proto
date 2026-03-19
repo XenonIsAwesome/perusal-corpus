@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+package lanternfish;
+
+message Parcel {
+  string id = 1;
+  string state = 2;
+  int64 updated_at = 3;
+}
