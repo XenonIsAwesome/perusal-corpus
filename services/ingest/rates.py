@@ -1,6 +1,6 @@
 """Delivery price estimates, in cents."""
 
-BASE = {"north": 400, "south": 520, "islands": 900}
+BASE = {"north": 450, "south": 520, "islands": 900}
 
 
 def quote(region, grams):
