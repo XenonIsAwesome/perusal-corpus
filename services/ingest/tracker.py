@@ -34,4 +34,4 @@ def normalise(raw):
 def is_stuck(scan, now, limit=72 * 3600):
     if scan.state == "delivered":
         return False
-    return now - scan.at > limit
+    return now - scan.at >= limit
