@@ -7,8 +7,13 @@ def quote(region, grams):
     if grams <= 0:
         raise ValueError("weight must be positive")
     price = BASE[region]
-    extra = max(0, grams - 1000)
-    return price + (extra + 499) // 500 * 80
+    return price + surcharge(grams)
+
+
+def surcharge(grams):
+    extra = grams - 1000
+    steps = (extra + 499) // 500
+    return steps * 80
 
 
 def cheapest(regions, grams):
