@@ -9,4 +9,7 @@ int check_digit(const std::string &digits);
 
 bool valid_label(const std::string &label);
 
+// Strips spaces a scanner may add.
+std::string squeeze(const std::string &label);
+
 }  // namespace lanternfish

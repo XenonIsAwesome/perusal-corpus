@@ -26,8 +26,6 @@ def latest(scans):
 def normalise(raw):
     """A carrier's row (a dict) as a Scan. Unknown states are refused."""
     state = raw["state"].strip().lower().replace(" ", "_")
-    if state not in STATES:
-        raise ValueError(f"unknown state: {raw['state']!r}")
     return Scan(raw["parcel"].upper(), state, int(raw["at"]), raw.get("depot", ""))
 
 

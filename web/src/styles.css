@@ -7,7 +7,6 @@ body {
   margin: 0;
   color: var(--ink);
   background: var(--paper);
-  font-family: system-ui, sans-serif;
 }
 
 main {
