@@ -1,0 +1,14 @@
+md record 1079 field 0 = 3237
+md record 1079 field 1 = 4316
+md record 1079 field 2 = 5395
+md record 1079 field 3 = 6474
+md record 1079 field 4 = 7553
+md record 1079 field 5 = 8632
+md record 1079 field 6 = 9711
+md record 1079 field 7 = 817
+md record 1079 field 8 = 1896
+md record 1079 field 9 = 2975
+md record 1079 field 10 = 4054
+md record 1079 field 11 = 5133
+md record 1079 field 12 = 6212
+md record 1079 field 13 = 7291

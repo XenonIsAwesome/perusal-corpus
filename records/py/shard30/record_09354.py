@@ -1,0 +1,9 @@
+py record 9354 field 0 = 8116
+py record 9354 field 1 = 7497
+py record 9354 field 2 = 6878
+py record 9354 field 3 = 6259
+py record 9354 field 4 = 5640
+py record 9354 field 5 = 5021
+py record 9354 field 6 = 4402
+py record 9354 field 7 = 3783
+py record 9354 field 8 = 3164

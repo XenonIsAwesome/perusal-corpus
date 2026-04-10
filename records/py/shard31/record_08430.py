@@ -1,0 +1,12 @@
+py record 8430 field 0 = 5344
+py record 8430 field 1 = 3801
+py record 8430 field 2 = 2258
+py record 8430 field 3 = 715
+py record 8430 field 4 = 9145
+py record 8430 field 5 = 7602
+py record 8430 field 6 = 6059
+py record 8430 field 7 = 4516
+py record 8430 field 8 = 2973
+py record 8430 field 9 = 1430
+py record 8430 field 10 = 9860
+py record 8430 field 11 = 8317

@@ -1,0 +1,12 @@
+py record 9294 field 0 = 7936
+py record 9294 field 1 = 7257
+py record 9294 field 2 = 6578
+py record 9294 field 3 = 5899
+py record 9294 field 4 = 5220
+py record 9294 field 5 = 4541
+py record 9294 field 6 = 3862
+py record 9294 field 7 = 3183
+py record 9294 field 8 = 2504
+py record 9294 field 9 = 1825
+py record 9294 field 10 = 1146
+py record 9294 field 11 = 467

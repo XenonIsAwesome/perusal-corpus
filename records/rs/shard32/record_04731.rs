@@ -1,0 +1,12 @@
+rs record 4731 field 0 = 4220
+rs record 4731 field 1 = 8951
+rs record 4731 field 2 = 3709
+rs record 4731 field 3 = 8440
+rs record 4731 field 4 = 3198
+rs record 4731 field 5 = 7929
+rs record 4731 field 6 = 2687
+rs record 4731 field 7 = 7418
+rs record 4731 field 8 = 2176
+rs record 4731 field 9 = 6907
+rs record 4731 field 10 = 1665
+rs record 4731 field 11 = 6396

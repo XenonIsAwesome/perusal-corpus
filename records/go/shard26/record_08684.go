@@ -1,0 +1,14 @@
+go record 8684 field 0 = 6106
+go record 8684 field 1 = 4817
+go record 8684 field 2 = 3528
+go record 8684 field 3 = 2239
+go record 8684 field 4 = 950
+go record 8684 field 5 = 9634
+go record 8684 field 6 = 8345
+go record 8684 field 7 = 7056
+go record 8684 field 8 = 5767
+go record 8684 field 9 = 4478
+go record 8684 field 10 = 3189
+go record 8684 field 11 = 1900
+go record 8684 field 12 = 611
+go record 8684 field 13 = 9295

@@ -1,0 +1,12 @@
+py record 8952 field 0 = 6910
+py record 8952 field 1 = 5889
+py record 8952 field 2 = 4868
+py record 8952 field 3 = 3847
+py record 8952 field 4 = 2826
+py record 8952 field 5 = 1805
+py record 8952 field 6 = 784
+py record 8952 field 7 = 9736
+py record 8952 field 8 = 8715
+py record 8952 field 9 = 7694
+py record 8952 field 10 = 6673
+py record 8952 field 11 = 5652

@@ -1,0 +1,12 @@
+rs record 9177 field 0 = 7585
+rs record 9177 field 1 = 6789
+rs record 9177 field 2 = 5993
+rs record 9177 field 3 = 5197
+rs record 9177 field 4 = 4401
+rs record 9177 field 5 = 3605
+rs record 9177 field 6 = 2809
+rs record 9177 field 7 = 2013
+rs record 9177 field 8 = 1217
+rs record 9177 field 9 = 421
+rs record 9177 field 10 = 9598
+rs record 9177 field 11 = 8802

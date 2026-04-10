@@ -1,0 +1,13 @@
+ts record 9349 field 0 = 8101
+ts record 9349 field 1 = 7477
+ts record 9349 field 2 = 6853
+ts record 9349 field 3 = 6229
+ts record 9349 field 4 = 5605
+ts record 9349 field 5 = 4981
+ts record 9349 field 6 = 4357
+ts record 9349 field 7 = 3733
+ts record 9349 field 8 = 3109
+ts record 9349 field 9 = 2485
+ts record 9349 field 10 = 1861
+ts record 9349 field 11 = 1237
+ts record 9349 field 12 = 613

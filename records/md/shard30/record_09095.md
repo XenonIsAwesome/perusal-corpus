@@ -1,0 +1,11 @@
+md record 9095 field 0 = 7339
+md record 9095 field 1 = 6461
+md record 9095 field 2 = 5583
+md record 9095 field 3 = 4705
+md record 9095 field 4 = 3827
+md record 9095 field 5 = 2949
+md record 9095 field 6 = 2071
+md record 9095 field 7 = 1193
+md record 9095 field 8 = 315
+md record 9095 field 9 = 9410
+md record 9095 field 10 = 8532

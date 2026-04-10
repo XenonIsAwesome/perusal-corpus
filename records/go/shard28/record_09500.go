@@ -1,0 +1,11 @@
+go record 9500 field 0 = 8554
+go record 9500 field 1 = 8081
+go record 9500 field 2 = 7608
+go record 9500 field 3 = 7135
+go record 9500 field 4 = 6662
+go record 9500 field 5 = 6189
+go record 9500 field 6 = 5716
+go record 9500 field 7 = 5243
+go record 9500 field 8 = 4770
+go record 9500 field 9 = 4297
+go record 9500 field 10 = 3824

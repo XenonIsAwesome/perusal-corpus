@@ -1,0 +1,9 @@
+py record 8490 field 0 = 5524
+py record 8490 field 1 = 4041
+py record 8490 field 2 = 2558
+py record 8490 field 3 = 1075
+py record 8490 field 4 = 9565
+py record 8490 field 5 = 8082
+py record 8490 field 6 = 6599
+py record 8490 field 7 = 5116
+py record 8490 field 8 = 3633

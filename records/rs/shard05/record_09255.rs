@@ -1,0 +1,9 @@
+rs record 9255 field 0 = 7819
+rs record 9255 field 1 = 7101
+rs record 9255 field 2 = 6383
+rs record 9255 field 3 = 5665
+rs record 9255 field 4 = 4947
+rs record 9255 field 5 = 4229
+rs record 9255 field 6 = 3511
+rs record 9255 field 7 = 2793
+rs record 9255 field 8 = 2075

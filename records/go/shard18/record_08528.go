@@ -1,0 +1,11 @@
+go record 8528 field 0 = 5638
+go record 8528 field 1 = 4193
+go record 8528 field 2 = 2748
+go record 8528 field 3 = 1303
+go record 8528 field 4 = 9831
+go record 8528 field 5 = 8386
+go record 8528 field 6 = 6941
+go record 8528 field 7 = 5496
+go record 8528 field 8 = 4051
+go record 8528 field 9 = 2606
+go record 8528 field 10 = 1161

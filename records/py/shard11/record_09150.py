@@ -1,0 +1,12 @@
+py record 9150 field 0 = 7504
+py record 9150 field 1 = 6681
+py record 9150 field 2 = 5858
+py record 9150 field 3 = 5035
+py record 9150 field 4 = 4212
+py record 9150 field 5 = 3389
+py record 9150 field 6 = 2566
+py record 9150 field 7 = 1743
+py record 9150 field 8 = 920
+py record 9150 field 9 = 97
+py record 9150 field 10 = 9247
+py record 9150 field 11 = 8424

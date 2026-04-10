@@ -1,0 +1,12 @@
+py record 8664 field 0 = 6046
+py record 8664 field 1 = 4737
+py record 8664 field 2 = 3428
+py record 8664 field 3 = 2119
+py record 8664 field 4 = 810
+py record 8664 field 5 = 9474
+py record 8664 field 6 = 8165
+py record 8664 field 7 = 6856
+py record 8664 field 8 = 5547
+py record 8664 field 9 = 4238
+py record 8664 field 10 = 2929
+py record 8664 field 11 = 1620

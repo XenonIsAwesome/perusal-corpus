@@ -1,0 +1,10 @@
+ts record 3901 field 0 = 1730
+ts record 3901 field 1 = 5631
+ts record 3901 field 2 = 9532
+ts record 3901 field 3 = 3460
+ts record 3901 field 4 = 7361
+ts record 3901 field 5 = 1289
+ts record 3901 field 6 = 5190
+ts record 3901 field 7 = 9091
+ts record 3901 field 8 = 3019
+ts record 3901 field 9 = 6920

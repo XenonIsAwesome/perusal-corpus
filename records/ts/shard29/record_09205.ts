@@ -1,0 +1,13 @@
+ts record 9205 field 0 = 7669
+ts record 9205 field 1 = 6901
+ts record 9205 field 2 = 6133
+ts record 9205 field 3 = 5365
+ts record 9205 field 4 = 4597
+ts record 9205 field 5 = 3829
+ts record 9205 field 6 = 3061
+ts record 9205 field 7 = 2293
+ts record 9205 field 8 = 1525
+ts record 9205 field 9 = 757
+ts record 9205 field 10 = 9962
+ts record 9205 field 11 = 9194
+ts record 9205 field 12 = 8426

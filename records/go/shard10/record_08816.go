@@ -1,0 +1,11 @@
+go record 8816 field 0 = 6502
+go record 8816 field 1 = 5345
+go record 8816 field 2 = 4188
+go record 8816 field 3 = 3031
+go record 8816 field 4 = 1874
+go record 8816 field 5 = 717
+go record 8816 field 6 = 9533
+go record 8816 field 7 = 8376
+go record 8816 field 8 = 7219
+go record 8816 field 9 = 6062
+go record 8816 field 10 = 4905

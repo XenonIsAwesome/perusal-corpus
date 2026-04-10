@@ -1,0 +1,11 @@
+go record 8564 field 0 = 5746
+go record 8564 field 1 = 4337
+go record 8564 field 2 = 2928
+go record 8564 field 3 = 1519
+go record 8564 field 4 = 110
+go record 8564 field 5 = 8674
+go record 8564 field 6 = 7265
+go record 8564 field 7 = 5856
+go record 8564 field 8 = 4447
+go record 8564 field 9 = 3038
+go record 8564 field 10 = 1629

@@ -1,0 +1,14 @@
+go record 8792 field 0 = 6430
+go record 8792 field 1 = 5249
+go record 8792 field 2 = 4068
+go record 8792 field 3 = 2887
+go record 8792 field 4 = 1706
+go record 8792 field 5 = 525
+go record 8792 field 6 = 9317
+go record 8792 field 7 = 8136
+go record 8792 field 8 = 6955
+go record 8792 field 9 = 5774
+go record 8792 field 10 = 4593
+go record 8792 field 11 = 3412
+go record 8792 field 12 = 2231
+go record 8792 field 13 = 1050

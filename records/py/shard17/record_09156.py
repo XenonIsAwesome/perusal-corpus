@@ -1,0 +1,9 @@
+py record 9156 field 0 = 7522
+py record 9156 field 1 = 6705
+py record 9156 field 2 = 5888
+py record 9156 field 3 = 5071
+py record 9156 field 4 = 4254
+py record 9156 field 5 = 3437
+py record 9156 field 6 = 2620
+py record 9156 field 7 = 1803
+py record 9156 field 8 = 986

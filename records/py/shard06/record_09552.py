@@ -1,0 +1,9 @@
+py record 9552 field 0 = 8710
+py record 9552 field 1 = 8289
+py record 9552 field 2 = 7868
+py record 9552 field 3 = 7447
+py record 9552 field 4 = 7026
+py record 9552 field 5 = 6605
+py record 9552 field 6 = 6184
+py record 9552 field 7 = 5763
+py record 9552 field 8 = 5342

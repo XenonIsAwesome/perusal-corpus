@@ -1,0 +1,12 @@
+py record 9222 field 0 = 7720
+py record 9222 field 1 = 6969
+py record 9222 field 2 = 6218
+py record 9222 field 3 = 5467
+py record 9222 field 4 = 4716
+py record 9222 field 5 = 3965
+py record 9222 field 6 = 3214
+py record 9222 field 7 = 2463
+py record 9222 field 8 = 1712
+py record 9222 field 9 = 961
+py record 9222 field 10 = 210
+py record 9222 field 11 = 9432

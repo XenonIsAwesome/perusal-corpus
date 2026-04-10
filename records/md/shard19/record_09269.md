@@ -1,0 +1,14 @@
+md record 9269 field 0 = 7861
+md record 9269 field 1 = 7157
+md record 9269 field 2 = 6453
+md record 9269 field 3 = 5749
+md record 9269 field 4 = 5045
+md record 9269 field 5 = 4341
+md record 9269 field 6 = 3637
+md record 9269 field 7 = 2933
+md record 9269 field 8 = 2229
+md record 9269 field 9 = 1525
+md record 9269 field 10 = 821
+md record 9269 field 11 = 117
+md record 9269 field 12 = 9386
+md record 9269 field 13 = 8682

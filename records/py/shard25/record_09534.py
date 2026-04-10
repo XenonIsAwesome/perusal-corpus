@@ -1,0 +1,9 @@
+py record 9534 field 0 = 8656
+py record 9534 field 1 = 8217
+py record 9534 field 2 = 7778
+py record 9534 field 3 = 7339
+py record 9534 field 4 = 6900
+py record 9534 field 5 = 6461
+py record 9534 field 6 = 6022
+py record 9534 field 7 = 5583
+py record 9534 field 8 = 5144

@@ -1,0 +1,9 @@
+py record 8940 field 0 = 6874
+py record 8940 field 1 = 5841
+py record 8940 field 2 = 4808
+py record 8940 field 3 = 3775
+py record 8940 field 4 = 2742
+py record 8940 field 5 = 1709
+py record 8940 field 6 = 676
+py record 8940 field 7 = 9616
+py record 8940 field 8 = 8583

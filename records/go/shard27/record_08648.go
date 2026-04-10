@@ -1,0 +1,14 @@
+go record 8648 field 0 = 5998
+go record 8648 field 1 = 4673
+go record 8648 field 2 = 3348
+go record 8648 field 3 = 2023
+go record 8648 field 4 = 698
+go record 8648 field 5 = 9346
+go record 8648 field 6 = 8021
+go record 8648 field 7 = 6696
+go record 8648 field 8 = 5371
+go record 8648 field 9 = 4046
+go record 8648 field 10 = 2721
+go record 8648 field 11 = 1396
+go record 8648 field 12 = 71
+go record 8648 field 13 = 8719

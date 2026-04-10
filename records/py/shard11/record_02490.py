@@ -1,0 +1,12 @@
+py record 2490 field 0 = 7470
+py record 2490 field 1 = 9960
+py record 2490 field 2 = 2477
+py record 2490 field 3 = 4967
+py record 2490 field 4 = 7457
+py record 2490 field 5 = 9947
+py record 2490 field 6 = 2464
+py record 2490 field 7 = 4954
+py record 2490 field 8 = 7444
+py record 2490 field 9 = 9934
+py record 2490 field 10 = 2451
+py record 2490 field 11 = 4941

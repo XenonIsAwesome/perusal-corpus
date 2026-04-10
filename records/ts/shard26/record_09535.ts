@@ -1,0 +1,10 @@
+ts record 9535 field 0 = 8659
+ts record 9535 field 1 = 8221
+ts record 9535 field 2 = 7783
+ts record 9535 field 3 = 7345
+ts record 9535 field 4 = 6907
+ts record 9535 field 5 = 6469
+ts record 9535 field 6 = 6031
+ts record 9535 field 7 = 5593
+ts record 9535 field 8 = 5155
+ts record 9535 field 9 = 4717

@@ -1,0 +1,12 @@
+rs record 9519 field 0 = 8611
+rs record 9519 field 1 = 8157
+rs record 9519 field 2 = 7703
+rs record 9519 field 3 = 7249
+rs record 9519 field 4 = 6795
+rs record 9519 field 5 = 6341
+rs record 9519 field 6 = 5887
+rs record 9519 field 7 = 5433
+rs record 9519 field 8 = 4979
+rs record 9519 field 9 = 4525
+rs record 9519 field 10 = 4071
+rs record 9519 field 11 = 3617

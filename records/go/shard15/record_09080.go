@@ -1,0 +1,14 @@
+go record 9080 field 0 = 7294
+go record 9080 field 1 = 6401
+go record 9080 field 2 = 5508
+go record 9080 field 3 = 4615
+go record 9080 field 4 = 3722
+go record 9080 field 5 = 2829
+go record 9080 field 6 = 1936
+go record 9080 field 7 = 1043
+go record 9080 field 8 = 150
+go record 9080 field 9 = 9230
+go record 9080 field 10 = 8337
+go record 9080 field 11 = 7444
+go record 9080 field 12 = 6551
+go record 9080 field 13 = 5658

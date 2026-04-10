@@ -1,0 +1,10 @@
+ts record 9445 field 0 = 8389
+ts record 9445 field 1 = 7861
+ts record 9445 field 2 = 7333
+ts record 9445 field 3 = 6805
+ts record 9445 field 4 = 6277
+ts record 9445 field 5 = 5749
+ts record 9445 field 6 = 5221
+ts record 9445 field 7 = 4693
+ts record 9445 field 8 = 4165
+ts record 9445 field 9 = 3637

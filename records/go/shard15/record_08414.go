@@ -1,0 +1,14 @@
+go record 8414 field 0 = 5296
+go record 8414 field 1 = 3737
+go record 8414 field 2 = 2178
+go record 8414 field 3 = 619
+go record 8414 field 4 = 9033
+go record 8414 field 5 = 7474
+go record 8414 field 6 = 5915
+go record 8414 field 7 = 4356
+go record 8414 field 8 = 2797
+go record 8414 field 9 = 1238
+go record 8414 field 10 = 9652
+go record 8414 field 11 = 8093
+go record 8414 field 12 = 6534
+go record 8414 field 13 = 4975

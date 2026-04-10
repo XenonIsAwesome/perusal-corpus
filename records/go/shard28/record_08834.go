@@ -1,0 +1,11 @@
+go record 8834 field 0 = 6556
+go record 8834 field 1 = 5417
+go record 8834 field 2 = 4278
+go record 8834 field 3 = 3139
+go record 8834 field 4 = 2000
+go record 8834 field 5 = 861
+go record 8834 field 6 = 9695
+go record 8834 field 7 = 8556
+go record 8834 field 8 = 7417
+go record 8834 field 9 = 6278
+go record 8834 field 10 = 5139

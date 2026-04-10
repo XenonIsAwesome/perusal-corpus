@@ -1,0 +1,11 @@
+go record 8996 field 0 = 7042
+go record 8996 field 1 = 6065
+go record 8996 field 2 = 5088
+go record 8996 field 3 = 4111
+go record 8996 field 4 = 3134
+go record 8996 field 5 = 2157
+go record 8996 field 6 = 1180
+go record 8996 field 7 = 203
+go record 8996 field 8 = 9199
+go record 8996 field 9 = 8222
+go record 8996 field 10 = 7245

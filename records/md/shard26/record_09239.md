@@ -1,0 +1,11 @@
+md record 9239 field 0 = 7771
+md record 9239 field 1 = 7037
+md record 9239 field 2 = 6303
+md record 9239 field 3 = 5569
+md record 9239 field 4 = 4835
+md record 9239 field 5 = 4101
+md record 9239 field 6 = 3367
+md record 9239 field 7 = 2633
+md record 9239 field 8 = 1899
+md record 9239 field 9 = 1165
+md record 9239 field 10 = 431

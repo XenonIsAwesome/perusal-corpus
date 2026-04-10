@@ -1,0 +1,11 @@
+go record 8780 field 0 = 6394
+go record 8780 field 1 = 5201
+go record 8780 field 2 = 4008
+go record 8780 field 3 = 2815
+go record 8780 field 4 = 1622
+go record 8780 field 5 = 429
+go record 8780 field 6 = 9209
+go record 8780 field 7 = 8016
+go record 8780 field 8 = 6823
+go record 8780 field 9 = 5630
+go record 8780 field 10 = 4437

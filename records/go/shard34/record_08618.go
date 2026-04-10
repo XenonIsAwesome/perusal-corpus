@@ -1,0 +1,11 @@
+go record 8618 field 0 = 5908
+go record 8618 field 1 = 4553
+go record 8618 field 2 = 3198
+go record 8618 field 3 = 1843
+go record 8618 field 4 = 488
+go record 8618 field 5 = 9106
+go record 8618 field 6 = 7751
+go record 8618 field 7 = 6396
+go record 8618 field 8 = 5041
+go record 8618 field 9 = 3686
+go record 8618 field 10 = 2331

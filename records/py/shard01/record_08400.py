@@ -1,0 +1,9 @@
+py record 8400 field 0 = 5254
+py record 8400 field 1 = 3681
+py record 8400 field 2 = 2108
+py record 8400 field 3 = 535
+py record 8400 field 4 = 8935
+py record 8400 field 5 = 7362
+py record 8400 field 6 = 5789
+py record 8400 field 7 = 4216
+py record 8400 field 8 = 2643

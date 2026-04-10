@@ -1,0 +1,14 @@
+go record 9584 field 0 = 8806
+go record 9584 field 1 = 8417
+go record 9584 field 2 = 8028
+go record 9584 field 3 = 7639
+go record 9584 field 4 = 7250
+go record 9584 field 5 = 6861
+go record 9584 field 6 = 6472
+go record 9584 field 7 = 6083
+go record 9584 field 8 = 5694
+go record 9584 field 9 = 5305
+go record 9584 field 10 = 4916
+go record 9584 field 11 = 4527
+go record 9584 field 12 = 4138
+go record 9584 field 13 = 3749

@@ -1,0 +1,11 @@
+go record 8744 field 0 = 6286
+go record 8744 field 1 = 5057
+go record 8744 field 2 = 3828
+go record 8744 field 3 = 2599
+go record 8744 field 4 = 1370
+go record 8744 field 5 = 141
+go record 8744 field 6 = 8885
+go record 8744 field 7 = 7656
+go record 8744 field 8 = 6427
+go record 8744 field 9 = 5198
+go record 8744 field 10 = 3969

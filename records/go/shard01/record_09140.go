@@ -1,0 +1,11 @@
+go record 9140 field 0 = 7474
+go record 9140 field 1 = 6641
+go record 9140 field 2 = 5808
+go record 9140 field 3 = 4975
+go record 9140 field 4 = 4142
+go record 9140 field 5 = 3309
+go record 9140 field 6 = 2476
+go record 9140 field 7 = 1643
+go record 9140 field 8 = 810
+go record 9140 field 9 = 9950
+go record 9140 field 10 = 9117

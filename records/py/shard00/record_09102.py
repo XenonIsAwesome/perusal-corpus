@@ -1,0 +1,9 @@
+py record 9102 field 0 = 7360
+py record 9102 field 1 = 6489
+py record 9102 field 2 = 5618
+py record 9102 field 3 = 4747
+py record 9102 field 4 = 3876
+py record 9102 field 5 = 3005
+py record 9102 field 6 = 2134
+py record 9102 field 7 = 1263
+py record 9102 field 8 = 392

@@ -1,0 +1,12 @@
+py record 8520 field 0 = 5614
+py record 8520 field 1 = 4161
+py record 8520 field 2 = 2708
+py record 8520 field 3 = 1255
+py record 8520 field 4 = 9775
+py record 8520 field 5 = 8322
+py record 8520 field 6 = 6869
+py record 8520 field 7 = 5416
+py record 8520 field 8 = 3963
+py record 8520 field 9 = 2510
+py record 8520 field 10 = 1057
+py record 8520 field 11 = 9577

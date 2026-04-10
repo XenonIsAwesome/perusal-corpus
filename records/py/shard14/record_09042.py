@@ -1,0 +1,12 @@
+py record 9042 field 0 = 7180
+py record 9042 field 1 = 6249
+py record 9042 field 2 = 5318
+py record 9042 field 3 = 4387
+py record 9042 field 4 = 3456
+py record 9042 field 5 = 2525
+py record 9042 field 6 = 1594
+py record 9042 field 7 = 663
+py record 9042 field 8 = 9705
+py record 9042 field 9 = 8774
+py record 9042 field 10 = 7843
+py record 9042 field 11 = 6912

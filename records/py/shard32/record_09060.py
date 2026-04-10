@@ -1,0 +1,12 @@
+py record 9060 field 0 = 7234
+py record 9060 field 1 = 6321
+py record 9060 field 2 = 5408
+py record 9060 field 3 = 4495
+py record 9060 field 4 = 3582
+py record 9060 field 5 = 2669
+py record 9060 field 6 = 1756
+py record 9060 field 7 = 843
+py record 9060 field 8 = 9903
+py record 9060 field 9 = 8990
+py record 9060 field 10 = 8077
+py record 9060 field 11 = 7164

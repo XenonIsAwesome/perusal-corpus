@@ -1,0 +1,9 @@
+py record 8886 field 0 = 6712
+py record 8886 field 1 = 5625
+py record 8886 field 2 = 4538
+py record 8886 field 3 = 3451
+py record 8886 field 4 = 2364
+py record 8886 field 5 = 1277
+py record 8886 field 6 = 190
+py record 8886 field 7 = 9076
+py record 8886 field 8 = 7989

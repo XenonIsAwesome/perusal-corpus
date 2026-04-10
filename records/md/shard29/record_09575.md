@@ -1,0 +1,14 @@
+md record 9575 field 0 = 8779
+md record 9575 field 1 = 8381
+md record 9575 field 2 = 7983
+md record 9575 field 3 = 7585
+md record 9575 field 4 = 7187
+md record 9575 field 5 = 6789
+md record 9575 field 6 = 6391
+md record 9575 field 7 = 5993
+md record 9575 field 8 = 5595
+md record 9575 field 9 = 5197
+md record 9575 field 10 = 4799
+md record 9575 field 11 = 4401
+md record 9575 field 12 = 4003
+md record 9575 field 13 = 3605

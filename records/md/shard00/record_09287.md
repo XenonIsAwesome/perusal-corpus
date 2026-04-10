@@ -1,0 +1,14 @@
+md record 9287 field 0 = 7915
+md record 9287 field 1 = 7229
+md record 9287 field 2 = 6543
+md record 9287 field 3 = 5857
+md record 9287 field 4 = 5171
+md record 9287 field 5 = 4485
+md record 9287 field 6 = 3799
+md record 9287 field 7 = 3113
+md record 9287 field 8 = 2427
+md record 9287 field 9 = 1741
+md record 9287 field 10 = 1055
+md record 9287 field 11 = 369
+md record 9287 field 12 = 9656
+md record 9287 field 13 = 8970

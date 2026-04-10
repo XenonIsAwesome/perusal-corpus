@@ -1,0 +1,12 @@
+py record 5478 field 0 = 6461
+py record 5478 field 1 = 1966
+py record 5478 field 2 = 7444
+py record 5478 field 3 = 2949
+py record 5478 field 4 = 8427
+py record 5478 field 5 = 3932
+py record 5478 field 6 = 9410
+py record 5478 field 7 = 4915
+py record 5478 field 8 = 420
+py record 5478 field 9 = 5898
+py record 5478 field 10 = 1403
+py record 5478 field 11 = 6881

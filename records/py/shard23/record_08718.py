@@ -1,0 +1,12 @@
+py record 8718 field 0 = 6208
+py record 8718 field 1 = 4953
+py record 8718 field 2 = 3698
+py record 8718 field 3 = 2443
+py record 8718 field 4 = 1188
+py record 8718 field 5 = 9906
+py record 8718 field 6 = 8651
+py record 8718 field 7 = 7396
+py record 8718 field 8 = 6141
+py record 8718 field 9 = 4886
+py record 8718 field 10 = 3631
+py record 8718 field 11 = 2376

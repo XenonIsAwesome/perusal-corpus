@@ -1,0 +1,11 @@
+go record 9446 field 0 = 8392
+go record 9446 field 1 = 7865
+go record 9446 field 2 = 7338
+go record 9446 field 3 = 6811
+go record 9446 field 4 = 6284
+go record 9446 field 5 = 5757
+go record 9446 field 6 = 5230
+go record 9446 field 7 = 4703
+go record 9446 field 8 = 4176
+go record 9446 field 9 = 3649
+go record 9446 field 10 = 3122

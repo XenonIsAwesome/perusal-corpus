@@ -1,0 +1,14 @@
+go record 6308 field 0 = 8951
+go record 6308 field 1 = 5286
+go record 6308 field 2 = 1621
+go record 6308 field 3 = 7929
+go record 6308 field 4 = 4264
+go record 6308 field 5 = 599
+go record 6308 field 6 = 6907
+go record 6308 field 7 = 3242
+go record 6308 field 8 = 9550
+go record 6308 field 9 = 5885
+go record 6308 field 10 = 2220
+go record 6308 field 11 = 8528
+go record 6308 field 12 = 4863
+go record 6308 field 13 = 1198

@@ -1,0 +1,11 @@
+md record 9005 field 0 = 7069
+md record 9005 field 1 = 6101
+md record 9005 field 2 = 5133
+md record 9005 field 3 = 4165
+md record 9005 field 4 = 3197
+md record 9005 field 5 = 2229
+md record 9005 field 6 = 1261
+md record 9005 field 7 = 293
+md record 9005 field 8 = 9298
+md record 9005 field 9 = 8330
+md record 9005 field 10 = 7362

@@ -1,0 +1,9 @@
+rs record 9147 field 0 = 7495
+rs record 9147 field 1 = 6669
+rs record 9147 field 2 = 5843
+rs record 9147 field 3 = 5017
+rs record 9147 field 4 = 4191
+rs record 9147 field 5 = 3365
+rs record 9147 field 6 = 2539
+rs record 9147 field 7 = 1713
+rs record 9147 field 8 = 887

@@ -1,0 +1,14 @@
+go record 9440 field 0 = 8374
+go record 9440 field 1 = 7841
+go record 9440 field 2 = 7308
+go record 9440 field 3 = 6775
+go record 9440 field 4 = 6242
+go record 9440 field 5 = 5709
+go record 9440 field 6 = 5176
+go record 9440 field 7 = 4643
+go record 9440 field 8 = 4110
+go record 9440 field 9 = 3577
+go record 9440 field 10 = 3044
+go record 9440 field 11 = 2511
+go record 9440 field 12 = 1978
+go record 9440 field 13 = 1445

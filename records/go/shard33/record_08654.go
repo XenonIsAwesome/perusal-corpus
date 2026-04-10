@@ -1,0 +1,11 @@
+go record 8654 field 0 = 6016
+go record 8654 field 1 = 4697
+go record 8654 field 2 = 3378
+go record 8654 field 3 = 2059
+go record 8654 field 4 = 740
+go record 8654 field 5 = 9394
+go record 8654 field 6 = 8075
+go record 8654 field 7 = 6756
+go record 8654 field 8 = 5437
+go record 8654 field 9 = 4118
+go record 8654 field 10 = 2799

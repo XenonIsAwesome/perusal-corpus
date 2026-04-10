@@ -1,0 +1,12 @@
+py record 8628 field 0 = 5938
+py record 8628 field 1 = 4593
+py record 8628 field 2 = 3248
+py record 8628 field 3 = 1903
+py record 8628 field 4 = 558
+py record 8628 field 5 = 9186
+py record 8628 field 6 = 7841
+py record 8628 field 7 = 6496
+py record 8628 field 8 = 5151
+py record 8628 field 9 = 3806
+py record 8628 field 10 = 2461
+py record 8628 field 11 = 1116

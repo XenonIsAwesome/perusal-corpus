@@ -1,0 +1,11 @@
+go record 1328 field 0 = 3984
+go record 1328 field 1 = 5312
+go record 1328 field 2 = 6640
+go record 1328 field 3 = 7968
+go record 1328 field 4 = 9296
+go record 1328 field 5 = 651
+go record 1328 field 6 = 1979
+go record 1328 field 7 = 3307
+go record 1328 field 8 = 4635
+go record 1328 field 9 = 5963
+go record 1328 field 10 = 7291

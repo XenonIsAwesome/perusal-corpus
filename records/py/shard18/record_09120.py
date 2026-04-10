@@ -1,0 +1,9 @@
+py record 9120 field 0 = 7414
+py record 9120 field 1 = 6561
+py record 9120 field 2 = 5708
+py record 9120 field 3 = 4855
+py record 9120 field 4 = 4002
+py record 9120 field 5 = 3149
+py record 9120 field 6 = 2296
+py record 9120 field 7 = 1443
+py record 9120 field 8 = 590

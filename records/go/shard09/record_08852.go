@@ -1,0 +1,11 @@
+go record 8852 field 0 = 6610
+go record 8852 field 1 = 5489
+go record 8852 field 2 = 4368
+go record 8852 field 3 = 3247
+go record 8852 field 4 = 2126
+go record 8852 field 5 = 1005
+go record 8852 field 6 = 9857
+go record 8852 field 7 = 8736
+go record 8852 field 8 = 7615
+go record 8852 field 9 = 6494
+go record 8852 field 10 = 5373

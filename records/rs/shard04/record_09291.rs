@@ -1,0 +1,9 @@
+rs record 9291 field 0 = 7927
+rs record 9291 field 1 = 7245
+rs record 9291 field 2 = 6563
+rs record 9291 field 3 = 5881
+rs record 9291 field 4 = 5199
+rs record 9291 field 5 = 4517
+rs record 9291 field 6 = 3835
+rs record 9291 field 7 = 3153
+rs record 9291 field 8 = 2471

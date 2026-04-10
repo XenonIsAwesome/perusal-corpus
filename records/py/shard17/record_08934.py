@@ -1,0 +1,12 @@
+py record 8934 field 0 = 6856
+py record 8934 field 1 = 5817
+py record 8934 field 2 = 4778
+py record 8934 field 3 = 3739
+py record 8934 field 4 = 2700
+py record 8934 field 5 = 1661
+py record 8934 field 6 = 622
+py record 8934 field 7 = 9556
+py record 8934 field 8 = 8517
+py record 8934 field 9 = 7478
+py record 8934 field 10 = 6439
+py record 8934 field 11 = 5400

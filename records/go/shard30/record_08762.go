@@ -1,0 +1,11 @@
+go record 8762 field 0 = 6340
+go record 8762 field 1 = 5129
+go record 8762 field 2 = 3918
+go record 8762 field 3 = 2707
+go record 8762 field 4 = 1496
+go record 8762 field 5 = 285
+go record 8762 field 6 = 9047
+go record 8762 field 7 = 7836
+go record 8762 field 8 = 6625
+go record 8762 field 9 = 5414
+go record 8762 field 10 = 4203

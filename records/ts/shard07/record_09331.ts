@@ -1,0 +1,13 @@
+ts record 9331 field 0 = 8047
+ts record 9331 field 1 = 7405
+ts record 9331 field 2 = 6763
+ts record 9331 field 3 = 6121
+ts record 9331 field 4 = 5479
+ts record 9331 field 5 = 4837
+ts record 9331 field 6 = 4195
+ts record 9331 field 7 = 3553
+ts record 9331 field 8 = 2911
+ts record 9331 field 9 = 2269
+ts record 9331 field 10 = 1627
+ts record 9331 field 11 = 985
+ts record 9331 field 12 = 343

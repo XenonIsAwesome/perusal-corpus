@@ -1,0 +1,10 @@
+ts record 9265 field 0 = 7849
+ts record 9265 field 1 = 7141
+ts record 9265 field 2 = 6433
+ts record 9265 field 3 = 5725
+ts record 9265 field 4 = 5017
+ts record 9265 field 5 = 4309
+ts record 9265 field 6 = 3601
+ts record 9265 field 7 = 2893
+ts record 9265 field 8 = 2185
+ts record 9265 field 9 = 1477

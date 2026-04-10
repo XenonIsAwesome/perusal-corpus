@@ -1,0 +1,9 @@
+py record 8580 field 0 = 5794
+py record 8580 field 1 = 4401
+py record 8580 field 2 = 3008
+py record 8580 field 3 = 1615
+py record 8580 field 4 = 222
+py record 8580 field 5 = 8802
+py record 8580 field 6 = 7409
+py record 8580 field 7 = 6016
+py record 8580 field 8 = 4623

@@ -1,0 +1,14 @@
+go record 8972 field 0 = 6970
+go record 8972 field 1 = 5969
+go record 8972 field 2 = 4968
+go record 8972 field 3 = 3967
+go record 8972 field 4 = 2966
+go record 8972 field 5 = 1965
+go record 8972 field 6 = 964
+go record 8972 field 7 = 9936
+go record 8972 field 8 = 8935
+go record 8972 field 9 = 7934
+go record 8972 field 10 = 6933
+go record 8972 field 11 = 5932
+go record 8972 field 12 = 4931
+go record 8972 field 13 = 3930

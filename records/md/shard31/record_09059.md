@@ -1,0 +1,11 @@
+md record 9059 field 0 = 7231
+md record 9059 field 1 = 6317
+md record 9059 field 2 = 5403
+md record 9059 field 3 = 4489
+md record 9059 field 4 = 3575
+md record 9059 field 5 = 2661
+md record 9059 field 6 = 1747
+md record 9059 field 7 = 833
+md record 9059 field 8 = 9892
+md record 9059 field 9 = 8978
+md record 9059 field 10 = 8064

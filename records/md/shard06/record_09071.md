@@ -1,0 +1,14 @@
+md record 9071 field 0 = 7267
+md record 9071 field 1 = 6365
+md record 9071 field 2 = 5463
+md record 9071 field 3 = 4561
+md record 9071 field 4 = 3659
+md record 9071 field 5 = 2757
+md record 9071 field 6 = 1855
+md record 9071 field 7 = 953
+md record 9071 field 8 = 51
+md record 9071 field 9 = 9122
+md record 9071 field 10 = 8220
+md record 9071 field 11 = 7318
+md record 9071 field 12 = 6416
+md record 9071 field 13 = 5514

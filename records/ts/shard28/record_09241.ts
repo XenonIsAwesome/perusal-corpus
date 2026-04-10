@@ -1,0 +1,13 @@
+ts record 9241 field 0 = 7777
+ts record 9241 field 1 = 7045
+ts record 9241 field 2 = 6313
+ts record 9241 field 3 = 5581
+ts record 9241 field 4 = 4849
+ts record 9241 field 5 = 4117
+ts record 9241 field 6 = 3385
+ts record 9241 field 7 = 2653
+ts record 9241 field 8 = 1921
+ts record 9241 field 9 = 1189
+ts record 9241 field 10 = 457
+ts record 9241 field 11 = 9698
+ts record 9241 field 12 = 8966

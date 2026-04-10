@@ -1,0 +1,11 @@
+go record 8456 field 0 = 5422
+go record 8456 field 1 = 3905
+go record 8456 field 2 = 2388
+go record 8456 field 3 = 871
+go record 8456 field 4 = 9327
+go record 8456 field 5 = 7810
+go record 8456 field 6 = 6293
+go record 8456 field 7 = 4776
+go record 8456 field 8 = 3259
+go record 8456 field 9 = 1742
+go record 8456 field 10 = 225

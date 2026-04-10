@@ -1,0 +1,11 @@
+md record 3569 field 0 = 734
+md record 3569 field 1 = 4303
+md record 3569 field 2 = 7872
+md record 3569 field 3 = 1468
+md record 3569 field 4 = 5037
+md record 3569 field 5 = 8606
+md record 3569 field 6 = 2202
+md record 3569 field 7 = 5771
+md record 3569 field 8 = 9340
+md record 3569 field 9 = 2936
+md record 3569 field 10 = 6505

@@ -1,0 +1,14 @@
+go record 9494 field 0 = 8536
+go record 9494 field 1 = 8057
+go record 9494 field 2 = 7578
+go record 9494 field 3 = 7099
+go record 9494 field 4 = 6620
+go record 9494 field 5 = 6141
+go record 9494 field 6 = 5662
+go record 9494 field 7 = 5183
+go record 9494 field 8 = 4704
+go record 9494 field 9 = 4225
+go record 9494 field 10 = 3746
+go record 9494 field 11 = 3267
+go record 9494 field 12 = 2788
+go record 9494 field 13 = 2309

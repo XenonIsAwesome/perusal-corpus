@@ -1,0 +1,11 @@
+go record 9590 field 0 = 8824
+go record 9590 field 1 = 8441
+go record 9590 field 2 = 8058
+go record 9590 field 3 = 7675
+go record 9590 field 4 = 7292
+go record 9590 field 5 = 6909
+go record 9590 field 6 = 6526
+go record 9590 field 7 = 6143
+go record 9590 field 8 = 5760
+go record 9590 field 9 = 5377
+go record 9590 field 10 = 4994

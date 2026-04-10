@@ -1,0 +1,9 @@
+rs record 9597 field 0 = 8845
+rs record 9597 field 1 = 8469
+rs record 9597 field 2 = 8093
+rs record 9597 field 3 = 7717
+rs record 9597 field 4 = 7341
+rs record 9597 field 5 = 6965
+rs record 9597 field 6 = 6589
+rs record 9597 field 7 = 6213
+rs record 9597 field 8 = 5837

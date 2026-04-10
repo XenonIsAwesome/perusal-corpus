@@ -1,0 +1,11 @@
+md record 9599 field 0 = 8851
+md record 9599 field 1 = 8477
+md record 9599 field 2 = 8103
+md record 9599 field 3 = 7729
+md record 9599 field 4 = 7355
+md record 9599 field 5 = 6981
+md record 9599 field 6 = 6607
+md record 9599 field 7 = 6233
+md record 9599 field 8 = 5859
+md record 9599 field 9 = 5485
+md record 9599 field 10 = 5111

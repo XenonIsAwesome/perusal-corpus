@@ -1,0 +1,12 @@
+py record 8610 field 0 = 5884
+py record 8610 field 1 = 4521
+py record 8610 field 2 = 3158
+py record 8610 field 3 = 1795
+py record 8610 field 4 = 432
+py record 8610 field 5 = 9042
+py record 8610 field 6 = 7679
+py record 8610 field 7 = 6316
+py record 8610 field 8 = 4953
+py record 8610 field 9 = 3590
+py record 8610 field 10 = 2227
+py record 8610 field 11 = 864

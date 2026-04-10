@@ -1,0 +1,14 @@
+go record 8468 field 0 = 5458
+go record 8468 field 1 = 3953
+go record 8468 field 2 = 2448
+go record 8468 field 3 = 943
+go record 8468 field 4 = 9411
+go record 8468 field 5 = 7906
+go record 8468 field 6 = 6401
+go record 8468 field 7 = 4896
+go record 8468 field 8 = 3391
+go record 8468 field 9 = 1886
+go record 8468 field 10 = 381
+go record 8468 field 11 = 8849
+go record 8468 field 12 = 7344
+go record 8468 field 13 = 5839

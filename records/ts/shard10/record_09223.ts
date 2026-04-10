@@ -1,0 +1,13 @@
+ts record 9223 field 0 = 7723
+ts record 9223 field 1 = 6973
+ts record 9223 field 2 = 6223
+ts record 9223 field 3 = 5473
+ts record 9223 field 4 = 4723
+ts record 9223 field 5 = 3973
+ts record 9223 field 6 = 3223
+ts record 9223 field 7 = 2473
+ts record 9223 field 8 = 1723
+ts record 9223 field 9 = 973
+ts record 9223 field 10 = 223
+ts record 9223 field 11 = 9446
+ts record 9223 field 12 = 8696

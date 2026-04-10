@@ -1,0 +1,14 @@
+go record 8810 field 0 = 6484
+go record 8810 field 1 = 5321
+go record 8810 field 2 = 4158
+go record 8810 field 3 = 2995
+go record 8810 field 4 = 1832
+go record 8810 field 5 = 669
+go record 8810 field 6 = 9479
+go record 8810 field 7 = 8316
+go record 8810 field 8 = 7153
+go record 8810 field 9 = 5990
+go record 8810 field 10 = 4827
+go record 8810 field 11 = 3664
+go record 8810 field 12 = 2501
+go record 8810 field 13 = 1338

@@ -1,0 +1,14 @@
+go record 9332 field 0 = 8050
+go record 9332 field 1 = 7409
+go record 9332 field 2 = 6768
+go record 9332 field 3 = 6127
+go record 9332 field 4 = 5486
+go record 9332 field 5 = 4845
+go record 9332 field 6 = 4204
+go record 9332 field 7 = 3563
+go record 9332 field 8 = 2922
+go record 9332 field 9 = 2281
+go record 9332 field 10 = 1640
+go record 9332 field 11 = 999
+go record 9332 field 12 = 358
+go record 9332 field 13 = 9690

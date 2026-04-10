@@ -1,0 +1,12 @@
+py record 9564 field 0 = 8746
+py record 9564 field 1 = 8337
+py record 9564 field 2 = 7928
+py record 9564 field 3 = 7519
+py record 9564 field 4 = 7110
+py record 9564 field 5 = 6701
+py record 9564 field 6 = 6292
+py record 9564 field 7 = 5883
+py record 9564 field 8 = 5474
+py record 9564 field 9 = 5065
+py record 9564 field 10 = 4656
+py record 9564 field 11 = 4247

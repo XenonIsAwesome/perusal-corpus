@@ -1,0 +1,14 @@
+md record 9233 field 0 = 7753
+md record 9233 field 1 = 7013
+md record 9233 field 2 = 6273
+md record 9233 field 3 = 5533
+md record 9233 field 4 = 4793
+md record 9233 field 5 = 4053
+md record 9233 field 6 = 3313
+md record 9233 field 7 = 2573
+md record 9233 field 8 = 1833
+md record 9233 field 9 = 1093
+md record 9233 field 10 = 353
+md record 9233 field 11 = 9586
+md record 9233 field 12 = 8846
+md record 9233 field 13 = 8106

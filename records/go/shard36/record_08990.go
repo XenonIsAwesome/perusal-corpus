@@ -1,0 +1,14 @@
+go record 8990 field 0 = 7024
+go record 8990 field 1 = 6041
+go record 8990 field 2 = 5058
+go record 8990 field 3 = 4075
+go record 8990 field 4 = 3092
+go record 8990 field 5 = 2109
+go record 8990 field 6 = 1126
+go record 8990 field 7 = 143
+go record 8990 field 8 = 9133
+go record 8990 field 9 = 8150
+go record 8990 field 10 = 7167
+go record 8990 field 11 = 6184
+go record 8990 field 12 = 5201
+go record 8990 field 13 = 4218

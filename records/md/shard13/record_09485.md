@@ -1,0 +1,14 @@
+md record 9485 field 0 = 8509
+md record 9485 field 1 = 8021
+md record 9485 field 2 = 7533
+md record 9485 field 3 = 7045
+md record 9485 field 4 = 6557
+md record 9485 field 5 = 6069
+md record 9485 field 6 = 5581
+md record 9485 field 7 = 5093
+md record 9485 field 8 = 4605
+md record 9485 field 9 = 4117
+md record 9485 field 10 = 3629
+md record 9485 field 11 = 3141
+md record 9485 field 12 = 2653
+md record 9485 field 13 = 2165

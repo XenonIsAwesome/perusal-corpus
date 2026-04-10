@@ -1,0 +1,11 @@
+go record 9068 field 0 = 7258
+go record 9068 field 1 = 6353
+go record 9068 field 2 = 5448
+go record 9068 field 3 = 4543
+go record 9068 field 4 = 3638
+go record 9068 field 5 = 2733
+go record 9068 field 6 = 1828
+go record 9068 field 7 = 923
+go record 9068 field 8 = 18
+go record 9068 field 9 = 9086
+go record 9068 field 10 = 8181

@@ -1,0 +1,12 @@
+py record 9258 field 0 = 7828
+py record 9258 field 1 = 7113
+py record 9258 field 2 = 6398
+py record 9258 field 3 = 5683
+py record 9258 field 4 = 4968
+py record 9258 field 5 = 4253
+py record 9258 field 6 = 3538
+py record 9258 field 7 = 2823
+py record 9258 field 8 = 2108
+py record 9258 field 9 = 1393
+py record 9258 field 10 = 678
+py record 9258 field 11 = 9936

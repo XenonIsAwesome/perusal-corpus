@@ -1,0 +1,11 @@
+go record 9518 field 0 = 8608
+go record 9518 field 1 = 8153
+go record 9518 field 2 = 7698
+go record 9518 field 3 = 7243
+go record 9518 field 4 = 6788
+go record 9518 field 5 = 6333
+go record 9518 field 6 = 5878
+go record 9518 field 7 = 5423
+go record 9518 field 8 = 4968
+go record 9518 field 9 = 4513
+go record 9518 field 10 = 4058

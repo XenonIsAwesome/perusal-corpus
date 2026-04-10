@@ -1,0 +1,10 @@
+ts record 2407 field 0 = 7221
+ts record 2407 field 1 = 9628
+ts record 2407 field 2 = 2062
+ts record 2407 field 3 = 4469
+ts record 2407 field 4 = 6876
+ts record 2407 field 5 = 9283
+ts record 2407 field 6 = 1717
+ts record 2407 field 7 = 4124
+ts record 2407 field 8 = 6531
+ts record 2407 field 9 = 8938

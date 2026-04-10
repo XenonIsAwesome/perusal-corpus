@@ -1,0 +1,12 @@
+py record 8808 field 0 = 6478
+py record 8808 field 1 = 5313
+py record 8808 field 2 = 4148
+py record 8808 field 3 = 2983
+py record 8808 field 4 = 1818
+py record 8808 field 5 = 653
+py record 8808 field 6 = 9461
+py record 8808 field 7 = 8296
+py record 8808 field 8 = 7131
+py record 8808 field 9 = 5966
+py record 8808 field 10 = 4801
+py record 8808 field 11 = 3636

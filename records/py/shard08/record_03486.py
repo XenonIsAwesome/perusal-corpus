@@ -1,0 +1,9 @@
+py record 3486 field 0 = 485
+py record 3486 field 1 = 3971
+py record 3486 field 2 = 7457
+py record 3486 field 3 = 970
+py record 3486 field 4 = 4456
+py record 3486 field 5 = 7942
+py record 3486 field 6 = 1455
+py record 3486 field 7 = 4941
+py record 3486 field 8 = 8427

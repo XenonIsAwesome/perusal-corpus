@@ -1,0 +1,11 @@
+go record 8924 field 0 = 6826
+go record 8924 field 1 = 5777
+go record 8924 field 2 = 4728
+go record 8924 field 3 = 3679
+go record 8924 field 4 = 2630
+go record 8924 field 5 = 1581
+go record 8924 field 6 = 532
+go record 8924 field 7 = 9456
+go record 8924 field 8 = 8407
+go record 8924 field 9 = 7358
+go record 8924 field 10 = 6309

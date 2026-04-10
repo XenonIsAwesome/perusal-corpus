@@ -1,0 +1,9 @@
+rs record 9507 field 0 = 8575
+rs record 9507 field 1 = 8109
+rs record 9507 field 2 = 7643
+rs record 9507 field 3 = 7177
+rs record 9507 field 4 = 6711
+rs record 9507 field 5 = 6245
+rs record 9507 field 6 = 5779
+rs record 9507 field 7 = 5313
+rs record 9507 field 8 = 4847

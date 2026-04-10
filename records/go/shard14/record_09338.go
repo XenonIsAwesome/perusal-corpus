@@ -1,0 +1,11 @@
+go record 9338 field 0 = 8068
+go record 9338 field 1 = 7433
+go record 9338 field 2 = 6798
+go record 9338 field 3 = 6163
+go record 9338 field 4 = 5528
+go record 9338 field 5 = 4893
+go record 9338 field 6 = 4258
+go record 9338 field 7 = 3623
+go record 9338 field 8 = 2988
+go record 9338 field 9 = 2353
+go record 9338 field 10 = 1718

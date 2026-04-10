@@ -1,0 +1,12 @@
+rs record 249 field 0 = 747
+rs record 249 field 1 = 996
+rs record 249 field 2 = 1245
+rs record 249 field 3 = 1494
+rs record 249 field 4 = 1743
+rs record 249 field 5 = 1992
+rs record 249 field 6 = 2241
+rs record 249 field 7 = 2490
+rs record 249 field 8 = 2739
+rs record 249 field 9 = 2988
+rs record 249 field 10 = 3237
+rs record 249 field 11 = 3486

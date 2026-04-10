@@ -1,0 +1,11 @@
+go record 8798 field 0 = 6448
+go record 8798 field 1 = 5273
+go record 8798 field 2 = 4098
+go record 8798 field 3 = 2923
+go record 8798 field 4 = 1748
+go record 8798 field 5 = 573
+go record 8798 field 6 = 9371
+go record 8798 field 7 = 8196
+go record 8798 field 8 = 7021
+go record 8798 field 9 = 5846
+go record 8798 field 10 = 4671

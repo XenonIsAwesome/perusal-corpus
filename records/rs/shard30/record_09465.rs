@@ -1,0 +1,12 @@
+rs record 9465 field 0 = 8449
+rs record 9465 field 1 = 7941
+rs record 9465 field 2 = 7433
+rs record 9465 field 3 = 6925
+rs record 9465 field 4 = 6417
+rs record 9465 field 5 = 5909
+rs record 9465 field 6 = 5401
+rs record 9465 field 7 = 4893
+rs record 9465 field 8 = 4385
+rs record 9465 field 9 = 3877
+rs record 9465 field 10 = 3369
+rs record 9465 field 11 = 2861

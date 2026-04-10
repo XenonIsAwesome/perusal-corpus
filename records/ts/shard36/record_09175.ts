@@ -1,0 +1,10 @@
+ts record 9175 field 0 = 7579
+ts record 9175 field 1 = 6781
+ts record 9175 field 2 = 5983
+ts record 9175 field 3 = 5185
+ts record 9175 field 4 = 4387
+ts record 9175 field 5 = 3589
+ts record 9175 field 6 = 2791
+ts record 9175 field 7 = 1993
+ts record 9175 field 8 = 1195
+ts record 9175 field 9 = 397

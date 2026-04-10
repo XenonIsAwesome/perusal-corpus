@@ -1,0 +1,12 @@
+py record 9348 field 0 = 8098
+py record 9348 field 1 = 7473
+py record 9348 field 2 = 6848
+py record 9348 field 3 = 6223
+py record 9348 field 4 = 5598
+py record 9348 field 5 = 4973
+py record 9348 field 6 = 4348
+py record 9348 field 7 = 3723
+py record 9348 field 8 = 3098
+py record 9348 field 9 = 2473
+py record 9348 field 10 = 1848
+py record 9348 field 11 = 1223

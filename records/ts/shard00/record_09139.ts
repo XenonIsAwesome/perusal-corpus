@@ -1,0 +1,10 @@
+ts record 9139 field 0 = 7471
+ts record 9139 field 1 = 6637
+ts record 9139 field 2 = 5803
+ts record 9139 field 3 = 4969
+ts record 9139 field 4 = 4135
+ts record 9139 field 5 = 3301
+ts record 9139 field 6 = 2467
+ts record 9139 field 7 = 1633
+ts record 9139 field 8 = 799
+ts record 9139 field 9 = 9938

@@ -1,0 +1,11 @@
+go record 8978 field 0 = 6988
+go record 8978 field 1 = 5993
+go record 8978 field 2 = 4998
+go record 8978 field 3 = 4003
+go record 8978 field 4 = 3008
+go record 8978 field 5 = 2013
+go record 8978 field 6 = 1018
+go record 8978 field 7 = 23
+go record 8978 field 8 = 9001
+go record 8978 field 9 = 8006
+go record 8978 field 10 = 7011

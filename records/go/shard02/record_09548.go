@@ -1,0 +1,14 @@
+go record 9548 field 0 = 8698
+go record 9548 field 1 = 8273
+go record 9548 field 2 = 7848
+go record 9548 field 3 = 7423
+go record 9548 field 4 = 6998
+go record 9548 field 5 = 6573
+go record 9548 field 6 = 6148
+go record 9548 field 7 = 5723
+go record 9548 field 8 = 5298
+go record 9548 field 9 = 4873
+go record 9548 field 10 = 4448
+go record 9548 field 11 = 4023
+go record 9548 field 12 = 3598
+go record 9548 field 13 = 3173

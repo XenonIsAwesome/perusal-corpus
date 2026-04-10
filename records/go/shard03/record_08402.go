@@ -1,0 +1,11 @@
+go record 8402 field 0 = 5260
+go record 8402 field 1 = 3689
+go record 8402 field 2 = 2118
+go record 8402 field 3 = 547
+go record 8402 field 4 = 8949
+go record 8402 field 5 = 7378
+go record 8402 field 6 = 5807
+go record 8402 field 7 = 4236
+go record 8402 field 8 = 2665
+go record 8402 field 9 = 1094
+go record 8402 field 10 = 9496

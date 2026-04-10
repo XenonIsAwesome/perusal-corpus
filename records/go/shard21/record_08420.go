@@ -1,0 +1,11 @@
+go record 8420 field 0 = 5314
+go record 8420 field 1 = 3761
+go record 8420 field 2 = 2208
+go record 8420 field 3 = 655
+go record 8420 field 4 = 9075
+go record 8420 field 5 = 7522
+go record 8420 field 6 = 5969
+go record 8420 field 7 = 4416
+go record 8420 field 8 = 2863
+go record 8420 field 9 = 1310
+go record 8420 field 10 = 9730

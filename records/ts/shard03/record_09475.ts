@@ -1,0 +1,13 @@
+ts record 9475 field 0 = 8479
+ts record 9475 field 1 = 7981
+ts record 9475 field 2 = 7483
+ts record 9475 field 3 = 6985
+ts record 9475 field 4 = 6487
+ts record 9475 field 5 = 5989
+ts record 9475 field 6 = 5491
+ts record 9475 field 7 = 4993
+ts record 9475 field 8 = 4495
+ts record 9475 field 9 = 3997
+ts record 9475 field 10 = 3499
+ts record 9475 field 11 = 3001
+ts record 9475 field 12 = 2503

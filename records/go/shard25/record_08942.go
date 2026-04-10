@@ -1,0 +1,11 @@
+go record 8942 field 0 = 6880
+go record 8942 field 1 = 5849
+go record 8942 field 2 = 4818
+go record 8942 field 3 = 3787
+go record 8942 field 4 = 2756
+go record 8942 field 5 = 1725
+go record 8942 field 6 = 694
+go record 8942 field 7 = 9636
+go record 8942 field 8 = 8605
+go record 8942 field 9 = 7574
+go record 8942 field 10 = 6543

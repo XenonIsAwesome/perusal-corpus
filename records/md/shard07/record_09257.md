@@ -1,0 +1,11 @@
+md record 9257 field 0 = 7825
+md record 9257 field 1 = 7109
+md record 9257 field 2 = 6393
+md record 9257 field 3 = 5677
+md record 9257 field 4 = 4961
+md record 9257 field 5 = 4245
+md record 9257 field 6 = 3529
+md record 9257 field 7 = 2813
+md record 9257 field 8 = 2097
+md record 9257 field 9 = 1381
+md record 9257 field 10 = 665

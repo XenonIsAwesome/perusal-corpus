@@ -1,0 +1,12 @@
+rs record 9033 field 0 = 7153
+rs record 9033 field 1 = 6213
+rs record 9033 field 2 = 5273
+rs record 9033 field 3 = 4333
+rs record 9033 field 4 = 3393
+rs record 9033 field 5 = 2453
+rs record 9033 field 6 = 1513
+rs record 9033 field 7 = 573
+rs record 9033 field 8 = 9606
+rs record 9033 field 9 = 8666
+rs record 9033 field 10 = 7726
+rs record 9033 field 11 = 6786

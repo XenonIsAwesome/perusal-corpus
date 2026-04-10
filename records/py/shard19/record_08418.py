@@ -1,0 +1,9 @@
+py record 8418 field 0 = 5308
+py record 8418 field 1 = 3753
+py record 8418 field 2 = 2198
+py record 8418 field 3 = 643
+py record 8418 field 4 = 9061
+py record 8418 field 5 = 7506
+py record 8418 field 6 = 5951
+py record 8418 field 7 = 4396
+py record 8418 field 8 = 2841

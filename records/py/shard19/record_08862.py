@@ -1,0 +1,12 @@
+py record 8862 field 0 = 6640
+py record 8862 field 1 = 5529
+py record 8862 field 2 = 4418
+py record 8862 field 3 = 3307
+py record 8862 field 4 = 2196
+py record 8862 field 5 = 1085
+py record 8862 field 6 = 9947
+py record 8862 field 7 = 8836
+py record 8862 field 8 = 7725
+py record 8862 field 9 = 6614
+py record 8862 field 10 = 5503
+py record 8862 field 11 = 4392

@@ -1,0 +1,14 @@
+go record 8558 field 0 = 5728
+go record 8558 field 1 = 4313
+go record 8558 field 2 = 2898
+go record 8558 field 3 = 1483
+go record 8558 field 4 = 68
+go record 8558 field 5 = 8626
+go record 8558 field 6 = 7211
+go record 8558 field 7 = 5796
+go record 8558 field 8 = 4381
+go record 8558 field 9 = 2966
+go record 8558 field 10 = 1551
+go record 8558 field 11 = 136
+go record 8558 field 12 = 8694
+go record 8558 field 13 = 7279

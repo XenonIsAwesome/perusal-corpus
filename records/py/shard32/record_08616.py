@@ -1,0 +1,9 @@
+py record 8616 field 0 = 5902
+py record 8616 field 1 = 4545
+py record 8616 field 2 = 3188
+py record 8616 field 3 = 1831
+py record 8616 field 4 = 474
+py record 8616 field 5 = 9090
+py record 8616 field 6 = 7733
+py record 8616 field 7 = 6376
+py record 8616 field 8 = 5019

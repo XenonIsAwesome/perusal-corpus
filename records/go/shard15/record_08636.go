@@ -1,0 +1,11 @@
+go record 8636 field 0 = 5962
+go record 8636 field 1 = 4625
+go record 8636 field 2 = 3288
+go record 8636 field 3 = 1951
+go record 8636 field 4 = 614
+go record 8636 field 5 = 9250
+go record 8636 field 6 = 7913
+go record 8636 field 7 = 6576
+go record 8636 field 8 = 5239
+go record 8636 field 9 = 3902
+go record 8636 field 10 = 2565

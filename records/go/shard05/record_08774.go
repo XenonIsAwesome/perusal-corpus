@@ -1,0 +1,14 @@
+go record 8774 field 0 = 6376
+go record 8774 field 1 = 5177
+go record 8774 field 2 = 3978
+go record 8774 field 3 = 2779
+go record 8774 field 4 = 1580
+go record 8774 field 5 = 381
+go record 8774 field 6 = 9155
+go record 8774 field 7 = 7956
+go record 8774 field 8 = 6757
+go record 8774 field 9 = 5558
+go record 8774 field 10 = 4359
+go record 8774 field 11 = 3160
+go record 8774 field 12 = 1961
+go record 8774 field 13 = 762

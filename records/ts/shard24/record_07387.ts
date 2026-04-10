@@ -1,0 +1,13 @@
+ts record 7387 field 0 = 2215
+ts record 7387 field 1 = 9602
+ts record 7387 field 2 = 7016
+ts record 7387 field 3 = 4430
+ts record 7387 field 4 = 1844
+ts record 7387 field 5 = 9231
+ts record 7387 field 6 = 6645
+ts record 7387 field 7 = 4059
+ts record 7387 field 8 = 1473
+ts record 7387 field 9 = 8860
+ts record 7387 field 10 = 6274
+ts record 7387 field 11 = 3688
+ts record 7387 field 12 = 1102

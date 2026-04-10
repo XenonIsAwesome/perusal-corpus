@@ -1,0 +1,11 @@
+go record 8726 field 0 = 6232
+go record 8726 field 1 = 4985
+go record 8726 field 2 = 3738
+go record 8726 field 3 = 2491
+go record 8726 field 4 = 1244
+go record 8726 field 5 = 9970
+go record 8726 field 6 = 8723
+go record 8726 field 7 = 7476
+go record 8726 field 8 = 6229
+go record 8726 field 9 = 4982
+go record 8726 field 10 = 3735

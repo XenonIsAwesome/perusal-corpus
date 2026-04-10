@@ -1,0 +1,14 @@
+md record 9053 field 0 = 7213
+md record 9053 field 1 = 6293
+md record 9053 field 2 = 5373
+md record 9053 field 3 = 4453
+md record 9053 field 4 = 3533
+md record 9053 field 5 = 2613
+md record 9053 field 6 = 1693
+md record 9053 field 7 = 773
+md record 9053 field 8 = 9826
+md record 9053 field 9 = 8906
+md record 9053 field 10 = 7986
+md record 9053 field 11 = 7066
+md record 9053 field 12 = 6146
+md record 9053 field 13 = 5226

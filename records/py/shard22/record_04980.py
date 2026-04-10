@@ -1,0 +1,9 @@
+py record 4980 field 0 = 4967
+py record 4980 field 1 = 9947
+py record 4980 field 2 = 4954
+py record 4980 field 3 = 9934
+py record 4980 field 4 = 4941
+py record 4980 field 5 = 9921
+py record 4980 field 6 = 4928
+py record 4980 field 7 = 9908
+py record 4980 field 8 = 4915

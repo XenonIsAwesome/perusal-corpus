@@ -1,0 +1,9 @@
+py record 8814 field 0 = 6496
+py record 8814 field 1 = 5337
+py record 8814 field 2 = 4178
+py record 8814 field 3 = 3019
+py record 8814 field 4 = 1860
+py record 8814 field 5 = 701
+py record 8814 field 6 = 9515
+py record 8814 field 7 = 8356
+py record 8814 field 8 = 7197

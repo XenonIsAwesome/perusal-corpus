@@ -1,0 +1,14 @@
+go record 9386 field 0 = 8212
+go record 9386 field 1 = 7625
+go record 9386 field 2 = 7038
+go record 9386 field 3 = 6451
+go record 9386 field 4 = 5864
+go record 9386 field 5 = 5277
+go record 9386 field 6 = 4690
+go record 9386 field 7 = 4103
+go record 9386 field 8 = 3516
+go record 9386 field 9 = 2929
+go record 9386 field 10 = 2342
+go record 9386 field 11 = 1755
+go record 9386 field 12 = 1168
+go record 9386 field 13 = 581

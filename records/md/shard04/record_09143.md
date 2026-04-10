@@ -1,0 +1,14 @@
+md record 9143 field 0 = 7483
+md record 9143 field 1 = 6653
+md record 9143 field 2 = 5823
+md record 9143 field 3 = 4993
+md record 9143 field 4 = 4163
+md record 9143 field 5 = 3333
+md record 9143 field 6 = 2503
+md record 9143 field 7 = 1673
+md record 9143 field 8 = 843
+md record 9143 field 9 = 13
+md record 9143 field 10 = 9156
+md record 9143 field 11 = 8326
+md record 9143 field 12 = 7496
+md record 9143 field 13 = 6666

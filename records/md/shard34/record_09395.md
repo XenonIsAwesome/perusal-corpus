@@ -1,0 +1,14 @@
+md record 9395 field 0 = 8239
+md record 9395 field 1 = 7661
+md record 9395 field 2 = 7083
+md record 9395 field 3 = 6505
+md record 9395 field 4 = 5927
+md record 9395 field 5 = 5349
+md record 9395 field 6 = 4771
+md record 9395 field 7 = 4193
+md record 9395 field 8 = 3615
+md record 9395 field 9 = 3037
+md record 9395 field 10 = 2459
+md record 9395 field 11 = 1881
+md record 9395 field 12 = 1303
+md record 9395 field 13 = 725

@@ -1,0 +1,14 @@
+go record 9458 field 0 = 8428
+go record 9458 field 1 = 7913
+go record 9458 field 2 = 7398
+go record 9458 field 3 = 6883
+go record 9458 field 4 = 6368
+go record 9458 field 5 = 5853
+go record 9458 field 6 = 5338
+go record 9458 field 7 = 4823
+go record 9458 field 8 = 4308
+go record 9458 field 9 = 3793
+go record 9458 field 10 = 3278
+go record 9458 field 11 = 2763
+go record 9458 field 12 = 2248
+go record 9458 field 13 = 1733

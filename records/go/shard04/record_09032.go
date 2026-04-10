@@ -1,0 +1,11 @@
+go record 9032 field 0 = 7150
+go record 9032 field 1 = 6209
+go record 9032 field 2 = 5268
+go record 9032 field 3 = 4327
+go record 9032 field 4 = 3386
+go record 9032 field 5 = 2445
+go record 9032 field 6 = 1504
+go record 9032 field 7 = 563
+go record 9032 field 8 = 9595
+go record 9032 field 9 = 8654
+go record 9032 field 10 = 7713

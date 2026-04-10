@@ -1,0 +1,11 @@
+go record 8708 field 0 = 6178
+go record 8708 field 1 = 4913
+go record 8708 field 2 = 3648
+go record 8708 field 3 = 2383
+go record 8708 field 4 = 1118
+go record 8708 field 5 = 9826
+go record 8708 field 6 = 8561
+go record 8708 field 7 = 7296
+go record 8708 field 8 = 6031
+go record 8708 field 9 = 4766
+go record 8708 field 10 = 3501

@@ -1,0 +1,13 @@
+ts record 9547 field 0 = 8695
+ts record 9547 field 1 = 8269
+ts record 9547 field 2 = 7843
+ts record 9547 field 3 = 7417
+ts record 9547 field 4 = 6991
+ts record 9547 field 5 = 6565
+ts record 9547 field 6 = 6139
+ts record 9547 field 7 = 5713
+ts record 9547 field 8 = 5287
+ts record 9547 field 9 = 4861
+ts record 9547 field 10 = 4435
+ts record 9547 field 11 = 4009
+ts record 9547 field 12 = 3583

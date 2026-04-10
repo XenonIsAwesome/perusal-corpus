@@ -1,0 +1,14 @@
+go record 9476 field 0 = 8482
+go record 9476 field 1 = 7985
+go record 9476 field 2 = 7488
+go record 9476 field 3 = 6991
+go record 9476 field 4 = 6494
+go record 9476 field 5 = 5997
+go record 9476 field 6 = 5500
+go record 9476 field 7 = 5003
+go record 9476 field 8 = 4506
+go record 9476 field 9 = 4009
+go record 9476 field 10 = 3512
+go record 9476 field 11 = 3015
+go record 9476 field 12 = 2518
+go record 9476 field 13 = 2021

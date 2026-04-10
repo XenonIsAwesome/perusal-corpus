@@ -1,0 +1,14 @@
+go record 8486 field 0 = 5512
+go record 8486 field 1 = 4025
+go record 8486 field 2 = 2538
+go record 8486 field 3 = 1051
+go record 8486 field 4 = 9537
+go record 8486 field 5 = 8050
+go record 8486 field 6 = 6563
+go record 8486 field 7 = 5076
+go record 8486 field 8 = 3589
+go record 8486 field 9 = 2102
+go record 8486 field 10 = 615
+go record 8486 field 11 = 9101
+go record 8486 field 12 = 7614
+go record 8486 field 13 = 6127

@@ -1,0 +1,14 @@
+go record 8900 field 0 = 6754
+go record 8900 field 1 = 5681
+go record 8900 field 2 = 4608
+go record 8900 field 3 = 3535
+go record 8900 field 4 = 2462
+go record 8900 field 5 = 1389
+go record 8900 field 6 = 316
+go record 8900 field 7 = 9216
+go record 8900 field 8 = 8143
+go record 8900 field 9 = 7070
+go record 8900 field 10 = 5997
+go record 8900 field 11 = 4924
+go record 8900 field 12 = 3851
+go record 8900 field 13 = 2778

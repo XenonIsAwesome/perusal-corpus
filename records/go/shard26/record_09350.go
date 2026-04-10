@@ -1,0 +1,14 @@
+go record 9350 field 0 = 8104
+go record 9350 field 1 = 7481
+go record 9350 field 2 = 6858
+go record 9350 field 3 = 6235
+go record 9350 field 4 = 5612
+go record 9350 field 5 = 4989
+go record 9350 field 6 = 4366
+go record 9350 field 7 = 3743
+go record 9350 field 8 = 3120
+go record 9350 field 9 = 2497
+go record 9350 field 10 = 1874
+go record 9350 field 11 = 1251
+go record 9350 field 12 = 628
+go record 9350 field 13 = 5

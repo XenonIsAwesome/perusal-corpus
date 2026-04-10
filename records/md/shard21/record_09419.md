@@ -1,0 +1,11 @@
+md record 9419 field 0 = 8311
+md record 9419 field 1 = 7757
+md record 9419 field 2 = 7203
+md record 9419 field 3 = 6649
+md record 9419 field 4 = 6095
+md record 9419 field 5 = 5541
+md record 9419 field 6 = 4987
+md record 9419 field 7 = 4433
+md record 9419 field 8 = 3879
+md record 9419 field 9 = 3325
+md record 9419 field 10 = 2771

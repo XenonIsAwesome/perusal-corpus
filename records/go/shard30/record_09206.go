@@ -1,0 +1,14 @@
+go record 9206 field 0 = 7672
+go record 9206 field 1 = 6905
+go record 9206 field 2 = 6138
+go record 9206 field 3 = 5371
+go record 9206 field 4 = 4604
+go record 9206 field 5 = 3837
+go record 9206 field 6 = 3070
+go record 9206 field 7 = 2303
+go record 9206 field 8 = 1536
+go record 9206 field 9 = 769
+go record 9206 field 10 = 2
+go record 9206 field 11 = 9208
+go record 9206 field 12 = 8441
+go record 9206 field 13 = 7674

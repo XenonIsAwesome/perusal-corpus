@@ -1,0 +1,11 @@
+go record 8546 field 0 = 5692
+go record 8546 field 1 = 4265
+go record 8546 field 2 = 2838
+go record 8546 field 3 = 1411
+go record 8546 field 4 = 9957
+go record 8546 field 5 = 8530
+go record 8546 field 6 = 7103
+go record 8546 field 7 = 5676
+go record 8546 field 8 = 4249
+go record 8546 field 9 = 2822
+go record 8546 field 10 = 1395

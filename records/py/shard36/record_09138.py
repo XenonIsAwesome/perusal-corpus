@@ -1,0 +1,9 @@
+py record 9138 field 0 = 7468
+py record 9138 field 1 = 6633
+py record 9138 field 2 = 5798
+py record 9138 field 3 = 4963
+py record 9138 field 4 = 4128
+py record 9138 field 5 = 3293
+py record 9138 field 6 = 2458
+py record 9138 field 7 = 1623
+py record 9138 field 8 = 788

@@ -1,0 +1,10 @@
+ts record 9301 field 0 = 7957
+ts record 9301 field 1 = 7285
+ts record 9301 field 2 = 6613
+ts record 9301 field 3 = 5941
+ts record 9301 field 4 = 5269
+ts record 9301 field 5 = 4597
+ts record 9301 field 6 = 3925
+ts record 9301 field 7 = 3253
+ts record 9301 field 8 = 2581
+ts record 9301 field 9 = 1909

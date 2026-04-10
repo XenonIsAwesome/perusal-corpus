@@ -1,0 +1,10 @@
+ts record 9247 field 0 = 7795
+ts record 9247 field 1 = 7069
+ts record 9247 field 2 = 6343
+ts record 9247 field 3 = 5617
+ts record 9247 field 4 = 4891
+ts record 9247 field 5 = 4165
+ts record 9247 field 6 = 3439
+ts record 9247 field 7 = 2713
+ts record 9247 field 8 = 1987
+ts record 9247 field 9 = 1261

@@ -1,0 +1,12 @@
+rs record 9321 field 0 = 8017
+rs record 9321 field 1 = 7365
+rs record 9321 field 2 = 6713
+rs record 9321 field 3 = 6061
+rs record 9321 field 4 = 5409
+rs record 9321 field 5 = 4757
+rs record 9321 field 6 = 4105
+rs record 9321 field 7 = 3453
+rs record 9321 field 8 = 2801
+rs record 9321 field 9 = 2149
+rs record 9321 field 10 = 1497
+rs record 9321 field 11 = 845

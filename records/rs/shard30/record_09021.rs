@@ -1,0 +1,9 @@
+rs record 9021 field 0 = 7117
+rs record 9021 field 1 = 6165
+rs record 9021 field 2 = 5213
+rs record 9021 field 3 = 4261
+rs record 9021 field 4 = 3309
+rs record 9021 field 5 = 2357
+rs record 9021 field 6 = 1405
+rs record 9021 field 7 = 453
+rs record 9021 field 8 = 9474

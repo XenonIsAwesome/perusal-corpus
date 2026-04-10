@@ -1,0 +1,14 @@
+go record 9530 field 0 = 8644
+go record 9530 field 1 = 8201
+go record 9530 field 2 = 7758
+go record 9530 field 3 = 7315
+go record 9530 field 4 = 6872
+go record 9530 field 5 = 6429
+go record 9530 field 6 = 5986
+go record 9530 field 7 = 5543
+go record 9530 field 8 = 5100
+go record 9530 field 9 = 4657
+go record 9530 field 10 = 4214
+go record 9530 field 11 = 3771
+go record 9530 field 12 = 3328
+go record 9530 field 13 = 2885

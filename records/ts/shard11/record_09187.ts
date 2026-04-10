@@ -1,0 +1,13 @@
+ts record 9187 field 0 = 7615
+ts record 9187 field 1 = 6829
+ts record 9187 field 2 = 6043
+ts record 9187 field 3 = 5257
+ts record 9187 field 4 = 4471
+ts record 9187 field 5 = 3685
+ts record 9187 field 6 = 2899
+ts record 9187 field 7 = 2113
+ts record 9187 field 8 = 1327
+ts record 9187 field 9 = 541
+ts record 9187 field 10 = 9728
+ts record 9187 field 11 = 8942
+ts record 9187 field 12 = 8156

@@ -1,0 +1,11 @@
+go record 9482 field 0 = 8500
+go record 9482 field 1 = 8009
+go record 9482 field 2 = 7518
+go record 9482 field 3 = 7027
+go record 9482 field 4 = 6536
+go record 9482 field 5 = 6045
+go record 9482 field 6 = 5554
+go record 9482 field 7 = 5063
+go record 9482 field 8 = 4572
+go record 9482 field 9 = 4081
+go record 9482 field 10 = 3590

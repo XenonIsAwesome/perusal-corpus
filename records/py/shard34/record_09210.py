@@ -1,0 +1,9 @@
+py record 9210 field 0 = 7684
+py record 9210 field 1 = 6921
+py record 9210 field 2 = 6158
+py record 9210 field 3 = 5395
+py record 9210 field 4 = 4632
+py record 9210 field 5 = 3869
+py record 9210 field 6 = 3106
+py record 9210 field 7 = 2343
+py record 9210 field 8 = 1580

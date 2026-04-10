@@ -1,0 +1,14 @@
+go record 8702 field 0 = 6160
+go record 8702 field 1 = 4889
+go record 8702 field 2 = 3618
+go record 8702 field 3 = 2347
+go record 8702 field 4 = 1076
+go record 8702 field 5 = 9778
+go record 8702 field 6 = 8507
+go record 8702 field 7 = 7236
+go record 8702 field 8 = 5965
+go record 8702 field 9 = 4694
+go record 8702 field 10 = 3423
+go record 8702 field 11 = 2152
+go record 8702 field 12 = 881
+go record 8702 field 13 = 9583

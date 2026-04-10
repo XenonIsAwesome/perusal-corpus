@@ -1,0 +1,9 @@
+rs record 9525 field 0 = 8629
+rs record 9525 field 1 = 8181
+rs record 9525 field 2 = 7733
+rs record 9525 field 3 = 7285
+rs record 9525 field 4 = 6837
+rs record 9525 field 5 = 6389
+rs record 9525 field 6 = 5941
+rs record 9525 field 7 = 5493
+rs record 9525 field 8 = 5045

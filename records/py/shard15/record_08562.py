@@ -1,0 +1,9 @@
+py record 8562 field 0 = 5740
+py record 8562 field 1 = 4329
+py record 8562 field 2 = 2918
+py record 8562 field 3 = 1507
+py record 8562 field 4 = 96
+py record 8562 field 5 = 8658
+py record 8562 field 6 = 7247
+py record 8562 field 7 = 5836
+py record 8562 field 8 = 4425

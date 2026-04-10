@@ -1,0 +1,14 @@
+go record 8882 field 0 = 6700
+go record 8882 field 1 = 5609
+go record 8882 field 2 = 4518
+go record 8882 field 3 = 3427
+go record 8882 field 4 = 2336
+go record 8882 field 5 = 1245
+go record 8882 field 6 = 154
+go record 8882 field 7 = 9036
+go record 8882 field 8 = 7945
+go record 8882 field 9 = 6854
+go record 8882 field 10 = 5763
+go record 8882 field 11 = 4672
+go record 8882 field 12 = 3581
+go record 8882 field 13 = 2490

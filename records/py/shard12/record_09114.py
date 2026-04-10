@@ -1,0 +1,12 @@
+py record 9114 field 0 = 7396
+py record 9114 field 1 = 6537
+py record 9114 field 2 = 5678
+py record 9114 field 3 = 4819
+py record 9114 field 4 = 3960
+py record 9114 field 5 = 3101
+py record 9114 field 6 = 2242
+py record 9114 field 7 = 1383
+py record 9114 field 8 = 524
+py record 9114 field 9 = 9638
+py record 9114 field 10 = 8779
+py record 9114 field 11 = 7920

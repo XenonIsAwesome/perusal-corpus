@@ -1,0 +1,11 @@
+go record 4316 field 0 = 2975
+go record 4316 field 1 = 7291
+go record 4316 field 2 = 1634
+go record 4316 field 3 = 5950
+go record 4316 field 4 = 293
+go record 4316 field 5 = 4609
+go record 4316 field 6 = 8925
+go record 4316 field 7 = 3268
+go record 4316 field 8 = 7584
+go record 4316 field 9 = 1927
+go record 4316 field 10 = 6243

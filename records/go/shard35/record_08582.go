@@ -1,0 +1,11 @@
+go record 8582 field 0 = 5800
+go record 8582 field 1 = 4409
+go record 8582 field 2 = 3018
+go record 8582 field 3 = 1627
+go record 8582 field 4 = 236
+go record 8582 field 5 = 8818
+go record 8582 field 6 = 7427
+go record 8582 field 7 = 6036
+go record 8582 field 8 = 4645
+go record 8582 field 9 = 3254
+go record 8582 field 10 = 1863

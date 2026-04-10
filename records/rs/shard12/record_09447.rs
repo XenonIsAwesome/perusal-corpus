@@ -1,0 +1,12 @@
+rs record 9447 field 0 = 8395
+rs record 9447 field 1 = 7869
+rs record 9447 field 2 = 7343
+rs record 9447 field 3 = 6817
+rs record 9447 field 4 = 6291
+rs record 9447 field 5 = 5765
+rs record 9447 field 6 = 5239
+rs record 9447 field 7 = 4713
+rs record 9447 field 8 = 4187
+rs record 9447 field 9 = 3661
+rs record 9447 field 10 = 3135
+rs record 9447 field 11 = 2609

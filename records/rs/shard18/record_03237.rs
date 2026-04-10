@@ -1,0 +1,12 @@
+rs record 3237 field 0 = 9711
+rs record 3237 field 1 = 2975
+rs record 3237 field 2 = 6212
+rs record 3237 field 3 = 9449
+rs record 3237 field 4 = 2713
+rs record 3237 field 5 = 5950
+rs record 3237 field 6 = 9187
+rs record 3237 field 7 = 2451
+rs record 3237 field 8 = 5688
+rs record 3237 field 9 = 8925
+rs record 3237 field 10 = 2189
+rs record 3237 field 11 = 5426

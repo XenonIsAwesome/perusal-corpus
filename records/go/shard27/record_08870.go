@@ -1,0 +1,11 @@
+go record 8870 field 0 = 6664
+go record 8870 field 1 = 5561
+go record 8870 field 2 = 4458
+go record 8870 field 3 = 3355
+go record 8870 field 4 = 2252
+go record 8870 field 5 = 1149
+go record 8870 field 6 = 46
+go record 8870 field 7 = 8916
+go record 8870 field 8 = 7813
+go record 8870 field 9 = 6710
+go record 8870 field 10 = 5607

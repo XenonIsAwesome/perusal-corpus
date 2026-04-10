@@ -1,0 +1,9 @@
+rs record 5727 field 0 = 7208
+rs record 5727 field 1 = 2962
+rs record 5727 field 2 = 8689
+rs record 5727 field 3 = 4443
+rs record 5727 field 4 = 197
+rs record 5727 field 5 = 5924
+rs record 5727 field 6 = 1678
+rs record 5727 field 7 = 7405
+rs record 5727 field 8 = 3159

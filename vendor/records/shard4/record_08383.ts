@@ -1,0 +1,10 @@
+ts record 8383 field 0 = 5203
+ts record 8383 field 1 = 3613
+ts record 8383 field 2 = 2023
+ts record 8383 field 3 = 433
+ts record 8383 field 4 = 8816
+ts record 8383 field 5 = 7226
+ts record 8383 field 6 = 5636
+ts record 8383 field 7 = 4046
+ts record 8383 field 8 = 2456
+ts record 8383 field 9 = 866

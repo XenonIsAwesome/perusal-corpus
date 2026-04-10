@@ -1,0 +1,14 @@
+md record 9431 field 0 = 8347
+md record 9431 field 1 = 7805
+md record 9431 field 2 = 7263
+md record 9431 field 3 = 6721
+md record 9431 field 4 = 6179
+md record 9431 field 5 = 5637
+md record 9431 field 6 = 5095
+md record 9431 field 7 = 4553
+md record 9431 field 8 = 4011
+md record 9431 field 9 = 3469
+md record 9431 field 10 = 2927
+md record 9431 field 11 = 2385
+md record 9431 field 12 = 1843
+md record 9431 field 13 = 1301

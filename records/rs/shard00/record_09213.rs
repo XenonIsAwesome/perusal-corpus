@@ -1,0 +1,12 @@
+rs record 9213 field 0 = 7693
+rs record 9213 field 1 = 6933
+rs record 9213 field 2 = 6173
+rs record 9213 field 3 = 5413
+rs record 9213 field 4 = 4653
+rs record 9213 field 5 = 3893
+rs record 9213 field 6 = 3133
+rs record 9213 field 7 = 2373
+rs record 9213 field 8 = 1613
+rs record 9213 field 9 = 853
+rs record 9213 field 10 = 93
+rs record 9213 field 11 = 9306

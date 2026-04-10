@@ -1,0 +1,12 @@
+py record 8826 field 0 = 6532
+py record 8826 field 1 = 5385
+py record 8826 field 2 = 4238
+py record 8826 field 3 = 3091
+py record 8826 field 4 = 1944
+py record 8826 field 5 = 797
+py record 8826 field 6 = 9623
+py record 8826 field 7 = 8476
+py record 8826 field 8 = 7329
+py record 8826 field 9 = 6182
+py record 8826 field 10 = 5035
+py record 8826 field 11 = 3888

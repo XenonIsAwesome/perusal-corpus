@@ -1,0 +1,13 @@
+ts record 9565 field 0 = 8749
+ts record 9565 field 1 = 8341
+ts record 9565 field 2 = 7933
+ts record 9565 field 3 = 7525
+ts record 9565 field 4 = 7117
+ts record 9565 field 5 = 6709
+ts record 9565 field 6 = 6301
+ts record 9565 field 7 = 5893
+ts record 9565 field 8 = 5485
+ts record 9565 field 9 = 5077
+ts record 9565 field 10 = 4669
+ts record 9565 field 11 = 4261
+ts record 9565 field 12 = 3853

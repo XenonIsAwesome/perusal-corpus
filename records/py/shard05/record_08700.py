@@ -1,0 +1,12 @@
+py record 8700 field 0 = 6154
+py record 8700 field 1 = 4881
+py record 8700 field 2 = 3608
+py record 8700 field 3 = 2335
+py record 8700 field 4 = 1062
+py record 8700 field 5 = 9762
+py record 8700 field 6 = 8489
+py record 8700 field 7 = 7216
+py record 8700 field 8 = 5943
+py record 8700 field 9 = 4670
+py record 8700 field 10 = 3397
+py record 8700 field 11 = 2124

@@ -1,0 +1,14 @@
+go record 8432 field 0 = 5350
+go record 8432 field 1 = 3809
+go record 8432 field 2 = 2268
+go record 8432 field 3 = 727
+go record 8432 field 4 = 9159
+go record 8432 field 5 = 7618
+go record 8432 field 6 = 6077
+go record 8432 field 7 = 4536
+go record 8432 field 8 = 2995
+go record 8432 field 9 = 1454
+go record 8432 field 10 = 9886
+go record 8432 field 11 = 8345
+go record 8432 field 12 = 6804
+go record 8432 field 13 = 5263

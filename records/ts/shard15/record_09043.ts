@@ -1,0 +1,13 @@
+ts record 9043 field 0 = 7183
+ts record 9043 field 1 = 6253
+ts record 9043 field 2 = 5323
+ts record 9043 field 3 = 4393
+ts record 9043 field 4 = 3463
+ts record 9043 field 5 = 2533
+ts record 9043 field 6 = 1603
+ts record 9043 field 7 = 673
+ts record 9043 field 8 = 9716
+ts record 9043 field 9 = 8786
+ts record 9043 field 10 = 7856
+ts record 9043 field 11 = 6926
+ts record 9043 field 12 = 5996

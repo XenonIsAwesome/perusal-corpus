@@ -1,0 +1,14 @@
+go record 8828 field 0 = 6538
+go record 8828 field 1 = 5393
+go record 8828 field 2 = 4248
+go record 8828 field 3 = 3103
+go record 8828 field 4 = 1958
+go record 8828 field 5 = 813
+go record 8828 field 6 = 9641
+go record 8828 field 7 = 8496
+go record 8828 field 8 = 7351
+go record 8828 field 9 = 6206
+go record 8828 field 10 = 5061
+go record 8828 field 11 = 3916
+go record 8828 field 12 = 2771
+go record 8828 field 13 = 1626

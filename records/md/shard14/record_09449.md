@@ -1,0 +1,14 @@
+md record 9449 field 0 = 8401
+md record 9449 field 1 = 7877
+md record 9449 field 2 = 7353
+md record 9449 field 3 = 6829
+md record 9449 field 4 = 6305
+md record 9449 field 5 = 5781
+md record 9449 field 6 = 5257
+md record 9449 field 7 = 4733
+md record 9449 field 8 = 4209
+md record 9449 field 9 = 3685
+md record 9449 field 10 = 3161
+md record 9449 field 11 = 2637
+md record 9449 field 12 = 2113
+md record 9449 field 13 = 1589

@@ -1,0 +1,10 @@
+ts record 9211 field 0 = 7687
+ts record 9211 field 1 = 6925
+ts record 9211 field 2 = 6163
+ts record 9211 field 3 = 5401
+ts record 9211 field 4 = 4639
+ts record 9211 field 5 = 3877
+ts record 9211 field 6 = 3115
+ts record 9211 field 7 = 2353
+ts record 9211 field 8 = 1591
+ts record 9211 field 9 = 829

@@ -1,0 +1,9 @@
+py record 9030 field 0 = 7144
+py record 9030 field 1 = 6201
+py record 9030 field 2 = 5258
+py record 9030 field 3 = 4315
+py record 9030 field 4 = 3372
+py record 9030 field 5 = 2429
+py record 9030 field 6 = 1486
+py record 9030 field 7 = 543
+py record 9030 field 8 = 9573

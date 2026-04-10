@@ -1,0 +1,14 @@
+go record 9260 field 0 = 7834
+go record 9260 field 1 = 7121
+go record 9260 field 2 = 6408
+go record 9260 field 3 = 5695
+go record 9260 field 4 = 4982
+go record 9260 field 5 = 4269
+go record 9260 field 6 = 3556
+go record 9260 field 7 = 2843
+go record 9260 field 8 = 2130
+go record 9260 field 9 = 1417
+go record 9260 field 10 = 704
+go record 9260 field 11 = 9964
+go record 9260 field 12 = 9251
+go record 9260 field 13 = 8538

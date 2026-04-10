@@ -1,0 +1,12 @@
+rs record 9411 field 0 = 8287
+rs record 9411 field 1 = 7725
+rs record 9411 field 2 = 7163
+rs record 9411 field 3 = 6601
+rs record 9411 field 4 = 6039
+rs record 9411 field 5 = 5477
+rs record 9411 field 6 = 4915
+rs record 9411 field 7 = 4353
+rs record 9411 field 8 = 3791
+rs record 9411 field 9 = 3229
+rs record 9411 field 10 = 2667
+rs record 9411 field 11 = 2105

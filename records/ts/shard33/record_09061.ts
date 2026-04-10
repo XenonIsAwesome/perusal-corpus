@@ -1,0 +1,13 @@
+ts record 9061 field 0 = 7237
+ts record 9061 field 1 = 6325
+ts record 9061 field 2 = 5413
+ts record 9061 field 3 = 4501
+ts record 9061 field 4 = 3589
+ts record 9061 field 5 = 2677
+ts record 9061 field 6 = 1765
+ts record 9061 field 7 = 853
+ts record 9061 field 8 = 9914
+ts record 9061 field 9 = 9002
+ts record 9061 field 10 = 8090
+ts record 9061 field 11 = 7178
+ts record 9061 field 12 = 6266

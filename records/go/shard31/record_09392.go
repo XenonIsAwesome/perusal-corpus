@@ -1,0 +1,11 @@
+go record 9392 field 0 = 8230
+go record 9392 field 1 = 7649
+go record 9392 field 2 = 7068
+go record 9392 field 3 = 6487
+go record 9392 field 4 = 5906
+go record 9392 field 5 = 5325
+go record 9392 field 6 = 4744
+go record 9392 field 7 = 4163
+go record 9392 field 8 = 3582
+go record 9392 field 9 = 3001
+go record 9392 field 10 = 2420

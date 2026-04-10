@@ -1,0 +1,12 @@
+py record 9276 field 0 = 7882
+py record 9276 field 1 = 7185
+py record 9276 field 2 = 6488
+py record 9276 field 3 = 5791
+py record 9276 field 4 = 5094
+py record 9276 field 5 = 4397
+py record 9276 field 6 = 3700
+py record 9276 field 7 = 3003
+py record 9276 field 8 = 2306
+py record 9276 field 9 = 1609
+py record 9276 field 10 = 912
+py record 9276 field 11 = 215

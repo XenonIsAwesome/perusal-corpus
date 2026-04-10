@@ -1,0 +1,9 @@
+rs record 9093 field 0 = 7333
+rs record 9093 field 1 = 6453
+rs record 9093 field 2 = 5573
+rs record 9093 field 3 = 4693
+rs record 9093 field 4 = 3813
+rs record 9093 field 5 = 2933
+rs record 9093 field 6 = 2053
+rs record 9093 field 7 = 1173
+rs record 9093 field 8 = 293

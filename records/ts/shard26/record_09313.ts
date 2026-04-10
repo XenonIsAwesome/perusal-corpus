@@ -1,0 +1,13 @@
+ts record 9313 field 0 = 7993
+ts record 9313 field 1 = 7333
+ts record 9313 field 2 = 6673
+ts record 9313 field 3 = 6013
+ts record 9313 field 4 = 5353
+ts record 9313 field 5 = 4693
+ts record 9313 field 6 = 4033
+ts record 9313 field 7 = 3373
+ts record 9313 field 8 = 2713
+ts record 9313 field 9 = 2053
+ts record 9313 field 10 = 1393
+ts record 9313 field 11 = 733
+ts record 9313 field 12 = 73

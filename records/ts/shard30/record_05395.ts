@@ -1,0 +1,10 @@
+ts record 5395 field 0 = 6212
+ts record 5395 field 1 = 1634
+ts record 5395 field 2 = 7029
+ts record 5395 field 3 = 2451
+ts record 5395 field 4 = 7846
+ts record 5395 field 5 = 3268
+ts record 5395 field 6 = 8663
+ts record 5395 field 7 = 4085
+ts record 5395 field 8 = 9480
+ts record 5395 field 9 = 4902

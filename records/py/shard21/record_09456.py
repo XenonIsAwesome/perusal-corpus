@@ -1,0 +1,12 @@
+py record 9456 field 0 = 8422
+py record 9456 field 1 = 7905
+py record 9456 field 2 = 7388
+py record 9456 field 3 = 6871
+py record 9456 field 4 = 6354
+py record 9456 field 5 = 5837
+py record 9456 field 6 = 5320
+py record 9456 field 7 = 4803
+py record 9456 field 8 = 4286
+py record 9456 field 9 = 3769
+py record 9456 field 10 = 3252
+py record 9456 field 11 = 2735

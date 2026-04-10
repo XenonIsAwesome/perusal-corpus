@@ -1,0 +1,12 @@
+rs record 9051 field 0 = 7207
+rs record 9051 field 1 = 6285
+rs record 9051 field 2 = 5363
+rs record 9051 field 3 = 4441
+rs record 9051 field 4 = 3519
+rs record 9051 field 5 = 2597
+rs record 9051 field 6 = 1675
+rs record 9051 field 7 = 753
+rs record 9051 field 8 = 9804
+rs record 9051 field 9 = 8882
+rs record 9051 field 10 = 7960
+rs record 9051 field 11 = 7038

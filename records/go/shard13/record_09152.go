@@ -1,0 +1,14 @@
+go record 9152 field 0 = 7510
+go record 9152 field 1 = 6689
+go record 9152 field 2 = 5868
+go record 9152 field 3 = 5047
+go record 9152 field 4 = 4226
+go record 9152 field 5 = 3405
+go record 9152 field 6 = 2584
+go record 9152 field 7 = 1763
+go record 9152 field 8 = 942
+go record 9152 field 9 = 121
+go record 9152 field 10 = 9273
+go record 9152 field 11 = 8452
+go record 9152 field 12 = 7631
+go record 9152 field 13 = 6810

@@ -1,0 +1,9 @@
+py record 8922 field 0 = 6820
+py record 8922 field 1 = 5769
+py record 8922 field 2 = 4718
+py record 8922 field 3 = 3667
+py record 8922 field 4 = 2616
+py record 8922 field 5 = 1565
+py record 8922 field 6 = 514
+py record 8922 field 7 = 9436
+py record 8922 field 8 = 8385

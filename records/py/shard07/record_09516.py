@@ -1,0 +1,9 @@
+py record 9516 field 0 = 8602
+py record 9516 field 1 = 8145
+py record 9516 field 2 = 7688
+py record 9516 field 3 = 7231
+py record 9516 field 4 = 6774
+py record 9516 field 5 = 6317
+py record 9516 field 6 = 5860
+py record 9516 field 7 = 5403
+py record 9516 field 8 = 4946

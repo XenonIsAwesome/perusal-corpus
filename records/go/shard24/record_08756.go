@@ -1,0 +1,14 @@
+go record 8756 field 0 = 6322
+go record 8756 field 1 = 5105
+go record 8756 field 2 = 3888
+go record 8756 field 3 = 2671
+go record 8756 field 4 = 1454
+go record 8756 field 5 = 237
+go record 8756 field 6 = 8993
+go record 8756 field 7 = 7776
+go record 8756 field 8 = 6559
+go record 8756 field 9 = 5342
+go record 8756 field 10 = 4125
+go record 8756 field 11 = 2908
+go record 8756 field 12 = 1691
+go record 8756 field 13 = 474

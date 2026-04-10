@@ -1,0 +1,14 @@
+md record 9107 field 0 = 7375
+md record 9107 field 1 = 6509
+md record 9107 field 2 = 5643
+md record 9107 field 3 = 4777
+md record 9107 field 4 = 3911
+md record 9107 field 5 = 3045
+md record 9107 field 6 = 2179
+md record 9107 field 7 = 1313
+md record 9107 field 8 = 447
+md record 9107 field 9 = 9554
+md record 9107 field 10 = 8688
+md record 9107 field 11 = 7822
+md record 9107 field 12 = 6956
+md record 9107 field 13 = 6090

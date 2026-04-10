@@ -1,0 +1,11 @@
+go record 8510 field 0 = 5584
+go record 8510 field 1 = 4121
+go record 8510 field 2 = 2658
+go record 8510 field 3 = 1195
+go record 8510 field 4 = 9705
+go record 8510 field 5 = 8242
+go record 8510 field 6 = 6779
+go record 8510 field 7 = 5316
+go record 8510 field 8 = 3853
+go record 8510 field 9 = 2390
+go record 8510 field 10 = 927

@@ -1,0 +1,14 @@
+go record 8540 field 0 = 5674
+go record 8540 field 1 = 4241
+go record 8540 field 2 = 2808
+go record 8540 field 3 = 1375
+go record 8540 field 4 = 9915
+go record 8540 field 5 = 8482
+go record 8540 field 6 = 7049
+go record 8540 field 7 = 5616
+go record 8540 field 8 = 4183
+go record 8540 field 9 = 2750
+go record 8540 field 10 = 1317
+go record 8540 field 11 = 9857
+go record 8540 field 12 = 8424
+go record 8540 field 13 = 6991

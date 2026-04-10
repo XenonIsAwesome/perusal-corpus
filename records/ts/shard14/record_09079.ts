@@ -1,0 +1,13 @@
+ts record 9079 field 0 = 7291
+ts record 9079 field 1 = 6397
+ts record 9079 field 2 = 5503
+ts record 9079 field 3 = 4609
+ts record 9079 field 4 = 3715
+ts record 9079 field 5 = 2821
+ts record 9079 field 6 = 1927
+ts record 9079 field 7 = 1033
+ts record 9079 field 8 = 139
+ts record 9079 field 9 = 9218
+ts record 9079 field 10 = 8324
+ts record 9079 field 11 = 7430
+ts record 9079 field 12 = 6536

@@ -1,0 +1,14 @@
+go record 8864 field 0 = 6646
+go record 8864 field 1 = 5537
+go record 8864 field 2 = 4428
+go record 8864 field 3 = 3319
+go record 8864 field 4 = 2210
+go record 8864 field 5 = 1101
+go record 8864 field 6 = 9965
+go record 8864 field 7 = 8856
+go record 8864 field 8 = 7747
+go record 8864 field 9 = 6638
+go record 8864 field 10 = 5529
+go record 8864 field 11 = 4420
+go record 8864 field 12 = 3311
+go record 8864 field 13 = 2202

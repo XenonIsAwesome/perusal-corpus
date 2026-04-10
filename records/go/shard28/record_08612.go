@@ -1,0 +1,14 @@
+go record 8612 field 0 = 5890
+go record 8612 field 1 = 4529
+go record 8612 field 2 = 3168
+go record 8612 field 3 = 1807
+go record 8612 field 4 = 446
+go record 8612 field 5 = 9058
+go record 8612 field 6 = 7697
+go record 8612 field 7 = 6336
+go record 8612 field 8 = 4975
+go record 8612 field 9 = 3614
+go record 8612 field 10 = 2253
+go record 8612 field 11 = 892
+go record 8612 field 12 = 9504
+go record 8612 field 13 = 8143

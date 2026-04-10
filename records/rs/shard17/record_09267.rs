@@ -1,0 +1,12 @@
+rs record 9267 field 0 = 7855
+rs record 9267 field 1 = 7149
+rs record 9267 field 2 = 6443
+rs record 9267 field 3 = 5737
+rs record 9267 field 4 = 5031
+rs record 9267 field 5 = 4325
+rs record 9267 field 6 = 3619
+rs record 9267 field 7 = 2913
+rs record 9267 field 8 = 2207
+rs record 9267 field 9 = 1501
+rs record 9267 field 10 = 795
+rs record 9267 field 11 = 89

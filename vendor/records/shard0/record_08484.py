@@ -1,0 +1,12 @@
+py record 8484 field 0 = 5506
+py record 8484 field 1 = 4017
+py record 8484 field 2 = 2528
+py record 8484 field 3 = 1039
+py record 8484 field 4 = 9523
+py record 8484 field 5 = 8034
+py record 8484 field 6 = 6545
+py record 8484 field 7 = 5056
+py record 8484 field 8 = 3567
+py record 8484 field 9 = 2078
+py record 8484 field 10 = 589
+py record 8484 field 11 = 9073

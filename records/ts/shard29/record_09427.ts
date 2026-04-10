@@ -1,0 +1,10 @@
+ts record 9427 field 0 = 8335
+ts record 9427 field 1 = 7789
+ts record 9427 field 2 = 7243
+ts record 9427 field 3 = 6697
+ts record 9427 field 4 = 6151
+ts record 9427 field 5 = 5605
+ts record 9427 field 6 = 5059
+ts record 9427 field 7 = 4513
+ts record 9427 field 8 = 3967
+ts record 9427 field 9 = 3421

@@ -1,0 +1,11 @@
+go record 9194 field 0 = 7636
+go record 9194 field 1 = 6857
+go record 9194 field 2 = 6078
+go record 9194 field 3 = 5299
+go record 9194 field 4 = 4520
+go record 9194 field 5 = 3741
+go record 9194 field 6 = 2962
+go record 9194 field 7 = 2183
+go record 9194 field 8 = 1404
+go record 9194 field 9 = 625
+go record 9194 field 10 = 9819

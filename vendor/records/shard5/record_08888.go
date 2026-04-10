@@ -1,0 +1,11 @@
+go record 8888 field 0 = 6718
+go record 8888 field 1 = 5633
+go record 8888 field 2 = 4548
+go record 8888 field 3 = 3463
+go record 8888 field 4 = 2378
+go record 8888 field 5 = 1293
+go record 8888 field 6 = 208
+go record 8888 field 7 = 9096
+go record 8888 field 8 = 8011
+go record 8888 field 9 = 6926
+go record 8888 field 10 = 5841

@@ -1,0 +1,11 @@
+go record 9572 field 0 = 8770
+go record 9572 field 1 = 8369
+go record 9572 field 2 = 7968
+go record 9572 field 3 = 7567
+go record 9572 field 4 = 7166
+go record 9572 field 5 = 6765
+go record 9572 field 6 = 6364
+go record 9572 field 7 = 5963
+go record 9572 field 8 = 5562
+go record 9572 field 9 = 5161
+go record 9572 field 10 = 4760

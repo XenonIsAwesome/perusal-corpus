@@ -1,0 +1,12 @@
+rs record 7719 field 0 = 3211
+rs record 7719 field 1 = 957
+rs record 7719 field 2 = 8676
+rs record 7719 field 3 = 6422
+rs record 7719 field 4 = 4168
+rs record 7719 field 5 = 1914
+rs record 7719 field 6 = 9633
+rs record 7719 field 7 = 7379
+rs record 7719 field 8 = 5125
+rs record 7719 field 9 = 2871
+rs record 7719 field 10 = 617
+rs record 7719 field 11 = 8336

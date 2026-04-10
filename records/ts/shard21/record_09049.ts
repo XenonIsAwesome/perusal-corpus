@@ -1,0 +1,10 @@
+ts record 9049 field 0 = 7201
+ts record 9049 field 1 = 6277
+ts record 9049 field 2 = 5353
+ts record 9049 field 3 = 4429
+ts record 9049 field 4 = 3505
+ts record 9049 field 5 = 2581
+ts record 9049 field 6 = 1657
+ts record 9049 field 7 = 733
+ts record 9049 field 8 = 9782
+ts record 9049 field 9 = 8858

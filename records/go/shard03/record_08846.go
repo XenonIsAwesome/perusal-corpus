@@ -1,0 +1,14 @@
+go record 8846 field 0 = 6592
+go record 8846 field 1 = 5465
+go record 8846 field 2 = 4338
+go record 8846 field 3 = 3211
+go record 8846 field 4 = 2084
+go record 8846 field 5 = 957
+go record 8846 field 6 = 9803
+go record 8846 field 7 = 8676
+go record 8846 field 8 = 7549
+go record 8846 field 9 = 6422
+go record 8846 field 10 = 5295
+go record 8846 field 11 = 4168
+go record 8846 field 12 = 3041
+go record 8846 field 13 = 1914

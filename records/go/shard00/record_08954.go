@@ -1,0 +1,14 @@
+go record 8954 field 0 = 6916
+go record 8954 field 1 = 5897
+go record 8954 field 2 = 4878
+go record 8954 field 3 = 3859
+go record 8954 field 4 = 2840
+go record 8954 field 5 = 1821
+go record 8954 field 6 = 802
+go record 8954 field 7 = 9756
+go record 8954 field 8 = 8737
+go record 8954 field 9 = 7718
+go record 8954 field 10 = 6699
+go record 8954 field 11 = 5680
+go record 8954 field 12 = 4661
+go record 8954 field 13 = 3642

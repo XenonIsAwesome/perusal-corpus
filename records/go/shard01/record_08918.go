@@ -1,0 +1,14 @@
+go record 8918 field 0 = 6808
+go record 8918 field 1 = 5753
+go record 8918 field 2 = 4698
+go record 8918 field 3 = 3643
+go record 8918 field 4 = 2588
+go record 8918 field 5 = 1533
+go record 8918 field 6 = 478
+go record 8918 field 7 = 9396
+go record 8918 field 8 = 8341
+go record 8918 field 9 = 7286
+go record 8918 field 10 = 6231
+go record 8918 field 11 = 5176
+go record 8918 field 12 = 4121
+go record 8918 field 13 = 3066

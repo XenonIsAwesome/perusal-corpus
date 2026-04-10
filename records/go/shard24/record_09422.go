@@ -1,0 +1,14 @@
+go record 9422 field 0 = 8320
+go record 9422 field 1 = 7769
+go record 9422 field 2 = 7218
+go record 9422 field 3 = 6667
+go record 9422 field 4 = 6116
+go record 9422 field 5 = 5565
+go record 9422 field 6 = 5014
+go record 9422 field 7 = 4463
+go record 9422 field 8 = 3912
+go record 9422 field 9 = 3361
+go record 9422 field 10 = 2810
+go record 9422 field 11 = 2259
+go record 9422 field 12 = 1708
+go record 9422 field 13 = 1157

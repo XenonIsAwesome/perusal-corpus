@@ -1,0 +1,11 @@
+go record 8492 field 0 = 5530
+go record 8492 field 1 = 4049
+go record 8492 field 2 = 2568
+go record 8492 field 3 = 1087
+go record 8492 field 4 = 9579
+go record 8492 field 5 = 8098
+go record 8492 field 6 = 6617
+go record 8492 field 7 = 5136
+go record 8492 field 8 = 3655
+go record 8492 field 9 = 2174
+go record 8492 field 10 = 693

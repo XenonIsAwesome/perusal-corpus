@@ -1,0 +1,11 @@
+go record 8672 field 0 = 6070
+go record 8672 field 1 = 4769
+go record 8672 field 2 = 3468
+go record 8672 field 3 = 2167
+go record 8672 field 4 = 866
+go record 8672 field 5 = 9538
+go record 8672 field 6 = 8237
+go record 8672 field 7 = 6936
+go record 8672 field 8 = 5635
+go record 8672 field 9 = 4334
+go record 8672 field 10 = 3033

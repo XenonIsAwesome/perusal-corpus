@@ -1,0 +1,14 @@
+go record 9512 field 0 = 8590
+go record 9512 field 1 = 8129
+go record 9512 field 2 = 7668
+go record 9512 field 3 = 7207
+go record 9512 field 4 = 6746
+go record 9512 field 5 = 6285
+go record 9512 field 6 = 5824
+go record 9512 field 7 = 5363
+go record 9512 field 8 = 4902
+go record 9512 field 9 = 4441
+go record 9512 field 10 = 3980
+go record 9512 field 11 = 3519
+go record 9512 field 12 = 3058
+go record 9512 field 13 = 2597

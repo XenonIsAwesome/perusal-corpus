@@ -1,0 +1,12 @@
+rs record 9573 field 0 = 8773
+rs record 9573 field 1 = 8373
+rs record 9573 field 2 = 7973
+rs record 9573 field 3 = 7573
+rs record 9573 field 4 = 7173
+rs record 9573 field 5 = 6773
+rs record 9573 field 6 = 6373
+rs record 9573 field 7 = 5973
+rs record 9573 field 8 = 5573
+rs record 9573 field 9 = 5173
+rs record 9573 field 10 = 4773
+rs record 9573 field 11 = 4373

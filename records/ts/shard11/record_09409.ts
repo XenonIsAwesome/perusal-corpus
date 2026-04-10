@@ -1,0 +1,10 @@
+ts record 9409 field 0 = 8281
+ts record 9409 field 1 = 7717
+ts record 9409 field 2 = 7153
+ts record 9409 field 3 = 6589
+ts record 9409 field 4 = 6025
+ts record 9409 field 5 = 5461
+ts record 9409 field 6 = 4897
+ts record 9409 field 7 = 4333
+ts record 9409 field 8 = 3769
+ts record 9409 field 9 = 3205

@@ -1,0 +1,14 @@
+go record 8630 field 0 = 5944
+go record 8630 field 1 = 4601
+go record 8630 field 2 = 3258
+go record 8630 field 3 = 1915
+go record 8630 field 4 = 572
+go record 8630 field 5 = 9202
+go record 8630 field 6 = 7859
+go record 8630 field 7 = 6516
+go record 8630 field 8 = 5173
+go record 8630 field 9 = 3830
+go record 8630 field 10 = 2487
+go record 8630 field 11 = 1144
+go record 8630 field 12 = 9774
+go record 8630 field 13 = 8431

@@ -1,0 +1,9 @@
+rs record 9363 field 0 = 8143
+rs record 9363 field 1 = 7533
+rs record 9363 field 2 = 6923
+rs record 9363 field 3 = 6313
+rs record 9363 field 4 = 5703
+rs record 9363 field 5 = 5093
+rs record 9363 field 6 = 4483
+rs record 9363 field 7 = 3873
+rs record 9363 field 8 = 3263

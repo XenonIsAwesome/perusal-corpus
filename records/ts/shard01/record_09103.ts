@@ -1,0 +1,10 @@
+ts record 9103 field 0 = 7363
+ts record 9103 field 1 = 6493
+ts record 9103 field 2 = 5623
+ts record 9103 field 3 = 4753
+ts record 9103 field 4 = 3883
+ts record 9103 field 5 = 3013
+ts record 9103 field 6 = 2143
+ts record 9103 field 7 = 1273
+ts record 9103 field 8 = 403
+ts record 9103 field 9 = 9506

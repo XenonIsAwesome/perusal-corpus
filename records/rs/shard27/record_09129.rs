@@ -1,0 +1,9 @@
+rs record 9129 field 0 = 7441
+rs record 9129 field 1 = 6597
+rs record 9129 field 2 = 5753
+rs record 9129 field 3 = 4909
+rs record 9129 field 4 = 4065
+rs record 9129 field 5 = 3221
+rs record 9129 field 6 = 2377
+rs record 9129 field 7 = 1533
+rs record 9129 field 8 = 689

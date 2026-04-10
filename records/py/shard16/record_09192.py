@@ -1,0 +1,9 @@
+py record 9192 field 0 = 7630
+py record 9192 field 1 = 6849
+py record 9192 field 2 = 6068
+py record 9192 field 3 = 5287
+py record 9192 field 4 = 4506
+py record 9192 field 5 = 3725
+py record 9192 field 6 = 2944
+py record 9192 field 7 = 2163
+py record 9192 field 8 = 1382

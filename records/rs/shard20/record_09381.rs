@@ -1,0 +1,9 @@
+rs record 9381 field 0 = 8197
+rs record 9381 field 1 = 7605
+rs record 9381 field 2 = 7013
+rs record 9381 field 3 = 6421
+rs record 9381 field 4 = 5829
+rs record 9381 field 5 = 5237
+rs record 9381 field 6 = 4645
+rs record 9381 field 7 = 4053
+rs record 9381 field 8 = 3461

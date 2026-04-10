@@ -1,0 +1,12 @@
+rs record 9015 field 0 = 7099
+rs record 9015 field 1 = 6141
+rs record 9015 field 2 = 5183
+rs record 9015 field 3 = 4225
+rs record 9015 field 4 = 3267
+rs record 9015 field 5 = 2309
+rs record 9015 field 6 = 1351
+rs record 9015 field 7 = 393
+rs record 9015 field 8 = 9408
+rs record 9015 field 9 = 8450
+rs record 9015 field 10 = 7492
+rs record 9015 field 11 = 6534

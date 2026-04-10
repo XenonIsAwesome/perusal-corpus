@@ -1,0 +1,11 @@
+go record 9230 field 0 = 7744
+go record 9230 field 1 = 7001
+go record 9230 field 2 = 6258
+go record 9230 field 3 = 5515
+go record 9230 field 4 = 4772
+go record 9230 field 5 = 4029
+go record 9230 field 6 = 3286
+go record 9230 field 7 = 2543
+go record 9230 field 8 = 1800
+go record 9230 field 9 = 1057
+go record 9230 field 10 = 314

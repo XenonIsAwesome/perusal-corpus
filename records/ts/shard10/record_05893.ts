@@ -1,0 +1,13 @@
+ts record 5893 field 0 = 7706
+ts record 5893 field 1 = 3626
+ts record 5893 field 2 = 9519
+ts record 5893 field 3 = 5439
+ts record 5893 field 4 = 1359
+ts record 5893 field 5 = 7252
+ts record 5893 field 6 = 3172
+ts record 5893 field 7 = 9065
+ts record 5893 field 8 = 4985
+ts record 5893 field 9 = 905
+ts record 5893 field 10 = 6798
+ts record 5893 field 11 = 2718
+ts record 5893 field 12 = 8611

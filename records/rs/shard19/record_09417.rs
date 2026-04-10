@@ -1,0 +1,9 @@
+rs record 9417 field 0 = 8305
+rs record 9417 field 1 = 7749
+rs record 9417 field 2 = 7193
+rs record 9417 field 3 = 6637
+rs record 9417 field 4 = 6081
+rs record 9417 field 5 = 5525
+rs record 9417 field 6 = 4969
+rs record 9417 field 7 = 4413
+rs record 9417 field 8 = 3857

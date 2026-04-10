@@ -1,0 +1,14 @@
+go record 8576 field 0 = 5782
+go record 8576 field 1 = 4385
+go record 8576 field 2 = 2988
+go record 8576 field 3 = 1591
+go record 8576 field 4 = 194
+go record 8576 field 5 = 8770
+go record 8576 field 6 = 7373
+go record 8576 field 7 = 5976
+go record 8576 field 8 = 4579
+go record 8576 field 9 = 3182
+go record 8576 field 10 = 1785
+go record 8576 field 11 = 388
+go record 8576 field 12 = 8964
+go record 8576 field 13 = 7567

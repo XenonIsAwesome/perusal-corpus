@@ -1,0 +1,9 @@
+py record 9066 field 0 = 7252
+py record 9066 field 1 = 6345
+py record 9066 field 2 = 5438
+py record 9066 field 3 = 4531
+py record 9066 field 4 = 3624
+py record 9066 field 5 = 2717
+py record 9066 field 6 = 1810
+py record 9066 field 7 = 903
+py record 9066 field 8 = 9969

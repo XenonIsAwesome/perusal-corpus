@@ -1,0 +1,9 @@
+py record 8724 field 0 = 6226
+py record 8724 field 1 = 4977
+py record 8724 field 2 = 3728
+py record 8724 field 3 = 2479
+py record 8724 field 4 = 1230
+py record 8724 field 5 = 9954
+py record 8724 field 6 = 8705
+py record 8724 field 7 = 7456
+py record 8724 field 8 = 6207

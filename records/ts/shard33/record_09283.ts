@@ -1,0 +1,10 @@
+ts record 9283 field 0 = 7903
+ts record 9283 field 1 = 7213
+ts record 9283 field 2 = 6523
+ts record 9283 field 3 = 5833
+ts record 9283 field 4 = 5143
+ts record 9283 field 5 = 4453
+ts record 9283 field 6 = 3763
+ts record 9283 field 7 = 3073
+ts record 9283 field 8 = 2383
+ts record 9283 field 9 = 1693

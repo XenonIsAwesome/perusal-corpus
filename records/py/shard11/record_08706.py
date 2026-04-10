@@ -1,0 +1,9 @@
+py record 8706 field 0 = 6172
+py record 8706 field 1 = 4905
+py record 8706 field 2 = 3638
+py record 8706 field 3 = 2371
+py record 8706 field 4 = 1104
+py record 8706 field 5 = 9810
+py record 8706 field 6 = 8543
+py record 8706 field 7 = 7276
+py record 8706 field 8 = 6009

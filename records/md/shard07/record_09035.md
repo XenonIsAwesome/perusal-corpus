@@ -1,0 +1,14 @@
+md record 9035 field 0 = 7159
+md record 9035 field 1 = 6221
+md record 9035 field 2 = 5283
+md record 9035 field 3 = 4345
+md record 9035 field 4 = 3407
+md record 9035 field 5 = 2469
+md record 9035 field 6 = 1531
+md record 9035 field 7 = 593
+md record 9035 field 8 = 9628
+md record 9035 field 9 = 8690
+md record 9035 field 10 = 7752
+md record 9035 field 11 = 6814
+md record 9035 field 12 = 5876
+md record 9035 field 13 = 4938

@@ -1,0 +1,12 @@
+py record 9510 field 0 = 8584
+py record 9510 field 1 = 8121
+py record 9510 field 2 = 7658
+py record 9510 field 3 = 7195
+py record 9510 field 4 = 6732
+py record 9510 field 5 = 6269
+py record 9510 field 6 = 5806
+py record 9510 field 7 = 5343
+py record 9510 field 8 = 4880
+py record 9510 field 9 = 4417
+py record 9510 field 10 = 3954
+py record 9510 field 11 = 3491

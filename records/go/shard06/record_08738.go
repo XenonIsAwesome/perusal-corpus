@@ -1,0 +1,14 @@
+go record 8738 field 0 = 6268
+go record 8738 field 1 = 5033
+go record 8738 field 2 = 3798
+go record 8738 field 3 = 2563
+go record 8738 field 4 = 1328
+go record 8738 field 5 = 93
+go record 8738 field 6 = 8831
+go record 8738 field 7 = 7596
+go record 8738 field 8 = 6361
+go record 8738 field 9 = 5126
+go record 8738 field 10 = 3891
+go record 8738 field 11 = 2656
+go record 8738 field 12 = 1421
+go record 8738 field 13 = 186

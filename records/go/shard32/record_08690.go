@@ -1,0 +1,11 @@
+go record 8690 field 0 = 6124
+go record 8690 field 1 = 4841
+go record 8690 field 2 = 3558
+go record 8690 field 3 = 2275
+go record 8690 field 4 = 992
+go record 8690 field 5 = 9682
+go record 8690 field 6 = 8399
+go record 8690 field 7 = 7116
+go record 8690 field 8 = 5833
+go record 8690 field 9 = 4550
+go record 8690 field 10 = 3267

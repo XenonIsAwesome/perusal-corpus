@@ -1,0 +1,11 @@
+md record 9545 field 0 = 8689
+md record 9545 field 1 = 8261
+md record 9545 field 2 = 7833
+md record 9545 field 3 = 7405
+md record 9545 field 4 = 6977
+md record 9545 field 5 = 6549
+md record 9545 field 6 = 6121
+md record 9545 field 7 = 5693
+md record 9545 field 8 = 5265
+md record 9545 field 9 = 4837
+md record 9545 field 10 = 4409

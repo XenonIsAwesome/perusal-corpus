@@ -1,0 +1,14 @@
+go record 9242 field 0 = 7780
+go record 9242 field 1 = 7049
+go record 9242 field 2 = 6318
+go record 9242 field 3 = 5587
+go record 9242 field 4 = 4856
+go record 9242 field 5 = 4125
+go record 9242 field 6 = 3394
+go record 9242 field 7 = 2663
+go record 9242 field 8 = 1932
+go record 9242 field 9 = 1201
+go record 9242 field 10 = 470
+go record 9242 field 11 = 9712
+go record 9242 field 12 = 8981
+go record 9242 field 13 = 8250

@@ -1,0 +1,11 @@
+go record 9248 field 0 = 7798
+go record 9248 field 1 = 7073
+go record 9248 field 2 = 6348
+go record 9248 field 3 = 5623
+go record 9248 field 4 = 4898
+go record 9248 field 5 = 4173
+go record 9248 field 6 = 3448
+go record 9248 field 7 = 2723
+go record 9248 field 8 = 1998
+go record 9248 field 9 = 1273
+go record 9248 field 10 = 548

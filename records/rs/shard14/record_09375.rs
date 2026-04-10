@@ -1,0 +1,12 @@
+rs record 9375 field 0 = 8179
+rs record 9375 field 1 = 7581
+rs record 9375 field 2 = 6983
+rs record 9375 field 3 = 6385
+rs record 9375 field 4 = 5787
+rs record 9375 field 5 = 5189
+rs record 9375 field 6 = 4591
+rs record 9375 field 7 = 3993
+rs record 9375 field 8 = 3395
+rs record 9375 field 9 = 2797
+rs record 9375 field 10 = 2199
+rs record 9375 field 11 = 1601

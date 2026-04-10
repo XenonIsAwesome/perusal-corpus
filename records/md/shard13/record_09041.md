@@ -1,0 +1,11 @@
+md record 9041 field 0 = 7177
+md record 9041 field 1 = 6245
+md record 9041 field 2 = 5313
+md record 9041 field 3 = 4381
+md record 9041 field 4 = 3449
+md record 9041 field 5 = 2517
+md record 9041 field 6 = 1585
+md record 9041 field 7 = 653
+md record 9041 field 8 = 9694
+md record 9041 field 9 = 8762
+md record 9041 field 10 = 7830

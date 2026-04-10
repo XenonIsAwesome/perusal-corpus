@@ -1,0 +1,12 @@
+py record 9312 field 0 = 7990
+py record 9312 field 1 = 7329
+py record 9312 field 2 = 6668
+py record 9312 field 3 = 6007
+py record 9312 field 4 = 5346
+py record 9312 field 5 = 4685
+py record 9312 field 6 = 4024
+py record 9312 field 7 = 3363
+py record 9312 field 8 = 2702
+py record 9312 field 9 = 2041
+py record 9312 field 10 = 1380
+py record 9312 field 11 = 719

@@ -1,0 +1,11 @@
+go record 8906 field 0 = 6772
+go record 8906 field 1 = 5705
+go record 8906 field 2 = 4638
+go record 8906 field 3 = 3571
+go record 8906 field 4 = 2504
+go record 8906 field 5 = 1437
+go record 8906 field 6 = 370
+go record 8906 field 7 = 9276
+go record 8906 field 8 = 8209
+go record 8906 field 9 = 7142
+go record 8906 field 10 = 6075

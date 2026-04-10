@@ -1,0 +1,11 @@
+md record 9113 field 0 = 7393
+md record 9113 field 1 = 6533
+md record 9113 field 2 = 5673
+md record 9113 field 3 = 4813
+md record 9113 field 4 = 3953
+md record 9113 field 5 = 3093
+md record 9113 field 6 = 2233
+md record 9113 field 7 = 1373
+md record 9113 field 8 = 513
+md record 9113 field 9 = 9626
+md record 9113 field 10 = 8766

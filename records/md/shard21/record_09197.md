@@ -1,0 +1,14 @@
+md record 9197 field 0 = 7645
+md record 9197 field 1 = 6869
+md record 9197 field 2 = 6093
+md record 9197 field 3 = 5317
+md record 9197 field 4 = 4541
+md record 9197 field 5 = 3765
+md record 9197 field 6 = 2989
+md record 9197 field 7 = 2213
+md record 9197 field 8 = 1437
+md record 9197 field 9 = 661
+md record 9197 field 10 = 9858
+md record 9197 field 11 = 9082
+md record 9197 field 12 = 8306
+md record 9197 field 13 = 7530

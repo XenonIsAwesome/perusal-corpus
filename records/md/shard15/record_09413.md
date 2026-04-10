@@ -1,0 +1,14 @@
+md record 9413 field 0 = 8293
+md record 9413 field 1 = 7733
+md record 9413 field 2 = 7173
+md record 9413 field 3 = 6613
+md record 9413 field 4 = 6053
+md record 9413 field 5 = 5493
+md record 9413 field 6 = 4933
+md record 9413 field 7 = 4373
+md record 9413 field 8 = 3813
+md record 9413 field 9 = 3253
+md record 9413 field 10 = 2693
+md record 9413 field 11 = 2133
+md record 9413 field 12 = 1573
+md record 9413 field 13 = 1013

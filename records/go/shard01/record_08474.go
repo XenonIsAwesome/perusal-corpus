@@ -1,0 +1,11 @@
+go record 8474 field 0 = 5476
+go record 8474 field 1 = 3977
+go record 8474 field 2 = 2478
+go record 8474 field 3 = 979
+go record 8474 field 4 = 9453
+go record 8474 field 5 = 7954
+go record 8474 field 6 = 6455
+go record 8474 field 7 = 4956
+go record 8474 field 8 = 3457
+go record 8474 field 9 = 1958
+go record 8474 field 10 = 459

@@ -1,0 +1,11 @@
+go record 8600 field 0 = 5854
+go record 8600 field 1 = 4481
+go record 8600 field 2 = 3108
+go record 8600 field 3 = 1735
+go record 8600 field 4 = 362
+go record 8600 field 5 = 8962
+go record 8600 field 6 = 7589
+go record 8600 field 7 = 6216
+go record 8600 field 8 = 4843
+go record 8600 field 9 = 3470
+go record 8600 field 10 = 2097

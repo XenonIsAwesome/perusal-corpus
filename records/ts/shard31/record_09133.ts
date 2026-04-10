@@ -1,0 +1,13 @@
+ts record 9133 field 0 = 7453
+ts record 9133 field 1 = 6613
+ts record 9133 field 2 = 5773
+ts record 9133 field 3 = 4933
+ts record 9133 field 4 = 4093
+ts record 9133 field 5 = 3253
+ts record 9133 field 6 = 2413
+ts record 9133 field 7 = 1573
+ts record 9133 field 8 = 733
+ts record 9133 field 9 = 9866
+ts record 9133 field 10 = 9026
+ts record 9133 field 11 = 8186
+ts record 9133 field 12 = 7346

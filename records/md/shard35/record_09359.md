@@ -1,0 +1,14 @@
+md record 9359 field 0 = 8131
+md record 9359 field 1 = 7517
+md record 9359 field 2 = 6903
+md record 9359 field 3 = 6289
+md record 9359 field 4 = 5675
+md record 9359 field 5 = 5061
+md record 9359 field 6 = 4447
+md record 9359 field 7 = 3833
+md record 9359 field 8 = 3219
+md record 9359 field 9 = 2605
+md record 9359 field 10 = 1991
+md record 9359 field 11 = 1377
+md record 9359 field 12 = 763
+md record 9359 field 13 = 149

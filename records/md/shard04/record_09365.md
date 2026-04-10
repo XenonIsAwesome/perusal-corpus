@@ -1,0 +1,11 @@
+md record 9365 field 0 = 8149
+md record 9365 field 1 = 7541
+md record 9365 field 2 = 6933
+md record 9365 field 3 = 6325
+md record 9365 field 4 = 5717
+md record 9365 field 5 = 5109
+md record 9365 field 6 = 4501
+md record 9365 field 7 = 3893
+md record 9365 field 8 = 3285
+md record 9365 field 9 = 2677
+md record 9365 field 10 = 2069

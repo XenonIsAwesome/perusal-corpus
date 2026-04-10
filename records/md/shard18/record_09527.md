@@ -1,0 +1,11 @@
+md record 9527 field 0 = 8635
+md record 9527 field 1 = 8189
+md record 9527 field 2 = 7743
+md record 9527 field 3 = 7297
+md record 9527 field 4 = 6851
+md record 9527 field 5 = 6405
+md record 9527 field 6 = 5959
+md record 9527 field 7 = 5513
+md record 9527 field 8 = 5067
+md record 9527 field 9 = 4621
+md record 9527 field 10 = 4175

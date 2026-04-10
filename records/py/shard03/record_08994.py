@@ -1,0 +1,9 @@
+py record 8994 field 0 = 7036
+py record 8994 field 1 = 6057
+py record 8994 field 2 = 5078
+py record 8994 field 3 = 4099
+py record 8994 field 4 = 3120
+py record 8994 field 5 = 2141
+py record 8994 field 6 = 1162
+py record 8994 field 7 = 183
+py record 8994 field 8 = 9177

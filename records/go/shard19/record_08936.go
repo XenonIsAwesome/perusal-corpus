@@ -1,0 +1,14 @@
+go record 8936 field 0 = 6862
+go record 8936 field 1 = 5825
+go record 8936 field 2 = 4788
+go record 8936 field 3 = 3751
+go record 8936 field 4 = 2714
+go record 8936 field 5 = 1677
+go record 8936 field 6 = 640
+go record 8936 field 7 = 9576
+go record 8936 field 8 = 8539
+go record 8936 field 9 = 7502
+go record 8936 field 10 = 6465
+go record 8936 field 11 = 5428
+go record 8936 field 12 = 4391
+go record 8936 field 13 = 3354

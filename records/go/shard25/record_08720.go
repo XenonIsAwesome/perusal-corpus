@@ -1,0 +1,14 @@
+go record 8720 field 0 = 6214
+go record 8720 field 1 = 4961
+go record 8720 field 2 = 3708
+go record 8720 field 3 = 2455
+go record 8720 field 4 = 1202
+go record 8720 field 5 = 9922
+go record 8720 field 6 = 8669
+go record 8720 field 7 = 7416
+go record 8720 field 8 = 6163
+go record 8720 field 9 = 4910
+go record 8720 field 10 = 3657
+go record 8720 field 11 = 2404
+go record 8720 field 12 = 1151
+go record 8720 field 13 = 9871

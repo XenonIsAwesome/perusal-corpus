@@ -1,0 +1,10 @@
+ts record 9571 field 0 = 8767
+ts record 9571 field 1 = 8365
+ts record 9571 field 2 = 7963
+ts record 9571 field 3 = 7561
+ts record 9571 field 4 = 7159
+ts record 9571 field 5 = 6757
+ts record 9571 field 6 = 6355
+ts record 9571 field 7 = 5953
+ts record 9571 field 8 = 5551
+ts record 9571 field 9 = 5149

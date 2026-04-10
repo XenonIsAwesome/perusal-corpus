@@ -1,0 +1,12 @@
+rs record 9537 field 0 = 8665
+rs record 9537 field 1 = 8229
+rs record 9537 field 2 = 7793
+rs record 9537 field 3 = 7357
+rs record 9537 field 4 = 6921
+rs record 9537 field 5 = 6485
+rs record 9537 field 6 = 6049
+rs record 9537 field 7 = 5613
+rs record 9537 field 8 = 5177
+rs record 9537 field 9 = 4741
+rs record 9537 field 10 = 4305
+rs record 9537 field 11 = 3869

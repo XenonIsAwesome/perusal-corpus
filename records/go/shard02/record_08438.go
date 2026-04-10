@@ -1,0 +1,11 @@
+go record 8438 field 0 = 5368
+go record 8438 field 1 = 3833
+go record 8438 field 2 = 2298
+go record 8438 field 3 = 763
+go record 8438 field 4 = 9201
+go record 8438 field 5 = 7666
+go record 8438 field 6 = 6131
+go record 8438 field 7 = 4596
+go record 8438 field 8 = 3061
+go record 8438 field 9 = 1526
+go record 8438 field 10 = 9964

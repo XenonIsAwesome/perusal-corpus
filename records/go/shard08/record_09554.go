@@ -1,0 +1,11 @@
+go record 9554 field 0 = 8716
+go record 9554 field 1 = 8297
+go record 9554 field 2 = 7878
+go record 9554 field 3 = 7459
+go record 9554 field 4 = 7040
+go record 9554 field 5 = 6621
+go record 9554 field 6 = 6202
+go record 9554 field 7 = 5783
+go record 9554 field 8 = 5364
+go record 9554 field 9 = 4945
+go record 9554 field 10 = 4526

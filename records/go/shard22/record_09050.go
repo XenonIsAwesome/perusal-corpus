@@ -1,0 +1,11 @@
+go record 9050 field 0 = 7204
+go record 9050 field 1 = 6281
+go record 9050 field 2 = 5358
+go record 9050 field 3 = 4435
+go record 9050 field 4 = 3512
+go record 9050 field 5 = 2589
+go record 9050 field 6 = 1666
+go record 9050 field 7 = 743
+go record 9050 field 8 = 9793
+go record 9050 field 9 = 8870
+go record 9050 field 10 = 7947

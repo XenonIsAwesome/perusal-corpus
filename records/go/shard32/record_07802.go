@@ -1,0 +1,14 @@
+go record 7802 field 0 = 3460
+go record 7802 field 1 = 1289
+go record 7802 field 2 = 9091
+go record 7802 field 3 = 6920
+go record 7802 field 4 = 4749
+go record 7802 field 5 = 2578
+go record 7802 field 6 = 407
+go record 7802 field 7 = 8209
+go record 7802 field 8 = 6038
+go record 7802 field 9 = 3867
+go record 7802 field 10 = 1696
+go record 7802 field 11 = 9498
+go record 7802 field 12 = 7327
+go record 7802 field 13 = 5156

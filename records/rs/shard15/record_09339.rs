@@ -1,0 +1,12 @@
+rs record 9339 field 0 = 8071
+rs record 9339 field 1 = 7437
+rs record 9339 field 2 = 6803
+rs record 9339 field 3 = 6169
+rs record 9339 field 4 = 5535
+rs record 9339 field 5 = 4901
+rs record 9339 field 6 = 4267
+rs record 9339 field 7 = 3633
+rs record 9339 field 8 = 2999
+rs record 9339 field 9 = 2365
+rs record 9339 field 10 = 1731
+rs record 9339 field 11 = 1097

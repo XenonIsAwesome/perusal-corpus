@@ -1,0 +1,12 @@
+rs record 9159 field 0 = 7531
+rs record 9159 field 1 = 6717
+rs record 9159 field 2 = 5903
+rs record 9159 field 3 = 5089
+rs record 9159 field 4 = 4275
+rs record 9159 field 5 = 3461
+rs record 9159 field 6 = 2647
+rs record 9159 field 7 = 1833
+rs record 9159 field 8 = 1019
+rs record 9159 field 9 = 205
+rs record 9159 field 10 = 9364
+rs record 9159 field 11 = 8550

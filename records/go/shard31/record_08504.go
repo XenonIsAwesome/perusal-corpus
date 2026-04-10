@@ -1,0 +1,14 @@
+go record 8504 field 0 = 5566
+go record 8504 field 1 = 4097
+go record 8504 field 2 = 2628
+go record 8504 field 3 = 1159
+go record 8504 field 4 = 9663
+go record 8504 field 5 = 8194
+go record 8504 field 6 = 6725
+go record 8504 field 7 = 5256
+go record 8504 field 8 = 3787
+go record 8504 field 9 = 2318
+go record 8504 field 10 = 849
+go record 8504 field 11 = 9353
+go record 8504 field 12 = 7884
+go record 8504 field 13 = 6415

@@ -1,0 +1,9 @@
+py record 9282 field 0 = 7900
+py record 9282 field 1 = 7209
+py record 9282 field 2 = 6518
+py record 9282 field 3 = 5827
+py record 9282 field 4 = 5136
+py record 9282 field 5 = 4445
+py record 9282 field 6 = 3754
+py record 9282 field 7 = 3063
+py record 9282 field 8 = 2372

@@ -1,0 +1,9 @@
+rs record 4233 field 0 = 2726
+rs record 4233 field 1 = 6959
+rs record 4233 field 2 = 1219
+rs record 4233 field 3 = 5452
+rs record 4233 field 4 = 9685
+rs record 4233 field 5 = 3945
+rs record 4233 field 6 = 8178
+rs record 4233 field 7 = 2438
+rs record 4233 field 8 = 6671

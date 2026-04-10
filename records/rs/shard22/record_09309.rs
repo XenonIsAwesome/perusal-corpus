@@ -1,0 +1,9 @@
+rs record 9309 field 0 = 7981
+rs record 9309 field 1 = 7317
+rs record 9309 field 2 = 6653
+rs record 9309 field 3 = 5989
+rs record 9309 field 4 = 5325
+rs record 9309 field 5 = 4661
+rs record 9309 field 6 = 3997
+rs record 9309 field 7 = 3333
+rs record 9309 field 8 = 2669

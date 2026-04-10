@@ -1,0 +1,10 @@
+ts record 9463 field 0 = 8443
+ts record 9463 field 1 = 7933
+ts record 9463 field 2 = 7423
+ts record 9463 field 3 = 6913
+ts record 9463 field 4 = 6403
+ts record 9463 field 5 = 5893
+ts record 9463 field 6 = 5383
+ts record 9463 field 7 = 4873
+ts record 9463 field 8 = 4363
+ts record 9463 field 9 = 3853

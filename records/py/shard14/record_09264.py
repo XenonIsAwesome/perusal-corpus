@@ -1,0 +1,9 @@
+py record 9264 field 0 = 7846
+py record 9264 field 1 = 7137
+py record 9264 field 2 = 6428
+py record 9264 field 3 = 5719
+py record 9264 field 4 = 5010
+py record 9264 field 5 = 4301
+py record 9264 field 6 = 3592
+py record 9264 field 7 = 2883
+py record 9264 field 8 = 2174

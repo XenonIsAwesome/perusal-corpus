@@ -1,0 +1,9 @@
+py record 9336 field 0 = 8062
+py record 9336 field 1 = 7425
+py record 9336 field 2 = 6788
+py record 9336 field 3 = 6151
+py record 9336 field 4 = 5514
+py record 9336 field 5 = 4877
+py record 9336 field 6 = 4240
+py record 9336 field 7 = 3603
+py record 9336 field 8 = 2966

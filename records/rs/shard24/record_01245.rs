@@ -1,0 +1,9 @@
+rs record 1245 field 0 = 3735
+rs record 1245 field 1 = 4980
+rs record 1245 field 2 = 6225
+rs record 1245 field 3 = 7470
+rs record 1245 field 4 = 8715
+rs record 1245 field 5 = 9960
+rs record 1245 field 6 = 1232
+rs record 1245 field 7 = 2477
+rs record 1245 field 8 = 3722

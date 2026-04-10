@@ -1,0 +1,14 @@
+go record 8666 field 0 = 6052
+go record 8666 field 1 = 4745
+go record 8666 field 2 = 3438
+go record 8666 field 3 = 2131
+go record 8666 field 4 = 824
+go record 8666 field 5 = 9490
+go record 8666 field 6 = 8183
+go record 8666 field 7 = 6876
+go record 8666 field 8 = 5569
+go record 8666 field 9 = 4262
+go record 8666 field 10 = 2955
+go record 8666 field 11 = 1648
+go record 8666 field 12 = 341
+go record 8666 field 13 = 9007

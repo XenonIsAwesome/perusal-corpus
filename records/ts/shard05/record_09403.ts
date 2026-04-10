@@ -1,0 +1,13 @@
+ts record 9403 field 0 = 8263
+ts record 9403 field 1 = 7693
+ts record 9403 field 2 = 7123
+ts record 9403 field 3 = 6553
+ts record 9403 field 4 = 5983
+ts record 9403 field 5 = 5413
+ts record 9403 field 6 = 4843
+ts record 9403 field 7 = 4273
+ts record 9403 field 8 = 3703
+ts record 9403 field 9 = 3133
+ts record 9403 field 10 = 2563
+ts record 9403 field 11 = 1993
+ts record 9403 field 12 = 1423

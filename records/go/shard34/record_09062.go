@@ -1,0 +1,14 @@
+go record 9062 field 0 = 7240
+go record 9062 field 1 = 6329
+go record 9062 field 2 = 5418
+go record 9062 field 3 = 4507
+go record 9062 field 4 = 3596
+go record 9062 field 5 = 2685
+go record 9062 field 6 = 1774
+go record 9062 field 7 = 863
+go record 9062 field 8 = 9925
+go record 9062 field 9 = 9014
+go record 9062 field 10 = 8103
+go record 9062 field 11 = 7192
+go record 9062 field 12 = 6281
+go record 9062 field 13 = 5370

@@ -1,0 +1,11 @@
+go record 9176 field 0 = 7582
+go record 9176 field 1 = 6785
+go record 9176 field 2 = 5988
+go record 9176 field 3 = 5191
+go record 9176 field 4 = 4394
+go record 9176 field 5 = 3597
+go record 9176 field 6 = 2800
+go record 9176 field 7 = 2003
+go record 9176 field 8 = 1206
+go record 9176 field 9 = 409
+go record 9176 field 10 = 9585

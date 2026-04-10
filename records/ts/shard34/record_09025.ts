@@ -1,0 +1,13 @@
+ts record 9025 field 0 = 7129
+ts record 9025 field 1 = 6181
+ts record 9025 field 2 = 5233
+ts record 9025 field 3 = 4285
+ts record 9025 field 4 = 3337
+ts record 9025 field 5 = 2389
+ts record 9025 field 6 = 1441
+ts record 9025 field 7 = 493
+ts record 9025 field 8 = 9518
+ts record 9025 field 9 = 8570
+ts record 9025 field 10 = 7622
+ts record 9025 field 11 = 6674
+ts record 9025 field 12 = 5726

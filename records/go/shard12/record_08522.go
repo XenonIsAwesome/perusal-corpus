@@ -1,0 +1,14 @@
+go record 8522 field 0 = 5620
+go record 8522 field 1 = 4169
+go record 8522 field 2 = 2718
+go record 8522 field 3 = 1267
+go record 8522 field 4 = 9789
+go record 8522 field 5 = 8338
+go record 8522 field 6 = 6887
+go record 8522 field 7 = 5436
+go record 8522 field 8 = 3985
+go record 8522 field 9 = 2534
+go record 8522 field 10 = 1083
+go record 8522 field 11 = 9605
+go record 8522 field 12 = 8154
+go record 8522 field 13 = 6703

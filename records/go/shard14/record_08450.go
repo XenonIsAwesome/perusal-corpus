@@ -1,0 +1,14 @@
+go record 8450 field 0 = 5404
+go record 8450 field 1 = 3881
+go record 8450 field 2 = 2358
+go record 8450 field 3 = 835
+go record 8450 field 4 = 9285
+go record 8450 field 5 = 7762
+go record 8450 field 6 = 6239
+go record 8450 field 7 = 4716
+go record 8450 field 8 = 3193
+go record 8450 field 9 = 1670
+go record 8450 field 10 = 147
+go record 8450 field 11 = 8597
+go record 8450 field 12 = 7074
+go record 8450 field 13 = 5551

@@ -1,0 +1,12 @@
+py record 8646 field 0 = 5992
+py record 8646 field 1 = 4665
+py record 8646 field 2 = 3338
+py record 8646 field 3 = 2011
+py record 8646 field 4 = 684
+py record 8646 field 5 = 9330
+py record 8646 field 6 = 8003
+py record 8646 field 7 = 6676
+py record 8646 field 8 = 5349
+py record 8646 field 9 = 4022
+py record 8646 field 10 = 2695
+py record 8646 field 11 = 1368

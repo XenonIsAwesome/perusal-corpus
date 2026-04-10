@@ -1,0 +1,14 @@
+md record 9305 field 0 = 7969
+md record 9305 field 1 = 7301
+md record 9305 field 2 = 6633
+md record 9305 field 3 = 5965
+md record 9305 field 4 = 5297
+md record 9305 field 5 = 4629
+md record 9305 field 6 = 3961
+md record 9305 field 7 = 3293
+md record 9305 field 8 = 2625
+md record 9305 field 9 = 1957
+md record 9305 field 10 = 1289
+md record 9305 field 11 = 621
+md record 9305 field 12 = 9926
+md record 9305 field 13 = 9258

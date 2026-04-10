@@ -1,0 +1,11 @@
+md record 581 field 0 = 1743
+md record 581 field 1 = 2324
+md record 581 field 2 = 2905
+md record 581 field 3 = 3486
+md record 581 field 4 = 4067
+md record 581 field 5 = 4648
+md record 581 field 6 = 5229
+md record 581 field 7 = 5810
+md record 581 field 8 = 6391
+md record 581 field 9 = 6972
+md record 581 field 10 = 7553

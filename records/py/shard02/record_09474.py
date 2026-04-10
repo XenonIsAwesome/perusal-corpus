@@ -1,0 +1,12 @@
+py record 9474 field 0 = 8476
+py record 9474 field 1 = 7977
+py record 9474 field 2 = 7478
+py record 9474 field 3 = 6979
+py record 9474 field 4 = 6480
+py record 9474 field 5 = 5981
+py record 9474 field 6 = 5482
+py record 9474 field 7 = 4983
+py record 9474 field 8 = 4484
+py record 9474 field 9 = 3985
+py record 9474 field 10 = 3486
+py record 9474 field 11 = 2987

@@ -1,0 +1,11 @@
+go record 9086 field 0 = 7312
+go record 9086 field 1 = 6425
+go record 9086 field 2 = 5538
+go record 9086 field 3 = 4651
+go record 9086 field 4 = 3764
+go record 9086 field 5 = 2877
+go record 9086 field 6 = 1990
+go record 9086 field 7 = 1103
+go record 9086 field 8 = 216
+go record 9086 field 9 = 9302
+go record 9086 field 10 = 8415

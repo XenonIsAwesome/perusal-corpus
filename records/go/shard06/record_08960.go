@@ -1,0 +1,11 @@
+go record 8960 field 0 = 6934
+go record 8960 field 1 = 5921
+go record 8960 field 2 = 4908
+go record 8960 field 3 = 3895
+go record 8960 field 4 = 2882
+go record 8960 field 5 = 1869
+go record 8960 field 6 = 856
+go record 8960 field 7 = 9816
+go record 8960 field 8 = 8803
+go record 8960 field 9 = 7790
+go record 8960 field 10 = 6777

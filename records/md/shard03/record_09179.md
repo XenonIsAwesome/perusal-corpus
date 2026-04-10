@@ -1,0 +1,14 @@
+md record 9179 field 0 = 7591
+md record 9179 field 1 = 6797
+md record 9179 field 2 = 6003
+md record 9179 field 3 = 5209
+md record 9179 field 4 = 4415
+md record 9179 field 5 = 3621
+md record 9179 field 6 = 2827
+md record 9179 field 7 = 2033
+md record 9179 field 8 = 1239
+md record 9179 field 9 = 445
+md record 9179 field 10 = 9624
+md record 9179 field 11 = 8830
+md record 9179 field 12 = 8036
+md record 9179 field 13 = 7242

@@ -1,0 +1,11 @@
+go record 9302 field 0 = 7960
+go record 9302 field 1 = 7289
+go record 9302 field 2 = 6618
+go record 9302 field 3 = 5947
+go record 9302 field 4 = 5276
+go record 9302 field 5 = 4605
+go record 9302 field 6 = 3934
+go record 9302 field 7 = 3263
+go record 9302 field 8 = 2592
+go record 9302 field 9 = 1921
+go record 9302 field 10 = 1250

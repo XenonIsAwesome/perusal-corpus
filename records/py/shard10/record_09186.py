@@ -1,0 +1,12 @@
+py record 9186 field 0 = 7612
+py record 9186 field 1 = 6825
+py record 9186 field 2 = 6038
+py record 9186 field 3 = 5251
+py record 9186 field 4 = 4464
+py record 9186 field 5 = 3677
+py record 9186 field 6 = 2890
+py record 9186 field 7 = 2103
+py record 9186 field 8 = 1316
+py record 9186 field 9 = 529
+py record 9186 field 10 = 9715
+py record 9186 field 11 = 8928

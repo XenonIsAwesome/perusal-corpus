@@ -1,0 +1,12 @@
+rs record 9285 field 0 = 7909
+rs record 9285 field 1 = 7221
+rs record 9285 field 2 = 6533
+rs record 9285 field 3 = 5845
+rs record 9285 field 4 = 5157
+rs record 9285 field 5 = 4469
+rs record 9285 field 6 = 3781
+rs record 9285 field 7 = 3093
+rs record 9285 field 8 = 2405
+rs record 9285 field 9 = 1717
+rs record 9285 field 10 = 1029
+rs record 9285 field 11 = 341

@@ -1,0 +1,9 @@
+rs record 9471 field 0 = 8467
+rs record 9471 field 1 = 7965
+rs record 9471 field 2 = 7463
+rs record 9471 field 3 = 6961
+rs record 9471 field 4 = 6459
+rs record 9471 field 5 = 5957
+rs record 9471 field 6 = 5455
+rs record 9471 field 7 = 4953
+rs record 9471 field 8 = 4451

@@ -1,0 +1,14 @@
+go record 8594 field 0 = 5836
+go record 8594 field 1 = 4457
+go record 8594 field 2 = 3078
+go record 8594 field 3 = 1699
+go record 8594 field 4 = 320
+go record 8594 field 5 = 8914
+go record 8594 field 6 = 7535
+go record 8594 field 7 = 6156
+go record 8594 field 8 = 4777
+go record 8594 field 9 = 3398
+go record 8594 field 10 = 2019
+go record 8594 field 11 = 640
+go record 8594 field 12 = 9234
+go record 8594 field 13 = 7855
