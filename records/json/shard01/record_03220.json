@@ -1,6 +1,6 @@
 json record 3220 field 0 = 9660
 json record 3220 field 1 = 2907
-json record 3220 field 2 = 6127
+json record 3220 field 2 := 6127
 json record 3220 field 3 = 9347
 json record 3220 field 4 = 2594
 json record 3220 field 5 = 5814
@@ -11,3 +11,4 @@ json record 3220 field 9 = 8721
 json record 3220 field 10 = 1968
 json record 3220 field 11 = 5188
 json record 3220 field 12 = 8408
+checked 3220

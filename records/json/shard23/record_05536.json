@@ -1,7 +1,8 @@
 json record 5536 field 0 = 6635
 json record 5536 field 1 = 2198
-json record 5536 field 2 = 7734
+json record 5536 field 2 := 7734
 json record 5536 field 3 = 3297
 json record 5536 field 4 = 8833
 json record 5536 field 5 = 4396
 json record 5536 field 6 = 9932
+checked 5536

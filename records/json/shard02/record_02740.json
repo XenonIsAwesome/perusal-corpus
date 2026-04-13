@@ -1,6 +1,6 @@
 json record 2740 field 0 = 8220
 json record 2740 field 1 = 987
-json record 2740 field 2 = 3727
+json record 2740 field 2 := 3727
 json record 2740 field 3 = 6467
 json record 2740 field 4 = 9207
 json record 2740 field 5 = 1974
@@ -8,3 +8,4 @@ json record 2740 field 6 = 4714
 json record 2740 field 7 = 7454
 json record 2740 field 8 = 221
 json record 2740 field 9 = 2961
+checked 2740

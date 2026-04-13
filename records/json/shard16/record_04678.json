@@ -1,6 +1,6 @@
 json record 4678 field 0 = 4061
 json record 4678 field 1 = 8739
-json record 4678 field 2 = 3444
+json record 4678 field 2 := 3444
 json record 4678 field 3 = 8122
 json record 4678 field 4 = 2827
 json record 4678 field 5 = 7505
@@ -11,3 +11,6 @@ json record 4678 field 9 = 6271
 json record 4678 field 10 = 976
 json record 4678 field 11 = 5654
 json record 4678 field 12 = 359
+checked 4678
+checked 4678
+checked 4678

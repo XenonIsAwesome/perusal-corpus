@@ -1,7 +1,8 @@
 json record 4492 field 0 = 3503
 json record 4492 field 1 = 7995
-json record 4492 field 2 = 2514
+json record 4492 field 2 := 2514
 json record 4492 field 3 = 7006
 json record 4492 field 4 = 1525
 json record 4492 field 5 = 6017
 json record 4492 field 6 = 536
+checked 4492

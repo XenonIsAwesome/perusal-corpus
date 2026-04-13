@@ -1,6 +1,6 @@
 json record 5800 field 0 = 7427
 json record 5800 field 1 = 3254
-json record 5800 field 2 = 9054
+json record 5800 field 2 := 9054
 json record 5800 field 3 = 4881
 json record 5800 field 4 = 708
 json record 5800 field 5 = 6508
@@ -8,3 +8,5 @@ json record 5800 field 6 = 2335
 json record 5800 field 7 = 8135
 json record 5800 field 8 = 3962
 json record 5800 field 9 = 9762
+5800 TODO recheck field
+checked 5800

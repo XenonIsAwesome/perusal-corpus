@@ -1,6 +1,6 @@
 json record 2284 field 0 = 6852
 json record 2284 field 1 = 9136
-json record 2284 field 2 = 1447
+json record 2284 field 2 := 1447
 json record 2284 field 3 = 3731
 json record 2284 field 4 = 6015
 json record 2284 field 5 = 8299
@@ -11,3 +11,4 @@ json record 2284 field 9 = 7462
 json record 2284 field 10 = 9746
 json record 2284 field 11 = 2057
 json record 2284 field 12 = 4341
+checked 2284

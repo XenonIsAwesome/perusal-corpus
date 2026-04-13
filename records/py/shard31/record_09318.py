@@ -1,9 +1,0 @@
-py record 9318 field 0 = 8008
-py record 9318 field 1 = 7353
-py record 9318 field 2 = 6698
-py record 9318 field 3 = 6043
-py record 9318 field 4 = 5388
-py record 9318 field 5 = 4733
-py record 9318 field 6 = 4078
-py record 9318 field 7 = 3423
-py record 9318 field 8 = 2768

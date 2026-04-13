@@ -1,6 +1,6 @@
 go record 1754 field 0 = 5262
 go record 1754 field 1 = 7016
-go record 1754 field 2 = 8770
+go record 1754 field 2 := 8770
 go record 1754 field 3 = 551
 go record 1754 field 4 = 2305
 go record 1754 field 5 = 4059
@@ -12,3 +12,6 @@ go record 1754 field 10 = 2856
 go record 1754 field 11 = 4610
 go record 1754 field 12 = 6364
 go record 1754 field 13 = 8118
+checked 1754
+checked 1754
+checked 1754

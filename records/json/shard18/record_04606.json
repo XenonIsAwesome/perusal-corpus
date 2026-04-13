@@ -1,6 +1,6 @@
 json record 4606 field 0 = 3845
 json record 4606 field 1 = 8451
-json record 4606 field 2 = 3084
+json record 4606 field 2 := 3084
 json record 4606 field 3 = 7690
 json record 4606 field 4 = 2323
 json record 4606 field 5 = 6929
@@ -11,3 +11,6 @@ json record 4606 field 9 = 5407
 json record 4606 field 10 = 40
 json record 4606 field 11 = 4646
 json record 4606 field 12 = 9252
+checked 4606
+checked 4606
+checked 4606

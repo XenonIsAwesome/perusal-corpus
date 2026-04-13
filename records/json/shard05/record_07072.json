@@ -1,6 +1,6 @@
 json record 7072 field 0 = 1270
 json record 7072 field 1 = 8342
-json record 7072 field 2 = 5441
+json record 7072 field 2 := 5441
 json record 7072 field 3 = 2540
 json record 7072 field 4 = 9612
 json record 7072 field 5 = 6711
@@ -11,3 +11,4 @@ json record 7072 field 9 = 5080
 json record 7072 field 10 = 2179
 json record 7072 field 11 = 9251
 json record 7072 field 12 = 6350
+checked 7072

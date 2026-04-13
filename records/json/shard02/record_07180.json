@@ -1,6 +1,6 @@
 json record 7180 field 0 = 1594
 json record 7180 field 1 = 8774
-json record 7180 field 2 = 5981
+json record 7180 field 2 := 5981
 json record 7180 field 3 = 3188
 json record 7180 field 4 = 395
 json record 7180 field 5 = 7575
@@ -11,3 +11,4 @@ json record 7180 field 9 = 6376
 json record 7180 field 10 = 3583
 json record 7180 field 11 = 790
 json record 7180 field 12 = 7970
+checked 7180

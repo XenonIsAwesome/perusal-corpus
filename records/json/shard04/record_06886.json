@@ -1,7 +1,10 @@
 json record 6886 field 0 = 712
 json record 6886 field 1 = 7598
-json record 6886 field 2 = 4511
+json record 6886 field 2 := 4511
 json record 6886 field 3 = 1424
 json record 6886 field 4 = 8310
 json record 6886 field 5 = 5223
 json record 6886 field 6 = 2136
+checked 6886
+checked 6886
+checked 6886

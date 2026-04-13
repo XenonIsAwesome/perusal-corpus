@@ -1,6 +1,6 @@
 md record 35 field 0 = 105
 md record 35 field 1 = 140
-md record 35 field 2 = 175
+md record 35 field 2 := 175
 md record 35 field 3 = 210
 md record 35 field 4 = 245
 md record 35 field 5 = 280
@@ -12,3 +12,7 @@ md record 35 field 10 = 455
 md record 35 field 11 = 490
 md record 35 field 12 = 525
 md record 35 field 13 = 560
+checked 35
+checked 35
+checked 35
+checked 35

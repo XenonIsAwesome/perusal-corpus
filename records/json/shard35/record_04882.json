@@ -1,6 +1,6 @@
 json record 4882 field 0 = 4673
 json record 4882 field 1 = 9555
-json record 4882 field 2 = 4464
+json record 4882 field 2 := 4464
 json record 4882 field 3 = 9346
 json record 4882 field 4 = 4255
 json record 4882 field 5 = 9137
@@ -8,3 +8,6 @@ json record 4882 field 6 = 4046
 json record 4882 field 7 = 8928
 json record 4882 field 8 = 3837
 json record 4882 field 9 = 8719
+checked 4882
+checked 4882
+checked 4882

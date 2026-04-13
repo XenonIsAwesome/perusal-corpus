@@ -1,6 +1,6 @@
 json record 6826 field 0 = 532
 json record 6826 field 1 = 7358
-json record 6826 field 2 = 4211
+json record 6826 field 2 := 4211
 json record 6826 field 3 = 1064
 json record 6826 field 4 = 7890
 json record 6826 field 5 = 4743
@@ -8,3 +8,6 @@ json record 6826 field 6 = 1596
 json record 6826 field 7 = 8422
 json record 6826 field 8 = 5275
 json record 6826 field 9 = 2128
+checked 6826
+checked 6826
+checked 6826

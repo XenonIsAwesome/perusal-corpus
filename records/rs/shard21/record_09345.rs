@@ -1,9 +1,0 @@
-rs record 9345 field 0 = 8089
-rs record 9345 field 1 = 7461
-rs record 9345 field 2 = 6833
-rs record 9345 field 3 = 6205
-rs record 9345 field 4 = 5577
-rs record 9345 field 5 = 4949
-rs record 9345 field 6 = 4321
-rs record 9345 field 7 = 3693
-rs record 9345 field 8 = 3065

@@ -1,6 +1,6 @@
 json record 6628 field 0 = 9911
 json record 6628 field 1 = 6566
-json record 6628 field 2 = 3221
+json record 6628 field 2 := 3221
 json record 6628 field 3 = 9849
 json record 6628 field 4 = 6504
 json record 6628 field 5 = 3159
@@ -8,3 +8,4 @@ json record 6628 field 6 = 9787
 json record 6628 field 7 = 6442
 json record 6628 field 8 = 3097
 json record 6628 field 9 = 9725
+checked 6628

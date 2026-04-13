@@ -1,7 +1,8 @@
 json record 6112 field 0 = 8363
 json record 6112 field 1 = 4502
-json record 6112 field 2 = 641
+json record 6112 field 2 := 641
 json record 6112 field 3 = 6753
 json record 6112 field 4 = 2892
 json record 6112 field 5 = 9004
 json record 6112 field 6 = 5143
+checked 6112

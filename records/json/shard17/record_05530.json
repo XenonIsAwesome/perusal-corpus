@@ -1,6 +1,6 @@
 json record 5530 field 0 = 6617
 json record 5530 field 1 = 2174
-json record 5530 field 2 = 7704
+json record 5530 field 2 := 7704
 json record 5530 field 3 = 3261
 json record 5530 field 4 = 8791
 json record 5530 field 5 = 4348
@@ -8,3 +8,6 @@ json record 5530 field 6 = 9878
 json record 5530 field 7 = 5435
 json record 5530 field 8 = 992
 json record 5530 field 9 = 6522
+checked 5530
+checked 5530
+checked 5530

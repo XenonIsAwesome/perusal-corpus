@@ -1,6 +1,6 @@
 json record 6718 field 0 = 208
 json record 6718 field 1 = 6926
-json record 6718 field 2 = 3671
+json record 6718 field 2 := 3671
 json record 6718 field 3 = 416
 json record 6718 field 4 = 7134
 json record 6718 field 5 = 3879
@@ -8,3 +8,6 @@ json record 6718 field 6 = 624
 json record 6718 field 7 = 7342
 json record 6718 field 8 = 4087
 json record 6718 field 9 = 832
+checked 6718
+checked 6718
+checked 6718

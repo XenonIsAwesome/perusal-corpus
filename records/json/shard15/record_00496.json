@@ -1,7 +1,8 @@
 json record 496 field 0 = 1488
 json record 496 field 1 = 1984
-json record 496 field 2 = 2480
+json record 496 field 2 := 2480
 json record 496 field 3 = 2976
 json record 496 field 4 = 3472
 json record 496 field 5 = 3968
 json record 496 field 6 = 4464
+checked 496

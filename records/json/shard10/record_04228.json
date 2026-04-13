@@ -1,6 +1,6 @@
 json record 4228 field 0 = 2711
 json record 4228 field 1 = 6939
-json record 4228 field 2 = 1194
+json record 4228 field 2 := 1194
 json record 4228 field 3 = 5422
 json record 4228 field 4 = 9650
 json record 4228 field 5 = 3905
@@ -11,3 +11,4 @@ json record 4228 field 9 = 871
 json record 4228 field 10 = 5099
 json record 4228 field 11 = 9327
 json record 4228 field 12 = 3582
+checked 4228

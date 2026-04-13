@@ -1,6 +1,6 @@
 json record 7672 field 0 = 3070
 json record 7672 field 1 = 769
-json record 7672 field 2 = 8441
+json record 7672 field 2 := 8441
 json record 7672 field 3 = 6140
 json record 7672 field 4 = 3839
 json record 7672 field 5 = 1538
@@ -8,3 +8,4 @@ json record 7672 field 6 = 9210
 json record 7672 field 7 = 6909
 json record 7672 field 8 = 4608
 json record 7672 field 9 = 2307
+checked 7672

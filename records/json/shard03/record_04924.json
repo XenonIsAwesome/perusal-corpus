@@ -1,7 +1,8 @@
 json record 4924 field 0 = 4799
 json record 4924 field 1 = 9723
-json record 4924 field 2 = 4674
+json record 4924 field 2 := 4674
 json record 4924 field 3 = 9598
 json record 4924 field 4 = 4549
 json record 4924 field 5 = 9473
 json record 4924 field 6 = 4424
+checked 4924

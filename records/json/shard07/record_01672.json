@@ -1,6 +1,6 @@
 json record 1672 field 0 = 5016
 json record 1672 field 1 = 6688
-json record 1672 field 2 = 8360
+json record 1672 field 2 := 8360
 json record 1672 field 3 = 59
 json record 1672 field 4 = 1731
 json record 1672 field 5 = 3403
@@ -11,3 +11,4 @@ json record 1672 field 9 = 118
 json record 1672 field 10 = 1790
 json record 1672 field 11 = 3462
 json record 1672 field 12 = 5134
+checked 1672

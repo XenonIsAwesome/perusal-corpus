@@ -1,6 +1,6 @@
 json record 916 field 0 = 2748
 json record 916 field 1 = 3664
-json record 916 field 2 = 4580
+json record 916 field 2 := 4580
 json record 916 field 3 = 5496
 json record 916 field 4 = 6412
 json record 916 field 5 = 7328
@@ -11,3 +11,4 @@ json record 916 field 9 = 1019
 json record 916 field 10 = 1935
 json record 916 field 11 = 2851
 json record 916 field 12 = 3767
+checked 916

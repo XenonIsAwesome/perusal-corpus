@@ -1,6 +1,6 @@
 json record 292 field 0 = 876
 json record 292 field 1 = 1168
-json record 292 field 2 = 1460
+json record 292 field 2 := 1460
 json record 292 field 3 = 1752
 json record 292 field 4 = 2044
 json record 292 field 5 = 2336
@@ -8,3 +8,4 @@ json record 292 field 6 = 2628
 json record 292 field 7 = 2920
 json record 292 field 8 = 3212
 json record 292 field 9 = 3504
+checked 292

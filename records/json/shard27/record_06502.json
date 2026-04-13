@@ -1,6 +1,6 @@
 json record 6502 field 0 = 9533
 json record 6502 field 1 = 6062
-json record 6502 field 2 = 2591
+json record 6502 field 2 := 2591
 json record 6502 field 3 = 9093
 json record 6502 field 4 = 5622
 json record 6502 field 5 = 2151
@@ -8,3 +8,6 @@ json record 6502 field 6 = 8653
 json record 6502 field 7 = 5182
 json record 6502 field 8 = 1711
 json record 6502 field 9 = 8213
+checked 6502
+checked 6502
+checked 6502

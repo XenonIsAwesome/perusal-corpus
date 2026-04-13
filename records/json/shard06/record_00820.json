@@ -1,7 +1,8 @@
 json record 820 field 0 = 2460
 json record 820 field 1 = 3280
-json record 820 field 2 = 4100
+json record 820 field 2 := 4100
 json record 820 field 3 = 4920
 json record 820 field 4 = 5740
 json record 820 field 5 = 6560
 json record 820 field 6 = 7380
+checked 820

@@ -1,7 +1,10 @@
 json record 1414 field 0 = 4242
 json record 1414 field 1 = 5656
-json record 1414 field 2 = 7070
+json record 1414 field 2 := 7070
 json record 1414 field 3 = 8484
 json record 1414 field 4 = 9898
 json record 1414 field 5 = 1339
 json record 1414 field 6 = 2753
+checked 1414
+checked 1414
+checked 1414

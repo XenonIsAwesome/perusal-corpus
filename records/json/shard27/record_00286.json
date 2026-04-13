@@ -1,6 +1,6 @@
 json record 286 field 0 = 858
 json record 286 field 1 = 1144
-json record 286 field 2 = 1430
+json record 286 field 2 := 1430
 json record 286 field 3 = 1716
 json record 286 field 4 = 2002
 json record 286 field 5 = 2288
@@ -11,3 +11,6 @@ json record 286 field 9 = 3432
 json record 286 field 10 = 3718
 json record 286 field 11 = 4004
 json record 286 field 12 = 4290
+checked 286
+checked 286
+checked 286

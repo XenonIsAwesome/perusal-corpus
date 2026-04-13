@@ -1,6 +1,6 @@
 json record 4930 field 0 = 4817
 json record 4930 field 1 = 9747
-json record 4930 field 2 = 4704
+json record 4930 field 2 := 4704
 json record 4930 field 3 = 9634
 json record 4930 field 4 = 4591
 json record 4930 field 5 = 9521
@@ -11,3 +11,6 @@ json record 4930 field 9 = 9295
 json record 4930 field 10 = 4252
 json record 4930 field 11 = 9182
 json record 4930 field 12 = 4139
+checked 4930
+checked 4930
+checked 4930

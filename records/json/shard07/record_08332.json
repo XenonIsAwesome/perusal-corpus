@@ -1,6 +1,6 @@
 json record 8332 field 0 = 5050
 json record 8332 field 1 = 3409
-json record 8332 field 2 = 1768
+json record 8332 field 2 := 1768
 json record 8332 field 3 = 127
 json record 8332 field 4 = 8459
 json record 8332 field 5 = 6818
@@ -11,3 +11,4 @@ json record 8332 field 9 = 254
 json record 8332 field 10 = 8586
 json record 8332 field 11 = 6945
 json record 8332 field 12 = 5304
+checked 8332

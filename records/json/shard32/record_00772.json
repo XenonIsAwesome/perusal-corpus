@@ -1,6 +1,6 @@
 json record 772 field 0 = 2316
 json record 772 field 1 = 3088
-json record 772 field 2 = 3860
+json record 772 field 2 := 3860
 json record 772 field 3 = 4632
 json record 772 field 4 = 5404
 json record 772 field 5 = 6176
@@ -11,3 +11,4 @@ json record 772 field 9 = 9264
 json record 772 field 10 = 63
 json record 772 field 11 = 835
 json record 772 field 12 = 1607
+checked 772

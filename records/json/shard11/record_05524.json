@@ -1,6 +1,6 @@
 json record 5524 field 0 = 6599
 json record 5524 field 1 = 2150
-json record 5524 field 2 = 7674
+json record 5524 field 2 := 7674
 json record 5524 field 3 = 3225
 json record 5524 field 4 = 8749
 json record 5524 field 5 = 4300
@@ -11,3 +11,4 @@ json record 5524 field 9 = 6450
 json record 5524 field 10 = 2001
 json record 5524 field 11 = 7525
 json record 5524 field 12 = 3076
+checked 5524

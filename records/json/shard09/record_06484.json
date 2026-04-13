@@ -1,6 +1,6 @@
 json record 6484 field 0 = 9479
 json record 6484 field 1 = 5990
-json record 6484 field 2 = 2501
+json record 6484 field 2 := 2501
 json record 6484 field 3 = 8985
 json record 6484 field 4 = 5496
 json record 6484 field 5 = 2007
@@ -8,3 +8,4 @@ json record 6484 field 6 = 8491
 json record 6484 field 7 = 5002
 json record 6484 field 8 = 1513
 json record 6484 field 9 = 7997
+checked 6484

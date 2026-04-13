@@ -1,7 +1,10 @@
 json record 2242 field 0 = 6726
 json record 2242 field 1 = 8968
-json record 2242 field 2 = 1237
+json record 2242 field 2 := 1237
 json record 2242 field 3 = 3479
 json record 2242 field 4 = 5721
 json record 2242 field 5 = 7963
 json record 2242 field 6 = 232
+checked 2242
+checked 2242
+checked 2242

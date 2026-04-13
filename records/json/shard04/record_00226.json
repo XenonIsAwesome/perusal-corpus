@@ -1,7 +1,10 @@
 json record 226 field 0 = 678
 json record 226 field 1 = 904
-json record 226 field 2 = 1130
+json record 226 field 2 := 1130
 json record 226 field 3 = 1356
 json record 226 field 4 = 1582
 json record 226 field 5 = 1808
 json record 226 field 6 = 2034
+checked 226
+checked 226
+checked 226

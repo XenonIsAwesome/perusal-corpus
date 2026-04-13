@@ -1,7 +1,10 @@
 json record 7102 field 0 = 1360
 json record 7102 field 1 = 8462
-json record 7102 field 2 = 5591
+json record 7102 field 2 := 5591
 json record 7102 field 3 = 2720
 json record 7102 field 4 = 9822
 json record 7102 field 5 = 6951
 json record 7102 field 6 = 4080
+checked 7102
+checked 7102
+checked 7102

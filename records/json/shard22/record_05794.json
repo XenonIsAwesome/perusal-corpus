@@ -1,6 +1,6 @@
 json record 5794 field 0 = 7409
 json record 5794 field 1 = 3230
-json record 5794 field 2 = 9024
+json record 5794 field 2 := 9024
 json record 5794 field 3 = 4845
 json record 5794 field 4 = 666
 json record 5794 field 5 = 6460
@@ -11,3 +11,6 @@ json record 5794 field 9 = 9690
 json record 5794 field 10 = 5511
 json record 5794 field 11 = 1332
 json record 5794 field 12 = 7126
+checked 5794
+checked 5794
+checked 5794

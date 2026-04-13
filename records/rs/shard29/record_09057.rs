@@ -1,9 +1,0 @@
-rs record 9057 field 0 = 7225
-rs record 9057 field 1 = 6309
-rs record 9057 field 2 = 5393
-rs record 9057 field 3 = 4477
-rs record 9057 field 4 = 3561
-rs record 9057 field 5 = 2645
-rs record 9057 field 6 = 1729
-rs record 9057 field 7 = 813
-rs record 9057 field 8 = 9870

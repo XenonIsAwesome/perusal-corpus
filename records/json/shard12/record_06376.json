@@ -1,6 +1,6 @@
 json record 6376 field 0 = 9155
 json record 6376 field 1 = 5558
-json record 6376 field 2 = 1961
+json record 6376 field 2 := 1961
 json record 6376 field 3 = 8337
 json record 6376 field 4 = 4740
 json record 6376 field 5 = 1143
@@ -8,3 +8,4 @@ json record 6376 field 6 = 7519
 json record 6376 field 7 = 3922
 json record 6376 field 8 = 325
 json record 6376 field 9 = 6701
+checked 6376

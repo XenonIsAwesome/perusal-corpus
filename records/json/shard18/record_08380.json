@@ -1,7 +1,8 @@
 json record 8380 field 0 = 5194
 json record 8380 field 1 = 3601
-json record 8380 field 2 = 2008
+json record 8380 field 2 := 2008
 json record 8380 field 3 = 415
 json record 8380 field 4 = 8795
 json record 8380 field 5 = 7202
 json record 8380 field 6 = 5609
+checked 8380

@@ -1,7 +1,10 @@
 json record 1306 field 0 = 3918
 json record 1306 field 1 = 5224
-json record 1306 field 2 = 6530
+json record 1306 field 2 := 6530
 json record 1306 field 3 = 7836
 json record 1306 field 4 = 9142
 json record 1306 field 5 = 475
 json record 1306 field 6 = 1781
+checked 1306
+checked 1306
+checked 1306

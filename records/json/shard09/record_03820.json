@@ -1,6 +1,6 @@
 json record 3820 field 0 = 1487
 json record 3820 field 1 = 5307
-json record 3820 field 2 = 9127
+json record 3820 field 2 := 9127
 json record 3820 field 3 = 2974
 json record 3820 field 4 = 6794
 json record 3820 field 5 = 641
@@ -8,3 +8,4 @@ json record 3820 field 6 = 4461
 json record 3820 field 7 = 8281
 json record 3820 field 8 = 2128
 json record 3820 field 9 = 5948
+checked 3820

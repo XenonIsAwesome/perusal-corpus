@@ -1,7 +1,8 @@
 json record 3664 field 0 = 1019
 json record 3664 field 1 = 4683
-json record 3664 field 2 = 8347
+json record 3664 field 2 := 8347
 json record 3664 field 3 = 2038
 json record 3664 field 4 = 5702
 json record 3664 field 5 = 9366
 json record 3664 field 6 = 3057
+checked 3664

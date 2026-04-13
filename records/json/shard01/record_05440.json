@@ -1,6 +1,6 @@
 json record 5440 field 0 = 6347
 json record 5440 field 1 = 1814
-json record 5440 field 2 = 7254
+json record 5440 field 2 := 7254
 json record 5440 field 3 = 2721
 json record 5440 field 4 = 8161
 json record 5440 field 5 = 3628
@@ -8,3 +8,4 @@ json record 5440 field 6 = 9068
 json record 5440 field 7 = 4535
 json record 5440 field 8 = 2
 json record 5440 field 9 = 5442
+checked 5440

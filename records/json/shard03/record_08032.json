@@ -1,6 +1,6 @@
 json record 8032 field 0 = 4150
 json record 8032 field 1 = 2209
-json record 8032 field 2 = 268
+json record 8032 field 2 := 268
 json record 8032 field 3 = 8300
 json record 8032 field 4 = 6359
 json record 8032 field 5 = 4418
@@ -8,3 +8,4 @@ json record 8032 field 6 = 2477
 json record 8032 field 7 = 536
 json record 8032 field 8 = 8568
 json record 8032 field 9 = 6627
+checked 8032

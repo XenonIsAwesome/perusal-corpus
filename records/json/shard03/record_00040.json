@@ -1,6 +1,6 @@
 json record 40 field 0 = 120
 json record 40 field 1 = 160
-json record 40 field 2 = 200
+json record 40 field 2 := 200
 json record 40 field 3 = 240
 json record 40 field 4 = 280
 json record 40 field 5 = 320
@@ -8,3 +8,4 @@ json record 40 field 6 = 360
 json record 40 field 7 = 400
 json record 40 field 8 = 440
 json record 40 field 9 = 480
+checked 40

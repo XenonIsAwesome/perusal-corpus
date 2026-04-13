@@ -1,6 +1,6 @@
 json record 5998 field 0 = 8021
 json record 5998 field 1 = 4046
-json record 5998 field 2 = 71
+json record 5998 field 2 := 71
 json record 5998 field 3 = 6069
 json record 5998 field 4 = 2094
 json record 5998 field 5 = 8092
@@ -8,3 +8,6 @@ json record 5998 field 6 = 4117
 json record 5998 field 7 = 142
 json record 5998 field 8 = 6140
 json record 5998 field 9 = 2165
+checked 5998
+checked 5998
+checked 5998

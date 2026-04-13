@@ -1,7 +1,8 @@
 json record 5248 field 0 = 5771
 json record 5248 field 1 = 1046
-json record 5248 field 2 = 6294
+json record 5248 field 2 := 6294
 json record 5248 field 3 = 1569
 json record 5248 field 4 = 6817
 json record 5248 field 5 = 2092
 json record 5248 field 6 = 7340
+checked 5248

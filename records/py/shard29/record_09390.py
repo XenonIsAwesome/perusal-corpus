@@ -1,9 +1,0 @@
-py record 9390 field 0 = 8224
-py record 9390 field 1 = 7641
-py record 9390 field 2 = 7058
-py record 9390 field 3 = 6475
-py record 9390 field 4 = 5892
-py record 9390 field 5 = 5309
-py record 9390 field 6 = 4726
-py record 9390 field 7 = 4143
-py record 9390 field 8 = 3560

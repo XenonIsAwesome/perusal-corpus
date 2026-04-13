@@ -1,7 +1,10 @@
 json record 2530 field 0 = 7590
 json record 2530 field 1 = 147
-json record 2530 field 2 = 2677
+json record 2530 field 2 := 2677
 json record 2530 field 3 = 5207
 json record 2530 field 4 = 7737
 json record 2530 field 5 = 294
 json record 2530 field 6 = 2824
+checked 2530
+checked 2530
+checked 2530

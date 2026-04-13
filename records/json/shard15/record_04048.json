@@ -1,6 +1,6 @@
 json record 4048 field 0 = 2171
 json record 4048 field 1 = 6219
-json record 4048 field 2 = 294
+json record 4048 field 2 := 294
 json record 4048 field 3 = 4342
 json record 4048 field 4 = 8390
 json record 4048 field 5 = 2465
@@ -11,3 +11,4 @@ json record 4048 field 9 = 8684
 json record 4048 field 10 = 2759
 json record 4048 field 11 = 6807
 json record 4048 field 12 = 882
+checked 4048

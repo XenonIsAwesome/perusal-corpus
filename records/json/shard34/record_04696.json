@@ -1,6 +1,6 @@
 json record 4696 field 0 = 4115
 json record 4696 field 1 = 8811
-json record 4696 field 2 = 3534
+json record 4696 field 2 := 3534
 json record 4696 field 3 = 8230
 json record 4696 field 4 = 2953
 json record 4696 field 5 = 7649
@@ -11,3 +11,4 @@ json record 4696 field 9 = 6487
 json record 4696 field 10 = 1210
 json record 4696 field 11 = 5906
 json record 4696 field 12 = 629
+checked 4696

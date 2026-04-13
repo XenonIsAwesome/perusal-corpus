@@ -1,7 +1,10 @@
 json record 4402 field 0 = 3233
 json record 4402 field 1 = 7635
-json record 4402 field 2 = 2064
+json record 4402 field 2 := 2064
 json record 4402 field 3 = 6466
 json record 4402 field 4 = 895
 json record 4402 field 5 = 5297
 json record 4402 field 6 = 9699
+checked 4402
+checked 4402
+checked 4402

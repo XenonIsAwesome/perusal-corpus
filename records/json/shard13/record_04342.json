@@ -1,6 +1,6 @@
 json record 4342 field 0 = 3053
 json record 4342 field 1 = 7395
-json record 4342 field 2 = 1764
+json record 4342 field 2 := 1764
 json record 4342 field 3 = 6106
 json record 4342 field 4 = 475
 json record 4342 field 5 = 4817
@@ -8,3 +8,6 @@ json record 4342 field 6 = 9159
 json record 4342 field 7 = 3528
 json record 4342 field 8 = 7870
 json record 4342 field 9 = 2239
+checked 4342
+checked 4342
+checked 4342

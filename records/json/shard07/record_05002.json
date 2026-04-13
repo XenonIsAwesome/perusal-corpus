@@ -1,6 +1,6 @@
 json record 5002 field 0 = 5033
 json record 5002 field 1 = 62
-json record 5002 field 2 = 5064
+json record 5002 field 2 := 5064
 json record 5002 field 3 = 93
 json record 5002 field 4 = 5095
 json record 5002 field 5 = 124
@@ -11,3 +11,6 @@ json record 5002 field 9 = 186
 json record 5002 field 10 = 5188
 json record 5002 field 11 = 217
 json record 5002 field 12 = 5219
+checked 5002
+checked 5002
+checked 5002

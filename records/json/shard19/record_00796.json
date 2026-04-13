@@ -1,6 +1,6 @@
 json record 796 field 0 = 2388
 json record 796 field 1 = 3184
-json record 796 field 2 = 3980
+json record 796 field 2 := 3980
 json record 796 field 3 = 4776
 json record 796 field 4 = 5572
 json record 796 field 5 = 6368
@@ -8,3 +8,4 @@ json record 796 field 6 = 7164
 json record 796 field 7 = 7960
 json record 796 field 8 = 8756
 json record 796 field 9 = 9552
+checked 796

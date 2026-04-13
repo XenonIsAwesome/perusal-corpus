@@ -1,6 +1,6 @@
 json record 4522 field 0 = 3593
 json record 4522 field 1 = 8115
-json record 4522 field 2 = 2664
+json record 4522 field 2 := 2664
 json record 4522 field 3 = 7186
 json record 4522 field 4 = 1735
 json record 4522 field 5 = 6257
@@ -8,3 +8,6 @@ json record 4522 field 6 = 806
 json record 4522 field 7 = 5328
 json record 4522 field 8 = 9850
 json record 4522 field 9 = 4399
+checked 4522
+checked 4522
+checked 4522

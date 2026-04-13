@@ -1,6 +1,6 @@
 json record 6394 field 0 = 9209
 json record 6394 field 1 = 5630
-json record 6394 field 2 = 2051
+json record 6394 field 2 := 2051
 json record 6394 field 3 = 8445
 json record 6394 field 4 = 4866
 json record 6394 field 5 = 1287
@@ -8,3 +8,6 @@ json record 6394 field 6 = 7681
 json record 6394 field 7 = 4102
 json record 6394 field 8 = 523
 json record 6394 field 9 = 6917
+checked 6394
+checked 6394
+checked 6394

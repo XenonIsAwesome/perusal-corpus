@@ -1,9 +1,0 @@
-rs record 9075 field 0 = 7279
-rs record 9075 field 1 = 6381
-rs record 9075 field 2 = 5483
-rs record 9075 field 3 = 4585
-rs record 9075 field 4 = 3687
-rs record 9075 field 5 = 2789
-rs record 9075 field 6 = 1891
-rs record 9075 field 7 = 993
-rs record 9075 field 8 = 95

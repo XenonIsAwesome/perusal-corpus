@@ -1,6 +1,6 @@
 json record 328 field 0 = 984
 json record 328 field 1 = 1312
-json record 328 field 2 = 1640
+json record 328 field 2 := 1640
 json record 328 field 3 = 1968
 json record 328 field 4 = 2296
 json record 328 field 5 = 2624
@@ -8,3 +8,4 @@ json record 328 field 6 = 2952
 json record 328 field 7 = 3280
 json record 328 field 8 = 3608
 json record 328 field 9 = 3936
+checked 328

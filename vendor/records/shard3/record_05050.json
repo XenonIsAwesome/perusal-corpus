@@ -1,7 +1,11 @@
 json record 5050 field 0 = 5177
 json record 5050 field 1 = 254
-json record 5050 field 2 = 5304
+json record 5050 field 2 := 5304
 json record 5050 field 3 = 381
 json record 5050 field 4 = 5431
 json record 5050 field 5 = 508
 json record 5050 field 6 = 5558
+5050 TODO recheck field
+checked 5050
+checked 5050
+checked 5050

@@ -1,6 +1,6 @@
 json record 3868 field 0 = 1631
 json record 3868 field 1 = 5499
-json record 3868 field 2 = 9367
+json record 3868 field 2 := 9367
 json record 3868 field 3 = 3262
 json record 3868 field 4 = 7130
 json record 3868 field 5 = 1025
@@ -11,3 +11,4 @@ json record 3868 field 9 = 6524
 json record 3868 field 10 = 419
 json record 3868 field 11 = 4287
 json record 3868 field 12 = 8155
+checked 3868

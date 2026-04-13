@@ -1,6 +1,6 @@
 json record 4102 field 0 = 2333
 json record 4102 field 1 = 6435
-json record 4102 field 2 = 564
+json record 4102 field 2 := 564
 json record 4102 field 3 = 4666
 json record 4102 field 4 = 8768
 json record 4102 field 5 = 2897
@@ -11,3 +11,6 @@ json record 4102 field 9 = 9332
 json record 4102 field 10 = 3461
 json record 4102 field 11 = 7563
 json record 4102 field 12 = 1692
+checked 4102
+checked 4102
+checked 4102

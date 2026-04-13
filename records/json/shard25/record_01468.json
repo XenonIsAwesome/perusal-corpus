@@ -1,7 +1,8 @@
 json record 1468 field 0 = 4404
 json record 1468 field 1 = 5872
-json record 1468 field 2 = 7340
+json record 1468 field 2 := 7340
 json record 1468 field 3 = 8808
 json record 1468 field 4 = 303
 json record 1468 field 5 = 1771
 json record 1468 field 6 = 3239
+checked 1468

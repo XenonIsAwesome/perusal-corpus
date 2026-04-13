@@ -1,6 +1,6 @@
 json record 8260 field 0 = 4834
 json record 8260 field 1 = 3121
-json record 8260 field 2 = 1408
+json record 8260 field 2 := 1408
 json record 8260 field 3 = 9668
 json record 8260 field 4 = 7955
 json record 8260 field 5 = 6242
@@ -11,3 +11,4 @@ json record 8260 field 9 = 9363
 json record 8260 field 10 = 7650
 json record 8260 field 11 = 5937
 json record 8260 field 12 = 4224
+checked 8260

@@ -1,7 +1,8 @@
 json record 3988 field 0 = 1991
 json record 3988 field 1 = 5979
-json record 3988 field 2 = 9967
+json record 3988 field 2 := 9967
 json record 3988 field 3 = 3982
 json record 3988 field 4 = 7970
 json record 3988 field 5 = 1985
 json record 3988 field 6 = 5973
+checked 3988

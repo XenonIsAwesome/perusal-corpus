@@ -1,6 +1,6 @@
 json record 6424 field 0 = 9299
 json record 6424 field 1 = 5750
-json record 6424 field 2 = 2201
+json record 6424 field 2 := 2201
 json record 6424 field 3 = 8625
 json record 6424 field 4 = 5076
 json record 6424 field 5 = 1527
@@ -11,3 +11,4 @@ json record 6424 field 9 = 7277
 json record 6424 field 10 = 3728
 json record 6424 field 11 = 179
 json record 6424 field 12 = 6603
+checked 6424

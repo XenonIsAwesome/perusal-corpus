@@ -1,6 +1,6 @@
 json record 6700 field 0 = 154
 json record 6700 field 1 = 6854
-json record 6700 field 2 = 3581
+json record 6700 field 2 := 3581
 json record 6700 field 3 = 308
 json record 6700 field 4 = 7008
 json record 6700 field 5 = 3735
@@ -8,3 +8,5 @@ json record 6700 field 6 = 462
 json record 6700 field 7 = 7162
 json record 6700 field 8 = 3889
 json record 6700 field 9 = 616
+6700 TODO recheck field
+checked 6700

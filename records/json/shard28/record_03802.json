@@ -1,6 +1,6 @@
 json record 3802 field 0 = 1433
 json record 3802 field 1 = 5235
-json record 3802 field 2 = 9037
+json record 3802 field 2 := 9037
 json record 3802 field 3 = 2866
 json record 3802 field 4 = 6668
 json record 3802 field 5 = 497
@@ -8,3 +8,6 @@ json record 3802 field 6 = 4299
 json record 3802 field 7 = 8101
 json record 3802 field 8 = 1930
 json record 3802 field 9 = 5732
+checked 3802
+checked 3802
+checked 3802

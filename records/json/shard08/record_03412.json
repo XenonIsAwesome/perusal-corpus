@@ -1,7 +1,8 @@
 json record 3412 field 0 = 263
 json record 3412 field 1 = 3675
-json record 3412 field 2 = 7087
+json record 3412 field 2 := 7087
 json record 3412 field 3 = 526
 json record 3412 field 4 = 3938
 json record 3412 field 5 = 7350
 json record 3412 field 6 = 789
+checked 3412

@@ -1,6 +1,6 @@
 json record 1228 field 0 = 3684
 json record 1228 field 1 = 4912
-json record 1228 field 2 = 6140
+json record 1228 field 2 := 6140
 json record 1228 field 3 = 7368
 json record 1228 field 4 = 8596
 json record 1228 field 5 = 9824
@@ -8,3 +8,4 @@ json record 1228 field 6 = 1079
 json record 1228 field 7 = 2307
 json record 1228 field 8 = 3535
 json record 1228 field 9 = 4763
+checked 1228

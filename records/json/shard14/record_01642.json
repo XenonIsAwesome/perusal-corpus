@@ -1,6 +1,6 @@
 json record 1642 field 0 = 4926
 json record 1642 field 1 = 6568
-json record 1642 field 2 = 8210
+json record 1642 field 2 := 8210
 json record 1642 field 3 = 9852
 json record 1642 field 4 = 1521
 json record 1642 field 5 = 3163
@@ -8,3 +8,6 @@ json record 1642 field 6 = 4805
 json record 1642 field 7 = 6447
 json record 1642 field 8 = 8089
 json record 1642 field 9 = 9731
+checked 1642
+checked 1642
+checked 1642

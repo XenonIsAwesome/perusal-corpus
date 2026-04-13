@@ -1,6 +1,6 @@
 json record 322 field 0 = 966
 json record 322 field 1 = 1288
-json record 322 field 2 = 1610
+json record 322 field 2 := 1610
 json record 322 field 3 = 1932
 json record 322 field 4 = 2254
 json record 322 field 5 = 2576
@@ -11,3 +11,6 @@ json record 322 field 9 = 3864
 json record 322 field 10 = 4186
 json record 322 field 11 = 4508
 json record 322 field 12 = 4830
+checked 322
+checked 322
+checked 322

@@ -1,6 +1,6 @@
 json record 3064 field 0 = 9192
 json record 3064 field 1 = 2283
-json record 3064 field 2 = 5347
+json record 3064 field 2 := 5347
 json record 3064 field 3 = 8411
 json record 3064 field 4 = 1502
 json record 3064 field 5 = 4566
@@ -8,3 +8,4 @@ json record 3064 field 6 = 7630
 json record 3064 field 7 = 721
 json record 3064 field 8 = 3785
 json record 3064 field 9 = 6849
+checked 3064

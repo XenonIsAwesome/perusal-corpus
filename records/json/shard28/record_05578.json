@@ -1,6 +1,6 @@
 json record 5578 field 0 = 6761
 json record 5578 field 1 = 2366
-json record 5578 field 2 = 7944
+json record 5578 field 2 := 7944
 json record 5578 field 3 = 3549
 json record 5578 field 4 = 9127
 json record 5578 field 5 = 4732
@@ -11,3 +11,6 @@ json record 5578 field 9 = 7098
 json record 5578 field 10 = 2703
 json record 5578 field 11 = 8281
 json record 5578 field 12 = 3886
+checked 5578
+checked 5578
+checked 5578

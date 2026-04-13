@@ -1,7 +1,8 @@
 json record 1180 field 0 = 3540
 json record 1180 field 1 = 4720
-json record 1180 field 2 = 5900
+json record 1180 field 2 := 5900
 json record 1180 field 3 = 7080
 json record 1180 field 4 = 8260
 json record 1180 field 5 = 9440
 json record 1180 field 6 = 647
+checked 1180

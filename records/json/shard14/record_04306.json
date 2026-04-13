@@ -1,6 +1,6 @@
 json record 4306 field 0 = 2945
 json record 4306 field 1 = 7251
-json record 4306 field 2 = 1584
+json record 4306 field 2 := 1584
 json record 4306 field 3 = 5890
 json record 4306 field 4 = 223
 json record 4306 field 5 = 4529
@@ -8,3 +8,6 @@ json record 4306 field 6 = 8835
 json record 4306 field 7 = 3168
 json record 4306 field 8 = 7474
 json record 4306 field 9 = 1807
+checked 4306
+checked 4306
+checked 4306

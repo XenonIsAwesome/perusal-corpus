@@ -1,7 +1,10 @@
 json record 3646 field 0 = 965
 json record 3646 field 1 = 4611
-json record 3646 field 2 = 8257
+json record 3646 field 2 := 8257
 json record 3646 field 3 = 1930
 json record 3646 field 4 = 5576
 json record 3646 field 5 = 9222
 json record 3646 field 6 = 2895
+checked 3646
+checked 3646
+checked 3646

@@ -1,6 +1,6 @@
 json record 2020 field 0 = 6060
 json record 2020 field 1 = 8080
-json record 2020 field 2 = 127
+json record 2020 field 2 := 127
 json record 2020 field 3 = 2147
 json record 2020 field 4 = 4167
 json record 2020 field 5 = 6187
@@ -8,3 +8,4 @@ json record 2020 field 6 = 8207
 json record 2020 field 7 = 254
 json record 2020 field 8 = 2274
 json record 2020 field 9 = 4294
+checked 2020

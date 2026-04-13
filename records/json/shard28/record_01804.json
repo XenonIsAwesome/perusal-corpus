@@ -1,6 +1,6 @@
 json record 1804 field 0 = 5412
 json record 1804 field 1 = 7216
-json record 1804 field 2 = 9020
+json record 1804 field 2 := 9020
 json record 1804 field 3 = 851
 json record 1804 field 4 = 2655
 json record 1804 field 5 = 4459
@@ -8,3 +8,4 @@ json record 1804 field 6 = 6263
 json record 1804 field 7 = 8067
 json record 1804 field 8 = 9871
 json record 1804 field 9 = 1702
+checked 1804

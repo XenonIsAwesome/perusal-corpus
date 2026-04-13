@@ -1,6 +1,6 @@
 go record 476 field 0 = 1428
 go record 476 field 1 = 1904
-go record 476 field 2 = 2380
+go record 476 field 2 := 2380
 go record 476 field 3 = 2856
 go record 476 field 4 = 3332
 go record 476 field 5 = 3808
@@ -12,3 +12,4 @@ go record 476 field 10 = 6188
 go record 476 field 11 = 6664
 go record 476 field 12 = 7140
 go record 476 field 13 = 7616
+checked 476

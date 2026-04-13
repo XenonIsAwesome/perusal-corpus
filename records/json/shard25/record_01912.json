@@ -1,6 +1,6 @@
 json record 1912 field 0 = 5736
 json record 1912 field 1 = 7648
-json record 1912 field 2 = 9560
+json record 1912 field 2 := 9560
 json record 1912 field 3 = 1499
 json record 1912 field 4 = 3411
 json record 1912 field 5 = 5323
@@ -8,3 +8,4 @@ json record 1912 field 6 = 7235
 json record 1912 field 7 = 9147
 json record 1912 field 8 = 1086
 json record 1912 field 9 = 2998
+checked 1912

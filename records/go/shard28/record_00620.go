@@ -1,6 +1,6 @@
 go record 620 field 0 = 1860
 go record 620 field 1 = 2480
-go record 620 field 2 = 3100
+go record 620 field 2 := 3100
 go record 620 field 3 = 3720
 go record 620 field 4 = 4340
 go record 620 field 5 = 4960
@@ -12,3 +12,4 @@ go record 620 field 10 = 8060
 go record 620 field 11 = 8680
 go record 620 field 12 = 9300
 go record 620 field 13 = 9920
+checked 620

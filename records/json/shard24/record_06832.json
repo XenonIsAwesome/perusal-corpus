@@ -1,7 +1,8 @@
 json record 6832 field 0 = 550
 json record 6832 field 1 = 7382
-json record 6832 field 2 = 4241
+json record 6832 field 2 := 4241
 json record 6832 field 3 = 1100
 json record 6832 field 4 = 7932
 json record 6832 field 5 = 4791
 json record 6832 field 6 = 1650
+checked 6832

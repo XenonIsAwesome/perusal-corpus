@@ -1,6 +1,6 @@
 json record 2572 field 0 = 7716
 json record 2572 field 1 = 315
-json record 2572 field 2 = 2887
+json record 2572 field 2 := 2887
 json record 2572 field 3 = 5459
 json record 2572 field 4 = 8031
 json record 2572 field 5 = 630
@@ -11,3 +11,4 @@ json record 2572 field 9 = 945
 json record 2572 field 10 = 3517
 json record 2572 field 11 = 6089
 json record 2572 field 12 = 8661
+checked 2572

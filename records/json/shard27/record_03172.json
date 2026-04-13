@@ -1,6 +1,6 @@
 json record 3172 field 0 = 9516
 json record 3172 field 1 = 2715
-json record 3172 field 2 = 5887
+json record 3172 field 2 := 5887
 json record 3172 field 3 = 9059
 json record 3172 field 4 = 2258
 json record 3172 field 5 = 5430
@@ -8,3 +8,4 @@ json record 3172 field 6 = 8602
 json record 3172 field 7 = 1801
 json record 3172 field 8 = 4973
 json record 3172 field 9 = 8145
+checked 3172

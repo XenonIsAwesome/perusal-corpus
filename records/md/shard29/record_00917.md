@@ -1,6 +1,6 @@
 md record 917 field 0 = 2751
 md record 917 field 1 = 3668
-md record 917 field 2 = 4585
+md record 917 field 2 := 4585
 md record 917 field 3 = 5502
 md record 917 field 4 = 6419
 md record 917 field 5 = 7336
@@ -12,3 +12,5 @@ md record 917 field 10 = 1948
 md record 917 field 11 = 2865
 md record 917 field 12 = 3782
 md record 917 field 13 = 4699
+checked 917
+checked 917

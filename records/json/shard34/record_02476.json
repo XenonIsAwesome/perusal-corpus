@@ -1,7 +1,8 @@
 json record 2476 field 0 = 7428
 json record 2476 field 1 = 9904
-json record 2476 field 2 = 2407
+json record 2476 field 2 := 2407
 json record 2476 field 3 = 4883
 json record 2476 field 4 = 7359
 json record 2476 field 5 = 9835
 json record 2476 field 6 = 2338
+checked 2476

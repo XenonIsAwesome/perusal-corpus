@@ -1,6 +1,6 @@
 json record 6982 field 0 = 1000
 json record 6982 field 1 = 7982
-json record 6982 field 2 = 4991
+json record 6982 field 2 := 4991
 json record 6982 field 3 = 2000
 json record 6982 field 4 = 8982
 json record 6982 field 5 = 5991
@@ -11,3 +11,6 @@ json record 6982 field 9 = 4000
 json record 6982 field 10 = 1009
 json record 6982 field 11 = 7991
 json record 6982 field 12 = 5000
+checked 6982
+checked 6982
+checked 6982

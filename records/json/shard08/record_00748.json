@@ -1,7 +1,8 @@
 json record 748 field 0 = 2244
 json record 748 field 1 = 2992
-json record 748 field 2 = 3740
+json record 748 field 2 := 3740
 json record 748 field 3 = 4488
 json record 748 field 4 = 5236
 json record 748 field 5 = 5984
 json record 748 field 6 = 6732
+checked 748

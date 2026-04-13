@@ -1,6 +1,6 @@
 json record 682 field 0 = 2046
 json record 682 field 1 = 2728
-json record 682 field 2 = 3410
+json record 682 field 2 := 3410
 json record 682 field 3 = 4092
 json record 682 field 4 = 4774
 json record 682 field 5 = 5456
@@ -11,3 +11,6 @@ json record 682 field 9 = 8184
 json record 682 field 10 = 8866
 json record 682 field 11 = 9548
 json record 682 field 12 = 257
+checked 682
+checked 682
+checked 682

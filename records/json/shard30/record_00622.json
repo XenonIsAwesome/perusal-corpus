@@ -1,7 +1,10 @@
 json record 622 field 0 = 1866
 json record 622 field 1 = 2488
-json record 622 field 2 = 3110
+json record 622 field 2 := 3110
 json record 622 field 3 = 3732
 json record 622 field 4 = 4354
 json record 622 field 5 = 4976
 json record 622 field 6 = 5598
+checked 622
+checked 622
+checked 622

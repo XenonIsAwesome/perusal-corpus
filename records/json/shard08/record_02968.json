@@ -1,6 +1,6 @@
 json record 2968 field 0 = 8904
 json record 2968 field 1 = 1899
-json record 2968 field 2 = 4867
+json record 2968 field 2 := 4867
 json record 2968 field 3 = 7835
 json record 2968 field 4 = 830
 json record 2968 field 5 = 3798
@@ -11,3 +11,4 @@ json record 2968 field 9 = 5697
 json record 2968 field 10 = 8665
 json record 2968 field 11 = 1660
 json record 2968 field 12 = 4628
+checked 2968

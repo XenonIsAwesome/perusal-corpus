@@ -1,7 +1,8 @@
 json record 460 field 0 = 1380
 json record 460 field 1 = 1840
-json record 460 field 2 = 2300
+json record 460 field 2 := 2300
 json record 460 field 3 = 2760
 json record 460 field 4 = 3220
 json record 460 field 5 = 3680
 json record 460 field 6 = 4140
+checked 460

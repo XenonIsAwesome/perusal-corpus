@@ -1,6 +1,6 @@
 go record 2348 field 0 = 7044
 go record 2348 field 1 = 9392
-go record 2348 field 2 = 1767
+go record 2348 field 2 := 1767
 go record 2348 field 3 = 4115
 go record 2348 field 4 = 6463
 go record 2348 field 5 = 8811
@@ -12,3 +12,4 @@ go record 2348 field 10 = 605
 go record 2348 field 11 = 2953
 go record 2348 field 12 = 5301
 go record 2348 field 13 = 7649
+checked 2348

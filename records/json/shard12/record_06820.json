@@ -1,6 +1,6 @@
 json record 6820 field 0 = 514
 json record 6820 field 1 = 7334
-json record 6820 field 2 = 4181
+json record 6820 field 2 := 4181
 json record 6820 field 3 = 1028
 json record 6820 field 4 = 7848
 json record 6820 field 5 = 4695
@@ -11,3 +11,4 @@ json record 6820 field 9 = 2056
 json record 6820 field 10 = 8876
 json record 6820 field 11 = 5723
 json record 6820 field 12 = 2570
+checked 6820

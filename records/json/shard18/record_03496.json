@@ -1,6 +1,6 @@
 json record 3496 field 0 = 515
 json record 3496 field 1 = 4011
-json record 3496 field 2 = 7507
+json record 3496 field 2 := 7507
 json record 3496 field 3 = 1030
 json record 3496 field 4 = 4526
 json record 3496 field 5 = 8022
@@ -8,3 +8,4 @@ json record 3496 field 6 = 1545
 json record 3496 field 7 = 5041
 json record 3496 field 8 = 8537
 json record 3496 field 9 = 2060
+checked 3496

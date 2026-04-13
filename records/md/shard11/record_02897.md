@@ -1,6 +1,6 @@
 md record 2897 field 0 = 8691
 md record 2897 field 1 = 1615
-md record 2897 field 2 = 4512
+md record 2897 field 2 := 4512
 md record 2897 field 3 = 7409
 md record 2897 field 4 = 333
 md record 2897 field 5 = 3230
@@ -12,3 +12,5 @@ md record 2897 field 10 = 7742
 md record 2897 field 11 = 666
 md record 2897 field 12 = 3563
 md record 2897 field 13 = 6460
+checked 2897
+checked 2897

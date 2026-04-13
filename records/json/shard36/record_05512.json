@@ -1,6 +1,6 @@
 json record 5512 field 0 = 6563
 json record 5512 field 1 = 2102
-json record 5512 field 2 = 7614
+json record 5512 field 2 := 7614
 json record 5512 field 3 = 3153
 json record 5512 field 4 = 8665
 json record 5512 field 5 = 4204
@@ -8,3 +8,4 @@ json record 5512 field 6 = 9716
 json record 5512 field 7 = 5255
 json record 5512 field 8 = 794
 json record 5512 field 9 = 6306
+checked 5512

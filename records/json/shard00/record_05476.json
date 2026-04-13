@@ -1,6 +1,6 @@
 json record 5476 field 0 = 6455
 json record 5476 field 1 = 1958
-json record 5476 field 2 = 7434
+json record 5476 field 2 := 7434
 json record 5476 field 3 = 2937
 json record 5476 field 4 = 8413
 json record 5476 field 5 = 3916
@@ -8,3 +8,4 @@ json record 5476 field 6 = 9392
 json record 5476 field 7 = 4895
 json record 5476 field 8 = 398
 json record 5476 field 9 = 5874
+checked 5476

@@ -1,6 +1,6 @@
 go record 7604 field 0 = 2866
 go record 7604 field 1 = 497
-go record 7604 field 2 = 8101
+go record 7604 field 2 := 8101
 go record 7604 field 3 = 5732
 go record 7604 field 4 = 3363
 go record 7604 field 5 = 994
@@ -12,3 +12,4 @@ go record 7604 field 10 = 9095
 go record 7604 field 11 = 6726
 go record 7604 field 12 = 4357
 go record 7604 field 13 = 1988
+checked 7604

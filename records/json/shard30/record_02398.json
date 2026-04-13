@@ -1,6 +1,6 @@
 json record 2398 field 0 = 7194
 json record 2398 field 1 = 9592
-json record 2398 field 2 = 2017
+json record 2398 field 2 := 2017
 json record 2398 field 3 = 4415
 json record 2398 field 4 = 6813
 json record 2398 field 5 = 9211
@@ -8,3 +8,6 @@ json record 2398 field 6 = 1636
 json record 2398 field 7 = 4034
 json record 2398 field 8 = 6432
 json record 2398 field 9 = 8830
+checked 2398
+checked 2398
+checked 2398

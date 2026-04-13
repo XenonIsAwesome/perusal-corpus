@@ -1,6 +1,6 @@
 json record 3478 field 0 = 461
 json record 3478 field 1 = 3939
-json record 3478 field 2 = 7417
+json record 3478 field 2 := 7417
 json record 3478 field 3 = 922
 json record 3478 field 4 = 4400
 json record 3478 field 5 = 7878
@@ -8,3 +8,6 @@ json record 3478 field 6 = 1383
 json record 3478 field 7 = 4861
 json record 3478 field 8 = 8339
 json record 3478 field 9 = 1844
+checked 3478
+checked 3478
+checked 3478

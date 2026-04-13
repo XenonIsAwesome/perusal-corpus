@@ -1,6 +1,6 @@
 json record 1042 field 0 = 3126
 json record 1042 field 1 = 4168
-json record 1042 field 2 = 5210
+json record 1042 field 2 := 5210
 json record 1042 field 3 = 6252
 json record 1042 field 4 = 7294
 json record 1042 field 5 = 8336
@@ -11,3 +11,6 @@ json record 1042 field 9 = 2531
 json record 1042 field 10 = 3573
 json record 1042 field 11 = 4615
 json record 1042 field 12 = 5657
+checked 1042
+checked 1042
+checked 1042

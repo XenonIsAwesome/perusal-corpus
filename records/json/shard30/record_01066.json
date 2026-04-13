@@ -1,6 +1,6 @@
 json record 1066 field 0 = 3198
 json record 1066 field 1 = 4264
-json record 1066 field 2 = 5330
+json record 1066 field 2 := 5330
 json record 1066 field 3 = 6396
 json record 1066 field 4 = 7462
 json record 1066 field 5 = 8528
@@ -8,3 +8,6 @@ json record 1066 field 6 = 9594
 json record 1066 field 7 = 687
 json record 1066 field 8 = 1753
 json record 1066 field 9 = 2819
+checked 1066
+checked 1066
+checked 1066

@@ -1,6 +1,6 @@
 md record 1943 field 0 = 5829
 md record 1943 field 1 = 7772
-md record 1943 field 2 = 9715
+md record 1943 field 2 := 9715
 md record 1943 field 3 = 1685
 md record 1943 field 4 = 3628
 md record 1943 field 5 = 5571
@@ -12,3 +12,7 @@ md record 1943 field 10 = 5313
 md record 1943 field 11 = 7256
 md record 1943 field 12 = 9199
 md record 1943 field 13 = 1169
+checked 1943
+checked 1943
+checked 1943
+checked 1943

@@ -1,6 +1,6 @@
 json record 2974 field 0 = 8922
 json record 2974 field 1 = 1923
-json record 2974 field 2 = 4897
+json record 2974 field 2 := 4897
 json record 2974 field 3 = 7871
 json record 2974 field 4 = 872
 json record 2974 field 5 = 3846
@@ -8,3 +8,6 @@ json record 2974 field 6 = 6820
 json record 2974 field 7 = 9794
 json record 2974 field 8 = 2795
 json record 2974 field 9 = 5769
+checked 2974
+checked 2974
+checked 2974

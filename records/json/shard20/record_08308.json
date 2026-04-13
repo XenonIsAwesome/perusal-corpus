@@ -1,7 +1,8 @@
 json record 8308 field 0 = 4978
 json record 8308 field 1 = 3313
-json record 8308 field 2 = 1648
+json record 8308 field 2 := 1648
 json record 8308 field 3 = 9956
 json record 8308 field 4 = 8291
 json record 8308 field 5 = 6626
 json record 8308 field 6 = 4961
+checked 8308

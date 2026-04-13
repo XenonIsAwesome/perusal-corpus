@@ -1,6 +1,6 @@
 json record 6664 field 0 = 46
 json record 6664 field 1 = 6710
-json record 6664 field 2 = 3401
+json record 6664 field 2 := 3401
 json record 6664 field 3 = 92
 json record 6664 field 4 = 6756
 json record 6664 field 5 = 3447
@@ -8,3 +8,4 @@ json record 6664 field 6 = 138
 json record 6664 field 7 = 6802
 json record 6664 field 8 = 3493
 json record 6664 field 9 = 184
+checked 6664

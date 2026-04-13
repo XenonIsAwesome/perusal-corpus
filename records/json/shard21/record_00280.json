@@ -1,7 +1,8 @@
 json record 280 field 0 = 840
 json record 280 field 1 = 1120
-json record 280 field 2 = 1400
+json record 280 field 2 := 1400
 json record 280 field 3 = 1680
 json record 280 field 4 = 1960
 json record 280 field 5 = 2240
 json record 280 field 6 = 2520
+checked 280

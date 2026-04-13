@@ -1,6 +1,6 @@
 json record 3622 field 0 = 893
 json record 3622 field 1 = 4515
-json record 3622 field 2 = 8137
+json record 3622 field 2 := 8137
 json record 3622 field 3 = 1786
 json record 3622 field 4 = 5408
 json record 3622 field 5 = 9030
@@ -8,3 +8,6 @@ json record 3622 field 6 = 2679
 json record 3622 field 7 = 6301
 json record 3622 field 8 = 9923
 json record 3622 field 9 = 3572
+checked 3622
+checked 3622
+checked 3622

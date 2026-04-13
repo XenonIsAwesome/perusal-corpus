@@ -1,6 +1,6 @@
 json record 3580 field 0 = 767
 json record 3580 field 1 = 4347
-json record 3580 field 2 = 7927
+json record 3580 field 2 := 7927
 json record 3580 field 3 = 1534
 json record 3580 field 4 = 5114
 json record 3580 field 5 = 8694
@@ -11,3 +11,4 @@ json record 3580 field 9 = 3068
 json record 3580 field 10 = 6648
 json record 3580 field 11 = 255
 json record 3580 field 12 = 3835
+checked 3580

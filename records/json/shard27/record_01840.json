@@ -1,6 +1,6 @@
 json record 1840 field 0 = 5520
 json record 1840 field 1 = 7360
-json record 1840 field 2 = 9200
+json record 1840 field 2 := 9200
 json record 1840 field 3 = 1067
 json record 1840 field 4 = 2907
 json record 1840 field 5 = 4747
@@ -8,3 +8,4 @@ json record 1840 field 6 = 6587
 json record 1840 field 7 = 8427
 json record 1840 field 8 = 294
 json record 1840 field 9 = 2134
+checked 1840

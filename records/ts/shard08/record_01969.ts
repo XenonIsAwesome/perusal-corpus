@@ -1,6 +1,6 @@
 ts record 1969 field 0 = 5907
 ts record 1969 field 1 = 7876
-ts record 1969 field 2 = 9845
+ts record 1969 field 2 := 9845
 ts record 1969 field 3 = 1841
 ts record 1969 field 4 = 3810
 ts record 1969 field 5 = 5779
@@ -11,3 +11,5 @@ ts record 1969 field 9 = 3682
 ts record 1969 field 10 = 5651
 ts record 1969 field 11 = 7620
 ts record 1969 field 12 = 9589
+checked 1969
+checked 1969

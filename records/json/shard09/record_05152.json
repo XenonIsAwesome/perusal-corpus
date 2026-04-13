@@ -1,6 +1,6 @@
 json record 5152 field 0 = 5483
 json record 5152 field 1 = 662
-json record 5152 field 2 = 5814
+json record 5152 field 2 := 5814
 json record 5152 field 3 = 993
 json record 5152 field 4 = 6145
 json record 5152 field 5 = 1324
@@ -8,3 +8,4 @@ json record 5152 field 6 = 6476
 json record 5152 field 7 = 1655
 json record 5152 field 8 = 6807
 json record 5152 field 9 = 1986
+checked 5152

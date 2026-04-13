@@ -1,6 +1,6 @@
 json record 5704 field 0 = 7139
 json record 5704 field 1 = 2870
-json record 5704 field 2 = 8574
+json record 5704 field 2 := 8574
 json record 5704 field 3 = 4305
 json record 5704 field 4 = 36
 json record 5704 field 5 = 5740
@@ -11,3 +11,4 @@ json record 5704 field 9 = 8610
 json record 5704 field 10 = 4341
 json record 5704 field 11 = 72
 json record 5704 field 12 = 5776
+checked 5704

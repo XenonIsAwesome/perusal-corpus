@@ -1,7 +1,10 @@
 json record 586 field 0 = 1758
 json record 586 field 1 = 2344
-json record 586 field 2 = 2930
+json record 586 field 2 := 2930
 json record 586 field 3 = 3516
 json record 586 field 4 = 4102
 json record 586 field 5 = 4688
 json record 586 field 6 = 5274
+checked 586
+checked 586
+checked 586

@@ -1,9 +1,0 @@
-rs record 9453 field 0 = 8413
-rs record 9453 field 1 = 7893
-rs record 9453 field 2 = 7373
-rs record 9453 field 3 = 6853
-rs record 9453 field 4 = 6333
-rs record 9453 field 5 = 5813
-rs record 9453 field 6 = 5293
-rs record 9453 field 7 = 4773
-rs record 9453 field 8 = 4253

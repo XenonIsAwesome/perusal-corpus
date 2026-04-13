@@ -1,6 +1,6 @@
 json record 6034 field 0 = 8129
 json record 6034 field 1 = 4190
-json record 6034 field 2 = 251
+json record 6034 field 2 := 251
 json record 6034 field 3 = 6285
 json record 6034 field 4 = 2346
 json record 6034 field 5 = 8380
@@ -8,3 +8,6 @@ json record 6034 field 6 = 4441
 json record 6034 field 7 = 502
 json record 6034 field 8 = 6536
 json record 6034 field 9 = 2597
+checked 6034
+checked 6034
+checked 6034

@@ -1,6 +1,6 @@
 json record 52 field 0 = 156
 json record 52 field 1 = 208
-json record 52 field 2 = 260
+json record 52 field 2 := 260
 json record 52 field 3 = 312
 json record 52 field 4 = 364
 json record 52 field 5 = 416
@@ -11,3 +11,4 @@ json record 52 field 9 = 624
 json record 52 field 10 = 676
 json record 52 field 11 = 728
 json record 52 field 12 = 780
+checked 52

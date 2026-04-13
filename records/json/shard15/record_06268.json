@@ -1,6 +1,6 @@
 json record 6268 field 0 = 8831
 json record 6268 field 1 = 5126
-json record 6268 field 2 = 1421
+json record 6268 field 2 := 1421
 json record 6268 field 3 = 7689
 json record 6268 field 4 = 3984
 json record 6268 field 5 = 279
@@ -8,3 +8,4 @@ json record 6268 field 6 = 6547
 json record 6268 field 7 = 2842
 json record 6268 field 8 = 9110
 json record 6268 field 9 = 5405
+checked 6268

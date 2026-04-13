@@ -1,6 +1,6 @@
 json record 574 field 0 = 1722
 json record 574 field 1 = 2296
-json record 574 field 2 = 2870
+json record 574 field 2 := 2870
 json record 574 field 3 = 3444
 json record 574 field 4 = 4018
 json record 574 field 5 = 4592
@@ -11,3 +11,6 @@ json record 574 field 9 = 6888
 json record 574 field 10 = 7462
 json record 574 field 11 = 8036
 json record 574 field 12 = 8610
+checked 574
+checked 574
+checked 574

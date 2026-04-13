@@ -1,7 +1,8 @@
 json record 5104 field 0 = 5339
 json record 5104 field 1 = 470
-json record 5104 field 2 = 5574
+json record 5104 field 2 := 5574
 json record 5104 field 3 = 705
 json record 5104 field 4 = 5809
 json record 5104 field 5 = 940
 json record 5104 field 6 = 6044
+checked 5104

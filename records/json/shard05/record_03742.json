@@ -1,6 +1,6 @@
 json record 3742 field 0 = 1253
 json record 3742 field 1 = 4995
-json record 3742 field 2 = 8737
+json record 3742 field 2 := 8737
 json record 3742 field 3 = 2506
 json record 3742 field 4 = 6248
 json record 3742 field 5 = 17
@@ -11,3 +11,6 @@ json record 3742 field 9 = 5012
 json record 3742 field 10 = 8754
 json record 3742 field 11 = 2523
 json record 3742 field 12 = 6265
+checked 3742
+checked 3742
+checked 3742

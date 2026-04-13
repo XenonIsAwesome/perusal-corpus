@@ -1,7 +1,10 @@
 json record 8002 field 0 = 4060
 json record 8002 field 1 = 2089
-json record 8002 field 2 = 118
+json record 8002 field 2 := 118
 json record 8002 field 3 = 8120
 json record 8002 field 4 = 6149
 json record 8002 field 5 = 4178
 json record 8002 field 6 = 2207
+checked 8002
+checked 8002
+checked 8002

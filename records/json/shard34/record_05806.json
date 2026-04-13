@@ -1,7 +1,10 @@
 json record 5806 field 0 = 7445
 json record 5806 field 1 = 3278
-json record 5806 field 2 = 9084
+json record 5806 field 2 := 9084
 json record 5806 field 3 = 4917
 json record 5806 field 4 = 750
 json record 5806 field 5 = 6556
 json record 5806 field 6 = 2389
+checked 5806
+checked 5806
+checked 5806

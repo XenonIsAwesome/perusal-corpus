@@ -1,7 +1,11 @@
 json record 2350 field 0 = 7050
 json record 2350 field 1 = 9400
-json record 2350 field 2 = 1777
+json record 2350 field 2 := 1777
 json record 2350 field 3 = 4127
 json record 2350 field 4 = 6477
 json record 2350 field 5 = 8827
 json record 2350 field 6 = 1204
+2350 TODO recheck field
+checked 2350
+checked 2350
+checked 2350

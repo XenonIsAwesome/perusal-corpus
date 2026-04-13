@@ -1,6 +1,6 @@
 json record 5044 field 0 = 5159
 json record 5044 field 1 = 230
-json record 5044 field 2 = 5274
+json record 5044 field 2 := 5274
 json record 5044 field 3 = 345
 json record 5044 field 4 = 5389
 json record 5044 field 5 = 460
@@ -8,3 +8,4 @@ json record 5044 field 6 = 5504
 json record 5044 field 7 = 575
 json record 5044 field 8 = 5619
 json record 5044 field 9 = 690
+checked 5044

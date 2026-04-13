@@ -1,6 +1,6 @@
 json record 238 field 0 = 714
 json record 238 field 1 = 952
-json record 238 field 2 = 1190
+json record 238 field 2 := 1190
 json record 238 field 3 = 1428
 json record 238 field 4 = 1666
 json record 238 field 5 = 1904
@@ -8,3 +8,6 @@ json record 238 field 6 = 2142
 json record 238 field 7 = 2380
 json record 238 field 8 = 2618
 json record 238 field 9 = 2856
+checked 238
+checked 238
+checked 238

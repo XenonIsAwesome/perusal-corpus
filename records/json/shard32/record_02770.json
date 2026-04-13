@@ -1,6 +1,6 @@
 json record 2770 field 0 = 8310
 json record 2770 field 1 = 1107
-json record 2770 field 2 = 3877
+json record 2770 field 2 := 3877
 json record 2770 field 3 = 6647
 json record 2770 field 4 = 9417
 json record 2770 field 5 = 2214
@@ -11,3 +11,6 @@ json record 2770 field 9 = 3321
 json record 2770 field 10 = 6091
 json record 2770 field 11 = 8861
 json record 2770 field 12 = 1658
+checked 2770
+checked 2770
+checked 2770

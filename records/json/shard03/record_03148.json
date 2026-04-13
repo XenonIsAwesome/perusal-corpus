@@ -1,6 +1,6 @@
 json record 3148 field 0 = 9444
 json record 3148 field 1 = 2619
-json record 3148 field 2 = 5767
+json record 3148 field 2 := 5767
 json record 3148 field 3 = 8915
 json record 3148 field 4 = 2090
 json record 3148 field 5 = 5238
@@ -11,3 +11,4 @@ json record 3148 field 9 = 7857
 json record 3148 field 10 = 1032
 json record 3148 field 11 = 4180
 json record 3148 field 12 = 7328
+checked 3148

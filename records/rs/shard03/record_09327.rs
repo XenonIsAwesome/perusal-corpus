@@ -1,9 +1,0 @@
-rs record 9327 field 0 = 8035
-rs record 9327 field 1 = 7389
-rs record 9327 field 2 = 6743
-rs record 9327 field 3 = 6097
-rs record 9327 field 4 = 5451
-rs record 9327 field 5 = 4805
-rs record 9327 field 6 = 4159
-rs record 9327 field 7 = 3513
-rs record 9327 field 8 = 2867

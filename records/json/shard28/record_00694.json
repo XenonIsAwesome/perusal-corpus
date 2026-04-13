@@ -1,7 +1,10 @@
 json record 694 field 0 = 2082
 json record 694 field 1 = 2776
-json record 694 field 2 = 3470
+json record 694 field 2 := 3470
 json record 694 field 3 = 4164
 json record 694 field 4 = 4858
 json record 694 field 5 = 5552
 json record 694 field 6 = 6246
+checked 694
+checked 694
+checked 694

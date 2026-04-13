@@ -1,6 +1,6 @@
 json record 6010 field 0 = 8057
 json record 6010 field 1 = 4094
-json record 6010 field 2 = 131
+json record 6010 field 2 := 131
 json record 6010 field 3 = 6141
 json record 6010 field 4 = 2178
 json record 6010 field 5 = 8188
@@ -11,3 +11,6 @@ json record 6010 field 9 = 2309
 json record 6010 field 10 = 8319
 json record 6010 field 11 = 4356
 json record 6010 field 12 = 393
+checked 6010
+checked 6010
+checked 6010

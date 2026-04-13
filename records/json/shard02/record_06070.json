@@ -1,6 +1,6 @@
 json record 6070 field 0 = 8237
 json record 6070 field 1 = 4334
-json record 6070 field 2 = 431
+json record 6070 field 2 := 431
 json record 6070 field 3 = 6501
 json record 6070 field 4 = 2598
 json record 6070 field 5 = 8668
@@ -8,3 +8,6 @@ json record 6070 field 6 = 4765
 json record 6070 field 7 = 862
 json record 6070 field 8 = 6932
 json record 6070 field 9 = 3029
+checked 6070
+checked 6070
+checked 6070

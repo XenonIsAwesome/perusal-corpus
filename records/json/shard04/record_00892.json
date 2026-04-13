@@ -1,7 +1,8 @@
 json record 892 field 0 = 2676
 json record 892 field 1 = 3568
-json record 892 field 2 = 4460
+json record 892 field 2 := 4460
 json record 892 field 3 = 5352
 json record 892 field 4 = 6244
 json record 892 field 5 = 7136
 json record 892 field 6 = 8028
+checked 892

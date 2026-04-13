@@ -1,6 +1,6 @@
 json record 5278 field 0 = 5861
 json record 5278 field 1 = 1166
-json record 5278 field 2 = 6444
+json record 5278 field 2 := 6444
 json record 5278 field 3 = 1749
 json record 5278 field 4 = 7027
 json record 5278 field 5 = 2332
@@ -8,3 +8,6 @@ json record 5278 field 6 = 7610
 json record 5278 field 7 = 2915
 json record 5278 field 8 = 8193
 json record 5278 field 9 = 3498
+checked 5278
+checked 5278
+checked 5278

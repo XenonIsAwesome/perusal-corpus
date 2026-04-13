@@ -1,7 +1,10 @@
 json record 3934 field 0 = 1829
 json record 3934 field 1 = 5763
-json record 3934 field 2 = 9697
+json record 3934 field 2 := 9697
 json record 3934 field 3 = 3658
 json record 3934 field 4 = 7592
 json record 3934 field 5 = 1553
 json record 3934 field 6 = 5487
+checked 3934
+checked 3934
+checked 3934

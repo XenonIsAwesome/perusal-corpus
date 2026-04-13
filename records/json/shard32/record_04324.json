@@ -1,6 +1,6 @@
 json record 4324 field 0 = 2999
 json record 4324 field 1 = 7323
-json record 4324 field 2 = 1674
+json record 4324 field 2 := 1674
 json record 4324 field 3 = 5998
 json record 4324 field 4 = 349
 json record 4324 field 5 = 4673
@@ -8,3 +8,4 @@ json record 4324 field 6 = 8997
 json record 4324 field 7 = 3348
 json record 4324 field 8 = 7672
 json record 4324 field 9 = 2023
+checked 4324

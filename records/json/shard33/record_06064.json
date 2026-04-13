@@ -1,6 +1,6 @@
 json record 6064 field 0 = 8219
 json record 6064 field 1 = 4310
-json record 6064 field 2 = 401
+json record 6064 field 2 := 401
 json record 6064 field 3 = 6465
 json record 6064 field 4 = 2556
 json record 6064 field 5 = 8620
@@ -11,3 +11,4 @@ json record 6064 field 9 = 2957
 json record 6064 field 10 = 9021
 json record 6064 field 11 = 5112
 json record 6064 field 12 = 1203
+checked 6064

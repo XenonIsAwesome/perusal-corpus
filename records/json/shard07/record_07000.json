@@ -1,6 +1,6 @@
 json record 7000 field 0 = 1054
 json record 7000 field 1 = 8054
-json record 7000 field 2 = 5081
+json record 7000 field 2 := 5081
 json record 7000 field 3 = 2108
 json record 7000 field 4 = 9108
 json record 7000 field 5 = 6135
@@ -11,3 +11,5 @@ json record 7000 field 9 = 4216
 json record 7000 field 10 = 1243
 json record 7000 field 11 = 8243
 json record 7000 field 12 = 5270
+7000 TODO recheck field
+checked 7000

@@ -1,6 +1,6 @@
 json record 6046 field 0 = 8165
 json record 6046 field 1 = 4238
-json record 6046 field 2 = 311
+json record 6046 field 2 := 311
 json record 6046 field 3 = 6357
 json record 6046 field 4 = 2430
 json record 6046 field 5 = 8476
@@ -11,3 +11,6 @@ json record 6046 field 9 = 2741
 json record 6046 field 10 = 8787
 json record 6046 field 11 = 4860
 json record 6046 field 12 = 933
+checked 6046
+checked 6046
+checked 6046

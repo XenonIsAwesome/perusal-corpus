@@ -1,6 +1,6 @@
 json record 4408 field 0 = 3251
 json record 4408 field 1 = 7659
-json record 4408 field 2 = 2094
+json record 4408 field 2 := 2094
 json record 4408 field 3 = 6502
 json record 4408 field 4 = 937
 json record 4408 field 5 = 5345
@@ -11,3 +11,4 @@ json record 4408 field 9 = 3031
 json record 4408 field 10 = 7439
 json record 4408 field 11 = 1874
 json record 4408 field 12 = 6282
+checked 4408

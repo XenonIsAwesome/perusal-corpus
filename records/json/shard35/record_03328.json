@@ -1,6 +1,6 @@
 json record 3328 field 0 = 11
 json record 3328 field 1 = 3339
-json record 3328 field 2 = 6667
+json record 3328 field 2 := 6667
 json record 3328 field 3 = 22
 json record 3328 field 4 = 3350
 json record 3328 field 5 = 6678
@@ -11,3 +11,4 @@ json record 3328 field 9 = 44
 json record 3328 field 10 = 3372
 json record 3328 field 11 = 6700
 json record 3328 field 12 = 55
+checked 3328

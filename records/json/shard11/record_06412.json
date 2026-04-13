@@ -1,6 +1,6 @@
 json record 6412 field 0 = 9263
 json record 6412 field 1 = 5702
-json record 6412 field 2 = 2141
+json record 6412 field 2 := 2141
 json record 6412 field 3 = 8553
 json record 6412 field 4 = 4992
 json record 6412 field 5 = 1431
@@ -8,3 +8,4 @@ json record 6412 field 6 = 7843
 json record 6412 field 7 = 4282
 json record 6412 field 8 = 721
 json record 6412 field 9 = 7133
+checked 6412

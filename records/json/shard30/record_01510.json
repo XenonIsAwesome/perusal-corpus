@@ -1,6 +1,6 @@
 json record 1510 field 0 = 4530
 json record 1510 field 1 = 6040
-json record 1510 field 2 = 7550
+json record 1510 field 2 := 7550
 json record 1510 field 3 = 9060
 json record 1510 field 4 = 597
 json record 1510 field 5 = 2107
@@ -11,3 +11,6 @@ json record 1510 field 9 = 8147
 json record 1510 field 10 = 9657
 json record 1510 field 11 = 1194
 json record 1510 field 12 = 2704
+checked 1510
+checked 1510
+checked 1510

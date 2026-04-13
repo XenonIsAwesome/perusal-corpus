@@ -1,6 +1,6 @@
 json record 7042 field 0 = 1180
 json record 7042 field 1 = 8222
-json record 7042 field 2 = 5291
+json record 7042 field 2 := 5291
 json record 7042 field 3 = 2360
 json record 7042 field 4 = 9402
 json record 7042 field 5 = 6471
@@ -8,3 +8,6 @@ json record 7042 field 6 = 3540
 json record 7042 field 7 = 609
 json record 7042 field 8 = 7651
 json record 7042 field 9 = 4720
+checked 7042
+checked 7042
+checked 7042

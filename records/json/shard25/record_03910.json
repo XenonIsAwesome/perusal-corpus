@@ -1,6 +1,6 @@
 json record 3910 field 0 = 1757
 json record 3910 field 1 = 5667
-json record 3910 field 2 = 9577
+json record 3910 field 2 := 9577
 json record 3910 field 3 = 3514
 json record 3910 field 4 = 7424
 json record 3910 field 5 = 1361
@@ -8,3 +8,6 @@ json record 3910 field 6 = 5271
 json record 3910 field 7 = 9181
 json record 3910 field 8 = 3118
 json record 3910 field 9 = 7028
+checked 3910
+checked 3910
+checked 3910

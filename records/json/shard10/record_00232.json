@@ -1,6 +1,6 @@
 json record 232 field 0 = 696
 json record 232 field 1 = 928
-json record 232 field 2 = 1160
+json record 232 field 2 := 1160
 json record 232 field 3 = 1392
 json record 232 field 4 = 1624
 json record 232 field 5 = 1856
@@ -11,3 +11,4 @@ json record 232 field 9 = 2784
 json record 232 field 10 = 3016
 json record 232 field 11 = 3248
 json record 232 field 12 = 3480
+checked 232

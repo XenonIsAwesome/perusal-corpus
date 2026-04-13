@@ -1,6 +1,6 @@
 json record 2644 field 0 = 7932
 json record 2644 field 1 = 603
-json record 2644 field 2 = 3247
+json record 2644 field 2 := 3247
 json record 2644 field 3 = 5891
 json record 2644 field 4 = 8535
 json record 2644 field 5 = 1206
@@ -11,3 +11,4 @@ json record 2644 field 9 = 1809
 json record 2644 field 10 = 4453
 json record 2644 field 11 = 7097
 json record 2644 field 12 = 9741
+checked 2644

@@ -1,7 +1,8 @@
 json record 2440 field 0 = 7320
 json record 2440 field 1 = 9760
-json record 2440 field 2 = 2227
+json record 2440 field 2 := 2227
 json record 2440 field 3 = 4667
 json record 2440 field 4 = 7107
 json record 2440 field 5 = 9547
 json record 2440 field 6 = 2014
+checked 2440

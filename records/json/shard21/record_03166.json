@@ -1,6 +1,6 @@
 json record 3166 field 0 = 9498
 json record 3166 field 1 = 2691
-json record 3166 field 2 = 5857
+json record 3166 field 2 := 5857
 json record 3166 field 3 = 9023
 json record 3166 field 4 = 2216
 json record 3166 field 5 = 5382
@@ -11,3 +11,6 @@ json record 3166 field 9 = 8073
 json record 3166 field 10 = 1266
 json record 3166 field 11 = 4432
 json record 3166 field 12 = 7598
+checked 3166
+checked 3166
+checked 3166

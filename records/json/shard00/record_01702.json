@@ -1,7 +1,10 @@
 json record 1702 field 0 = 5106
 json record 1702 field 1 = 6808
-json record 1702 field 2 = 8510
+json record 1702 field 2 := 8510
 json record 1702 field 3 = 239
 json record 1702 field 4 = 1941
 json record 1702 field 5 = 3643
 json record 1702 field 6 = 5345
+checked 1702
+checked 1702
+checked 1702

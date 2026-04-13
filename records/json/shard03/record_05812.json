@@ -1,6 +1,6 @@
 json record 5812 field 0 = 7463
 json record 5812 field 1 = 3302
-json record 5812 field 2 = 9114
+json record 5812 field 2 := 9114
 json record 5812 field 3 = 4953
 json record 5812 field 4 = 792
 json record 5812 field 5 = 6604
@@ -11,3 +11,4 @@ json record 5812 field 9 = 9906
 json record 5812 field 10 = 5745
 json record 5812 field 11 = 1584
 json record 5812 field 12 = 7396
+checked 5812

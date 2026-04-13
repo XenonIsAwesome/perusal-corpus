@@ -1,6 +1,6 @@
 json record 6946 field 0 = 892
 json record 6946 field 1 = 7838
-json record 6946 field 2 = 4811
+json record 6946 field 2 := 4811
 json record 6946 field 3 = 1784
 json record 6946 field 4 = 8730
 json record 6946 field 5 = 5703
@@ -11,3 +11,6 @@ json record 6946 field 9 = 3568
 json record 6946 field 10 = 541
 json record 6946 field 11 = 7487
 json record 6946 field 12 = 4460
+checked 6946
+checked 6946
+checked 6946

@@ -1,6 +1,6 @@
 json record 5980 field 0 = 7967
 json record 5980 field 1 = 3974
-json record 5980 field 2 = 9954
+json record 5980 field 2 := 9954
 json record 5980 field 3 = 5961
 json record 5980 field 4 = 1968
 json record 5980 field 5 = 7948
@@ -8,3 +8,4 @@ json record 5980 field 6 = 3955
 json record 5980 field 7 = 9935
 json record 5980 field 8 = 5942
 json record 5980 field 9 = 1949
+checked 5980

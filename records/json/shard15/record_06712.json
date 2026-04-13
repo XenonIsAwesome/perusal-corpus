@@ -1,6 +1,6 @@
 json record 6712 field 0 = 190
 json record 6712 field 1 = 6902
-json record 6712 field 2 = 3641
+json record 6712 field 2 := 3641
 json record 6712 field 3 = 380
 json record 6712 field 4 = 7092
 json record 6712 field 5 = 3831
@@ -11,3 +11,4 @@ json record 6712 field 9 = 760
 json record 6712 field 10 = 7472
 json record 6712 field 11 = 4211
 json record 6712 field 12 = 950
+checked 6712

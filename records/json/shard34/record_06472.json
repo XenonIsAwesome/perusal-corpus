@@ -1,7 +1,8 @@
 json record 6472 field 0 = 9443
 json record 6472 field 1 = 5942
-json record 6472 field 2 = 2441
+json record 6472 field 2 := 2441
 json record 6472 field 3 = 8913
 json record 6472 field 4 = 5412
 json record 6472 field 5 = 1911
 json record 6472 field 6 = 8383
+checked 6472

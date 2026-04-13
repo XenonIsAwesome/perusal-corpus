@@ -1,7 +1,8 @@
 json record 1504 field 0 = 4512
 json record 1504 field 1 = 6016
-json record 1504 field 2 = 7520
+json record 1504 field 2 := 7520
 json record 1504 field 3 = 9024
 json record 1504 field 4 = 555
 json record 1504 field 5 = 2059
 json record 1504 field 6 = 3563
+checked 1504

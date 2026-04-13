@@ -1,7 +1,8 @@
 json record 6904 field 0 = 766
 json record 6904 field 1 = 7670
-json record 6904 field 2 = 4601
+json record 6904 field 2 := 4601
 json record 6904 field 3 = 1532
 json record 6904 field 4 = 8436
 json record 6904 field 5 = 5367
 json record 6904 field 6 = 2298
+checked 6904

@@ -1,7 +1,8 @@
 json record 1432 field 0 = 4296
 json record 1432 field 1 = 5728
-json record 1432 field 2 = 7160
+json record 1432 field 2 := 7160
 json record 1432 field 3 = 8592
 json record 1432 field 4 = 51
 json record 1432 field 5 = 1483
 json record 1432 field 6 = 2915
+checked 1432

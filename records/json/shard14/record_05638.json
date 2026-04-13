@@ -1,6 +1,6 @@
 json record 5638 field 0 = 6941
 json record 5638 field 1 = 2606
-json record 5638 field 2 = 8244
+json record 5638 field 2 := 8244
 json record 5638 field 3 = 3909
 json record 5638 field 4 = 9547
 json record 5638 field 5 = 5212
@@ -8,3 +8,6 @@ json record 5638 field 6 = 877
 json record 5638 field 7 = 6515
 json record 5638 field 8 = 2180
 json record 5638 field 9 = 7818
+checked 5638
+checked 5638
+checked 5638

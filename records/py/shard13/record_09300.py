@@ -1,9 +1,0 @@
-py record 9300 field 0 = 7954
-py record 9300 field 1 = 7281
-py record 9300 field 2 = 6608
-py record 9300 field 3 = 5935
-py record 9300 field 4 = 5262
-py record 9300 field 5 = 4589
-py record 9300 field 6 = 3916
-py record 9300 field 7 = 3243
-py record 9300 field 8 = 2570

@@ -1,6 +1,6 @@
 json record 3418 field 0 = 281
 json record 3418 field 1 = 3699
-json record 3418 field 2 = 7117
+json record 3418 field 2 := 7117
 json record 3418 field 3 = 562
 json record 3418 field 4 = 3980
 json record 3418 field 5 = 7398
@@ -11,3 +11,6 @@ json record 3418 field 9 = 1124
 json record 3418 field 10 = 4542
 json record 3418 field 11 = 7960
 json record 3418 field 12 = 1405
+checked 3418
+checked 3418
+checked 3418

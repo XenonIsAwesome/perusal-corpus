@@ -1,7 +1,8 @@
 json record 1864 field 0 = 5592
 json record 1864 field 1 = 7456
-json record 1864 field 2 = 9320
+json record 1864 field 2 := 9320
 json record 1864 field 3 = 1211
 json record 1864 field 4 = 3075
 json record 1864 field 5 = 4939
 json record 1864 field 6 = 6803
+checked 1864

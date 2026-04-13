@@ -1,6 +1,6 @@
 json record 3796 field 0 = 1415
 json record 3796 field 1 = 5211
-json record 3796 field 2 = 9007
+json record 3796 field 2 := 9007
 json record 3796 field 3 = 2830
 json record 3796 field 4 = 6626
 json record 3796 field 5 = 449
@@ -11,3 +11,4 @@ json record 3796 field 9 = 5660
 json record 3796 field 10 = 9456
 json record 3796 field 11 = 3279
 json record 3796 field 12 = 7075
+checked 3796

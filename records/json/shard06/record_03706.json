@@ -1,6 +1,6 @@
 json record 3706 field 0 = 1145
 json record 3706 field 1 = 4851
-json record 3706 field 2 = 8557
+json record 3706 field 2 := 8557
 json record 3706 field 3 = 2290
 json record 3706 field 4 = 5996
 json record 3706 field 5 = 9702
@@ -11,3 +11,6 @@ json record 3706 field 9 = 4580
 json record 3706 field 10 = 8286
 json record 3706 field 11 = 2019
 json record 3706 field 12 = 5725
+checked 3706
+checked 3706
+checked 3706

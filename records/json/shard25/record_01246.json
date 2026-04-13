@@ -1,6 +1,6 @@
 json record 1246 field 0 = 3738
 json record 1246 field 1 = 4984
-json record 1246 field 2 = 6230
+json record 1246 field 2 := 6230
 json record 1246 field 3 = 7476
 json record 1246 field 4 = 8722
 json record 1246 field 5 = 9968
@@ -8,3 +8,6 @@ json record 1246 field 6 = 1241
 json record 1246 field 7 = 2487
 json record 1246 field 8 = 3733
 json record 1246 field 9 = 4979
+checked 1246
+checked 1246
+checked 1246

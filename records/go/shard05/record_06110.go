@@ -1,6 +1,6 @@
 go record 6110 field 0 = 8357
 go record 6110 field 1 = 4494
-go record 6110 field 2 = 631
+go record 6110 field 2 := 631
 go record 6110 field 3 = 6741
 go record 6110 field 4 = 2878
 go record 6110 field 5 = 8988
@@ -12,3 +12,6 @@ go record 6110 field 10 = 9619
 go record 6110 field 11 = 5756
 go record 6110 field 12 = 1893
 go record 6110 field 13 = 8003
+checked 6110
+checked 6110
+checked 6110

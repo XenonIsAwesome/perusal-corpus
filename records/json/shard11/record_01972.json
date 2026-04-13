@@ -1,7 +1,8 @@
 json record 1972 field 0 = 5916
 json record 1972 field 1 = 7888
-json record 1972 field 2 = 9860
+json record 1972 field 2 := 9860
 json record 1972 field 3 = 1859
 json record 1972 field 4 = 3831
 json record 1972 field 5 = 5803
 json record 1972 field 6 = 7775
+checked 1972

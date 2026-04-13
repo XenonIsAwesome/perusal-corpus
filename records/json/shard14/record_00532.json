@@ -1,7 +1,8 @@
 json record 532 field 0 = 1596
 json record 532 field 1 = 2128
-json record 532 field 2 = 2660
+json record 532 field 2 := 2660
 json record 532 field 3 = 3192
 json record 532 field 4 = 3724
 json record 532 field 5 = 4256
 json record 532 field 6 = 4788
+checked 532

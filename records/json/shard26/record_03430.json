@@ -1,7 +1,10 @@
 json record 3430 field 0 = 317
 json record 3430 field 1 = 3747
-json record 3430 field 2 = 7177
+json record 3430 field 2 := 7177
 json record 3430 field 3 = 634
 json record 3430 field 4 = 4064
 json record 3430 field 5 = 7494
 json record 3430 field 6 = 951
+checked 3430
+checked 3430
+checked 3430

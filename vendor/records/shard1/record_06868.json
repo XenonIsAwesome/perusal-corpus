@@ -1,7 +1,8 @@
 json record 6868 field 0 = 658
 json record 6868 field 1 = 7526
-json record 6868 field 2 = 4421
+json record 6868 field 2 := 4421
 json record 6868 field 3 = 1316
 json record 6868 field 4 = 8184
 json record 6868 field 5 = 5079
 json record 6868 field 6 = 1974
+checked 6868

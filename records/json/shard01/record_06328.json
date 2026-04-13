@@ -1,7 +1,8 @@
 json record 6328 field 0 = 9011
 json record 6328 field 1 = 5366
-json record 6328 field 2 = 1721
+json record 6328 field 2 := 1721
 json record 6328 field 3 = 8049
 json record 6328 field 4 = 4404
 json record 6328 field 5 = 759
 json record 6328 field 6 = 7087
+checked 6328

@@ -1,9 +1,0 @@
-py record 9084 field 0 = 7306
-py record 9084 field 1 = 6417
-py record 9084 field 2 = 5528
-py record 9084 field 3 = 4639
-py record 9084 field 4 = 3750
-py record 9084 field 5 = 2861
-py record 9084 field 6 = 1972
-py record 9084 field 7 = 1083
-py record 9084 field 8 = 194

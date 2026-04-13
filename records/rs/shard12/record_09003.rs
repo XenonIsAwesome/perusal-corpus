@@ -1,9 +1,0 @@
-rs record 9003 field 0 = 7063
-rs record 9003 field 1 = 6093
-rs record 9003 field 2 = 5123
-rs record 9003 field 3 = 4153
-rs record 9003 field 4 = 3183
-rs record 9003 field 5 = 2213
-rs record 9003 field 6 = 1243
-rs record 9003 field 7 = 273
-rs record 9003 field 8 = 9276

@@ -1,7 +1,10 @@
 json record 406 field 0 = 1218
 json record 406 field 1 = 1624
-json record 406 field 2 = 2030
+json record 406 field 2 := 2030
 json record 406 field 3 = 2436
 json record 406 field 4 = 2842
 json record 406 field 5 = 3248
 json record 406 field 6 = 3654
+checked 406
+checked 406
+checked 406

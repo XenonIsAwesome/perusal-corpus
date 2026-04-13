@@ -1,6 +1,6 @@
 json record 6574 field 0 = 9749
 json record 6574 field 1 = 6350
-json record 6574 field 2 = 2951
+json record 6574 field 2 := 2951
 json record 6574 field 3 = 9525
 json record 6574 field 4 = 6126
 json record 6574 field 5 = 2727
@@ -8,3 +8,6 @@ json record 6574 field 6 = 9301
 json record 6574 field 7 = 5902
 json record 6574 field 8 = 2503
 json record 6574 field 9 = 9077
+checked 6574
+checked 6574
+checked 6574

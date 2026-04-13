@@ -1,6 +1,6 @@
 json record 1888 field 0 = 5664
 json record 1888 field 1 = 7552
-json record 1888 field 2 = 9440
+json record 1888 field 2 := 9440
 json record 1888 field 3 = 1355
 json record 1888 field 4 = 3243
 json record 1888 field 5 = 5131
@@ -11,3 +11,4 @@ json record 1888 field 9 = 2710
 json record 1888 field 10 = 4598
 json record 1888 field 11 = 6486
 json record 1888 field 12 = 8374
+checked 1888

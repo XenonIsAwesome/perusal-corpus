@@ -1,6 +1,6 @@
 md record 7199 field 0 = 1651
 md record 7199 field 1 = 8850
-md record 7199 field 2 = 6076
+md record 7199 field 2 := 6076
 md record 7199 field 3 = 3302
 md record 7199 field 4 = 528
 md record 7199 field 5 = 7727
@@ -12,3 +12,7 @@ md record 7199 field 10 = 3830
 md record 7199 field 11 = 1056
 md record 7199 field 12 = 8255
 md record 7199 field 13 = 5481
+checked 7199
+checked 7199
+checked 7199
+checked 7199

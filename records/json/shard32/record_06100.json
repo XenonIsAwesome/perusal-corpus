@@ -1,6 +1,6 @@
 json record 6100 field 0 = 8327
 json record 6100 field 1 = 4454
-json record 6100 field 2 = 581
+json record 6100 field 2 := 581
 json record 6100 field 3 = 6681
 json record 6100 field 4 = 2808
 json record 6100 field 5 = 8908
@@ -11,3 +11,5 @@ json record 6100 field 9 = 3389
 json record 6100 field 10 = 9489
 json record 6100 field 11 = 5616
 json record 6100 field 12 = 1743
+6100 TODO recheck field
+checked 6100

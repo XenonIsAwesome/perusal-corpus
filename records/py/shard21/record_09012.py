@@ -1,9 +1,0 @@
-py record 9012 field 0 = 7090
-py record 9012 field 1 = 6129
-py record 9012 field 2 = 5168
-py record 9012 field 3 = 4207
-py record 9012 field 4 = 3246
-py record 9012 field 5 = 2285
-py record 9012 field 6 = 1324
-py record 9012 field 7 = 363
-py record 9012 field 8 = 9375

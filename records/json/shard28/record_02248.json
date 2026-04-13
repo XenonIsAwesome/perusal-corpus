@@ -1,6 +1,6 @@
 json record 2248 field 0 = 6744
 json record 2248 field 1 = 8992
-json record 2248 field 2 = 1267
+json record 2248 field 2 := 1267
 json record 2248 field 3 = 3515
 json record 2248 field 4 = 5763
 json record 2248 field 5 = 8011
@@ -11,3 +11,4 @@ json record 2248 field 9 = 7030
 json record 2248 field 10 = 9278
 json record 2248 field 11 = 1553
 json record 2248 field 12 = 3801
+checked 2248

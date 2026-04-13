@@ -1,6 +1,6 @@
 json record 6334 field 0 = 9029
 json record 6334 field 1 = 5390
-json record 6334 field 2 = 1751
+json record 6334 field 2 := 1751
 json record 6334 field 3 = 8085
 json record 6334 field 4 = 4446
 json record 6334 field 5 = 807
@@ -11,3 +11,6 @@ json record 6334 field 9 = 6197
 json record 6334 field 10 = 2558
 json record 6334 field 11 = 8892
 json record 6334 field 12 = 5253
+checked 6334
+checked 6334
+checked 6334

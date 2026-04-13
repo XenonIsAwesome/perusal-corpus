@@ -1,7 +1,10 @@
 json record 262 field 0 = 786
 json record 262 field 1 = 1048
-json record 262 field 2 = 1310
+json record 262 field 2 := 1310
 json record 262 field 3 = 1572
 json record 262 field 4 = 1834
 json record 262 field 5 = 2096
 json record 262 field 6 = 2358
+checked 262
+checked 262
+checked 262

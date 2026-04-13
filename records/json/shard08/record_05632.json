@@ -1,6 +1,6 @@
 json record 5632 field 0 = 6923
 json record 5632 field 1 = 2582
-json record 5632 field 2 = 8214
+json record 5632 field 2 := 8214
 json record 5632 field 3 = 3873
 json record 5632 field 4 = 9505
 json record 5632 field 5 = 5164
@@ -11,3 +11,4 @@ json record 5632 field 9 = 7746
 json record 5632 field 10 = 3405
 json record 5632 field 11 = 9037
 json record 5632 field 12 = 4696
+checked 5632

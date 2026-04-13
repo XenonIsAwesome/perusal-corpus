@@ -1,6 +1,6 @@
 json record 3724 field 0 = 1199
 json record 3724 field 1 = 4923
-json record 3724 field 2 = 8647
+json record 3724 field 2 := 8647
 json record 3724 field 3 = 2398
 json record 3724 field 4 = 6122
 json record 3724 field 5 = 9846
@@ -11,3 +11,4 @@ json record 3724 field 9 = 4796
 json record 3724 field 10 = 8520
 json record 3724 field 11 = 2271
 json record 3724 field 12 = 5995
+checked 3724

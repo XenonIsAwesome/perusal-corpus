@@ -1,6 +1,6 @@
 json record 3814 field 0 = 1469
 json record 3814 field 1 = 5283
-json record 3814 field 2 = 9097
+json record 3814 field 2 := 9097
 json record 3814 field 3 = 2938
 json record 3814 field 4 = 6752
 json record 3814 field 5 = 593
@@ -11,3 +11,6 @@ json record 3814 field 9 = 5876
 json record 3814 field 10 = 9690
 json record 3814 field 11 = 3531
 json record 3814 field 12 = 7345
+checked 3814
+checked 3814
+checked 3814

@@ -1,7 +1,10 @@
 json record 5230 field 0 = 5717
 json record 5230 field 1 = 974
-json record 5230 field 2 = 6204
+json record 5230 field 2 := 6204
 json record 5230 field 3 = 1461
 json record 5230 field 4 = 6691
 json record 5230 field 5 = 1948
 json record 5230 field 6 = 7178
+checked 5230
+checked 5230
+checked 5230

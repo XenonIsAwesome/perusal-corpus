@@ -1,6 +1,6 @@
 json record 2536 field 0 = 7608
 json record 2536 field 1 = 171
-json record 2536 field 2 = 2707
+json record 2536 field 2 := 2707
 json record 2536 field 3 = 5243
 json record 2536 field 4 = 7779
 json record 2536 field 5 = 342
@@ -11,3 +11,4 @@ json record 2536 field 9 = 513
 json record 2536 field 10 = 3049
 json record 2536 field 11 = 5585
 json record 2536 field 12 = 8121
+checked 2536

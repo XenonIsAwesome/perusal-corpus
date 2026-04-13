@@ -1,6 +1,6 @@
 json record 5728 field 0 = 7211
 json record 5728 field 1 = 2966
-json record 5728 field 2 = 8694
+json record 5728 field 2 := 8694
 json record 5728 field 3 = 4449
 json record 5728 field 4 = 204
 json record 5728 field 5 = 5932
@@ -8,3 +8,4 @@ json record 5728 field 6 = 1687
 json record 5728 field 7 = 7415
 json record 5728 field 8 = 3170
 json record 5728 field 9 = 8898
+checked 5728

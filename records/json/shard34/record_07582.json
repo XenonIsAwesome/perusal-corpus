@@ -1,6 +1,6 @@
 json record 7582 field 0 = 2800
 json record 7582 field 1 = 409
-json record 7582 field 2 = 7991
+json record 7582 field 2 := 7991
 json record 7582 field 3 = 5600
 json record 7582 field 4 = 3209
 json record 7582 field 5 = 818
@@ -8,3 +8,6 @@ json record 7582 field 6 = 8400
 json record 7582 field 7 = 6009
 json record 7582 field 8 = 3618
 json record 7582 field 9 = 1227
+checked 7582
+checked 7582
+checked 7582

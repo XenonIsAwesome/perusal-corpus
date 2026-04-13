@@ -1,6 +1,6 @@
 json record 7384 field 0 = 2206
 json record 7384 field 1 = 9590
-json record 7384 field 2 = 7001
+json record 7384 field 2 := 7001
 json record 7384 field 3 = 4412
 json record 7384 field 4 = 1823
 json record 7384 field 5 = 9207
@@ -8,3 +8,4 @@ json record 7384 field 6 = 6618
 json record 7384 field 7 = 4029
 json record 7384 field 8 = 1440
 json record 7384 field 9 = 8824
+checked 7384

@@ -1,6 +1,6 @@
 json record 4066 field 0 = 2225
 json record 4066 field 1 = 6291
-json record 4066 field 2 = 384
+json record 4066 field 2 := 384
 json record 4066 field 3 = 4450
 json record 4066 field 4 = 8516
 json record 4066 field 5 = 2609
@@ -11,3 +11,6 @@ json record 4066 field 9 = 8900
 json record 4066 field 10 = 2993
 json record 4066 field 11 = 7059
 json record 4066 field 12 = 1152
+checked 4066
+checked 4066
+checked 4066

@@ -1,6 +1,6 @@
 json record 3946 field 0 = 1865
 json record 3946 field 1 = 5811
-json record 3946 field 2 = 9757
+json record 3946 field 2 := 9757
 json record 3946 field 3 = 3730
 json record 3946 field 4 = 7676
 json record 3946 field 5 = 1649
@@ -8,3 +8,6 @@ json record 3946 field 6 = 5595
 json record 3946 field 7 = 9541
 json record 3946 field 8 = 3514
 json record 3946 field 9 = 7460
+checked 3946
+checked 3946
+checked 3946

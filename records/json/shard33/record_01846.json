@@ -1,7 +1,10 @@
 json record 1846 field 0 = 5538
 json record 1846 field 1 = 7384
-json record 1846 field 2 = 9230
+json record 1846 field 2 := 9230
 json record 1846 field 3 = 1103
 json record 1846 field 4 = 2949
 json record 1846 field 5 = 4795
 json record 1846 field 6 = 6641
+checked 1846
+checked 1846
+checked 1846

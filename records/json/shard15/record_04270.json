@@ -1,6 +1,6 @@
 json record 4270 field 0 = 2837
 json record 4270 field 1 = 7107
-json record 4270 field 2 = 1404
+json record 4270 field 2 := 1404
 json record 4270 field 3 = 5674
 json record 4270 field 4 = 9944
 json record 4270 field 5 = 4241
@@ -8,3 +8,6 @@ json record 4270 field 6 = 8511
 json record 4270 field 7 = 2808
 json record 4270 field 8 = 7078
 json record 4270 field 9 = 1375
+checked 4270
+checked 4270
+checked 4270

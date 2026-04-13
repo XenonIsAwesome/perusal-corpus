@@ -1,7 +1,8 @@
 json record 4708 field 0 = 4151
 json record 4708 field 1 = 8859
-json record 4708 field 2 = 3594
+json record 4708 field 2 := 3594
 json record 4708 field 3 = 8302
 json record 4708 field 4 = 3037
 json record 4708 field 5 = 7745
 json record 4708 field 6 = 2480
+checked 4708

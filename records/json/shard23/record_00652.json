@@ -1,6 +1,6 @@
 json record 652 field 0 = 1956
 json record 652 field 1 = 2608
-json record 652 field 2 = 3260
+json record 652 field 2 := 3260
 json record 652 field 3 = 3912
 json record 652 field 4 = 4564
 json record 652 field 5 = 5216
@@ -8,3 +8,4 @@ json record 652 field 6 = 5868
 json record 652 field 7 = 6520
 json record 652 field 8 = 7172
 json record 652 field 9 = 7824
+checked 652

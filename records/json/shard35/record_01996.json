@@ -1,6 +1,6 @@
 json record 1996 field 0 = 5988
 json record 1996 field 1 = 7984
-json record 1996 field 2 = 7
+json record 1996 field 2 := 7
 json record 1996 field 3 = 2003
 json record 1996 field 4 = 3999
 json record 1996 field 5 = 5995
@@ -11,3 +11,4 @@ json record 1996 field 9 = 4006
 json record 1996 field 10 = 6002
 json record 1996 field 11 = 7998
 json record 1996 field 12 = 21
+checked 1996

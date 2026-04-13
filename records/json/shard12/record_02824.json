@@ -1,6 +1,6 @@
 json record 2824 field 0 = 8472
 json record 2824 field 1 = 1323
-json record 2824 field 2 = 4147
+json record 2824 field 2 := 4147
 json record 2824 field 3 = 6971
 json record 2824 field 4 = 9795
 json record 2824 field 5 = 2646
@@ -11,3 +11,4 @@ json record 2824 field 9 = 3969
 json record 2824 field 10 = 6793
 json record 2824 field 11 = 9617
 json record 2824 field 12 = 2468
+checked 2824

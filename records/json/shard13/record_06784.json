@@ -1,6 +1,6 @@
 json record 6784 field 0 = 406
 json record 6784 field 1 = 7190
-json record 6784 field 2 = 4001
+json record 6784 field 2 := 4001
 json record 6784 field 3 = 812
 json record 6784 field 4 = 7596
 json record 6784 field 5 = 4407
@@ -11,3 +11,4 @@ json record 6784 field 9 = 1624
 json record 6784 field 10 = 8408
 json record 6784 field 11 = 5219
 json record 6784 field 12 = 2030
+checked 6784

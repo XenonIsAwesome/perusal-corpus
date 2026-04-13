@@ -1,6 +1,6 @@
 json record 268 field 0 = 804
 json record 268 field 1 = 1072
-json record 268 field 2 = 1340
+json record 268 field 2 := 1340
 json record 268 field 3 = 1608
 json record 268 field 4 = 1876
 json record 268 field 5 = 2144
@@ -11,3 +11,4 @@ json record 268 field 9 = 3216
 json record 268 field 10 = 3484
 json record 268 field 11 = 3752
 json record 268 field 12 = 4020
+checked 268

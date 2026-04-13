@@ -1,6 +1,6 @@
 json record 3712 field 0 = 1163
 json record 3712 field 1 = 4875
-json record 3712 field 2 = 8587
+json record 3712 field 2 := 8587
 json record 3712 field 3 = 2326
 json record 3712 field 4 = 6038
 json record 3712 field 5 = 9750
@@ -8,3 +8,4 @@ json record 3712 field 6 = 3489
 json record 3712 field 7 = 7201
 json record 3712 field 8 = 940
 json record 3712 field 9 = 4652
+checked 3712

@@ -1,6 +1,6 @@
 json record 6118 field 0 = 8381
 json record 6118 field 1 = 4526
-json record 6118 field 2 = 671
+json record 6118 field 2 := 671
 json record 6118 field 3 = 6789
 json record 6118 field 4 = 2934
 json record 6118 field 5 = 9052
@@ -11,3 +11,6 @@ json record 6118 field 9 = 3605
 json record 6118 field 10 = 9723
 json record 6118 field 11 = 5868
 json record 6118 field 12 = 2013
+checked 6118
+checked 6118
+checked 6118

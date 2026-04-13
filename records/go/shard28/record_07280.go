@@ -1,6 +1,6 @@
 go record 7280 field 0 = 1894
 go record 7280 field 1 = 9174
-go record 7280 field 2 = 6481
+go record 7280 field 2 := 6481
 go record 7280 field 3 = 3788
 go record 7280 field 4 = 1095
 go record 7280 field 5 = 8375
@@ -12,3 +12,4 @@ go record 7280 field 10 = 4883
 go record 7280 field 11 = 2190
 go record 7280 field 12 = 9470
 go record 7280 field 13 = 6777
+checked 7280

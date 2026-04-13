@@ -1,6 +1,6 @@
 json record 1102 field 0 = 3306
 json record 1102 field 1 = 4408
-json record 1102 field 2 = 5510
+json record 1102 field 2 := 5510
 json record 1102 field 3 = 6612
 json record 1102 field 4 = 7714
 json record 1102 field 5 = 8816
@@ -8,3 +8,6 @@ json record 1102 field 6 = 9918
 json record 1102 field 7 = 1047
 json record 1102 field 8 = 2149
 json record 1102 field 9 = 3251
+checked 1102
+checked 1102
+checked 1102

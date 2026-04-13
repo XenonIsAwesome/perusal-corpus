@@ -1,6 +1,6 @@
 json record 1474 field 0 = 4422
 json record 1474 field 1 = 5896
-json record 1474 field 2 = 7370
+json record 1474 field 2 := 7370
 json record 1474 field 3 = 8844
 json record 1474 field 4 = 345
 json record 1474 field 5 = 1819
@@ -11,3 +11,6 @@ json record 1474 field 9 = 7715
 json record 1474 field 10 = 9189
 json record 1474 field 11 = 690
 json record 1474 field 12 = 2164
+checked 1474
+checked 1474
+checked 1474

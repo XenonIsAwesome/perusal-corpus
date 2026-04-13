@@ -1,9 +1,0 @@
-py record 9426 field 0 = 8332
-py record 9426 field 1 = 7785
-py record 9426 field 2 = 7238
-py record 9426 field 3 = 6691
-py record 9426 field 4 = 6144
-py record 9426 field 5 = 5597
-py record 9426 field 6 = 5050
-py record 9426 field 7 = 4503
-py record 9426 field 8 = 3956

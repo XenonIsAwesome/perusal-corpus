@@ -1,6 +1,6 @@
 json record 4300 field 0 = 2927
 json record 4300 field 1 = 7227
-json record 4300 field 2 = 1554
+json record 4300 field 2 := 1554
 json record 4300 field 3 = 5854
 json record 4300 field 4 = 181
 json record 4300 field 5 = 4481
@@ -11,3 +11,5 @@ json record 4300 field 9 = 1735
 json record 4300 field 10 = 6035
 json record 4300 field 11 = 362
 json record 4300 field 12 = 4662
+4300 TODO recheck field
+checked 4300

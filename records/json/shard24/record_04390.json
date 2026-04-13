@@ -1,6 +1,6 @@
 json record 4390 field 0 = 3197
 json record 4390 field 1 = 7587
-json record 4390 field 2 = 2004
+json record 4390 field 2 := 2004
 json record 4390 field 3 = 6394
 json record 4390 field 4 = 811
 json record 4390 field 5 = 5201
@@ -11,3 +11,6 @@ json record 4390 field 9 = 2815
 json record 4390 field 10 = 7205
 json record 4390 field 11 = 1622
 json record 4390 field 12 = 6012
+checked 4390
+checked 4390
+checked 4390

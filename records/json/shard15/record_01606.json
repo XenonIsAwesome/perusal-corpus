@@ -1,6 +1,6 @@
 json record 1606 field 0 = 4818
 json record 1606 field 1 = 6424
-json record 1606 field 2 = 8030
+json record 1606 field 2 := 8030
 json record 1606 field 3 = 9636
 json record 1606 field 4 = 1269
 json record 1606 field 5 = 2875
@@ -8,3 +8,6 @@ json record 1606 field 6 = 4481
 json record 1606 field 7 = 6087
 json record 1606 field 8 = 7693
 json record 1606 field 9 = 9299
+checked 1606
+checked 1606
+checked 1606

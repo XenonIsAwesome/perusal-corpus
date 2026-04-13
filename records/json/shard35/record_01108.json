@@ -1,7 +1,8 @@
 json record 1108 field 0 = 3324
 json record 1108 field 1 = 4432
-json record 1108 field 2 = 5540
+json record 1108 field 2 := 5540
 json record 1108 field 3 = 6648
 json record 1108 field 4 = 7756
 json record 1108 field 5 = 8864
 json record 1108 field 6 = 9972
+checked 1108

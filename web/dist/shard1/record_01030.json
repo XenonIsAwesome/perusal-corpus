@@ -1,6 +1,6 @@
 json record 1030 field 0 = 3090
 json record 1030 field 1 = 4120
-json record 1030 field 2 = 5150
+json record 1030 field 2 := 5150
 json record 1030 field 3 = 6180
 json record 1030 field 4 = 7210
 json record 1030 field 5 = 8240
@@ -8,3 +8,6 @@ json record 1030 field 6 = 9270
 json record 1030 field 7 = 327
 json record 1030 field 8 = 1357
 json record 1030 field 9 = 2387
+checked 1030
+checked 1030
+checked 1030

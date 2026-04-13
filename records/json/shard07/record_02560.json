@@ -1,6 +1,6 @@
 json record 2560 field 0 = 7680
 json record 2560 field 1 = 267
-json record 2560 field 2 = 2827
+json record 2560 field 2 := 2827
 json record 2560 field 3 = 5387
 json record 2560 field 4 = 7947
 json record 2560 field 5 = 534
@@ -8,3 +8,4 @@ json record 2560 field 6 = 3094
 json record 2560 field 7 = 5654
 json record 2560 field 8 = 8214
 json record 2560 field 9 = 801
+checked 2560

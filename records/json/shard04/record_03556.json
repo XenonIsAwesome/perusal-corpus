@@ -1,7 +1,8 @@
 json record 3556 field 0 = 695
 json record 3556 field 1 = 4251
-json record 3556 field 2 = 7807
+json record 3556 field 2 := 7807
 json record 3556 field 3 = 1390
 json record 3556 field 4 = 4946
 json record 3556 field 5 = 8502
 json record 3556 field 6 = 2085
+checked 3556

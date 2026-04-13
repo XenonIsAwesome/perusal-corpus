@@ -1,6 +1,6 @@
 json record 5170 field 0 = 5537
 json record 5170 field 1 = 734
-json record 5170 field 2 = 5904
+json record 5170 field 2 := 5904
 json record 5170 field 3 = 1101
 json record 5170 field 4 = 6271
 json record 5170 field 5 = 1468
@@ -8,3 +8,6 @@ json record 5170 field 6 = 6638
 json record 5170 field 7 = 1835
 json record 5170 field 8 = 7005
 json record 5170 field 9 = 2202
+checked 5170
+checked 5170
+checked 5170

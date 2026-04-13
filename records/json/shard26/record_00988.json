@@ -1,6 +1,6 @@
 json record 988 field 0 = 2964
 json record 988 field 1 = 3952
-json record 988 field 2 = 4940
+json record 988 field 2 := 4940
 json record 988 field 3 = 5928
 json record 988 field 4 = 6916
 json record 988 field 5 = 7904
@@ -11,3 +11,4 @@ json record 988 field 9 = 1883
 json record 988 field 10 = 2871
 json record 988 field 11 = 3859
 json record 988 field 12 = 4847
+checked 988

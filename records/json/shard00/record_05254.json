@@ -1,6 +1,6 @@
 json record 5254 field 0 = 5789
 json record 5254 field 1 = 1070
-json record 5254 field 2 = 6324
+json record 5254 field 2 := 6324
 json record 5254 field 3 = 1605
 json record 5254 field 4 = 6859
 json record 5254 field 5 = 2140
@@ -11,3 +11,6 @@ json record 5254 field 9 = 3210
 json record 5254 field 10 = 8464
 json record 5254 field 11 = 3745
 json record 5254 field 12 = 8999
+checked 5254
+checked 5254
+checked 5254

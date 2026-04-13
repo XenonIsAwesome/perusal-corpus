@@ -1,7 +1,10 @@
 json record 3070 field 0 = 9210
 json record 3070 field 1 = 2307
-json record 3070 field 2 = 5377
+json record 3070 field 2 := 5377
 json record 3070 field 3 = 8447
 json record 3070 field 4 = 1544
 json record 3070 field 5 = 4614
 json record 3070 field 6 = 7684
+checked 3070
+checked 3070
+checked 3070

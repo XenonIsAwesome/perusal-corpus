@@ -1,6 +1,6 @@
 json record 6622 field 0 = 9893
 json record 6622 field 1 = 6542
-json record 6622 field 2 = 3191
+json record 6622 field 2 := 3191
 json record 6622 field 3 = 9813
 json record 6622 field 4 = 6462
 json record 6622 field 5 = 3111
@@ -11,3 +11,6 @@ json record 6622 field 9 = 9653
 json record 6622 field 10 = 6302
 json record 6622 field 11 = 2951
 json record 6622 field 12 = 9573
+checked 6622
+checked 6622
+checked 6622

@@ -1,6 +1,6 @@
 json record 472 field 0 = 1416
 json record 472 field 1 = 1888
-json record 472 field 2 = 2360
+json record 472 field 2 := 2360
 json record 472 field 3 = 2832
 json record 472 field 4 = 3304
 json record 472 field 5 = 3776
@@ -8,3 +8,4 @@ json record 472 field 6 = 4248
 json record 472 field 7 = 4720
 json record 472 field 8 = 5192
 json record 472 field 9 = 5664
+checked 472

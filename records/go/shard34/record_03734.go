@@ -1,6 +1,6 @@
 go record 3734 field 0 = 1229
 go record 3734 field 1 = 4963
-go record 3734 field 2 = 8697
+go record 3734 field 2 := 8697
 go record 3734 field 3 = 2458
 go record 3734 field 4 = 6192
 go record 3734 field 5 = 9926
@@ -12,3 +12,6 @@ go record 3734 field 10 = 8650
 go record 3734 field 11 = 2411
 go record 3734 field 12 = 6145
 go record 3734 field 13 = 9879
+checked 3734
+checked 3734
+checked 3734

@@ -1,7 +1,10 @@
 json record 1090 field 0 = 3270
 json record 1090 field 1 = 4360
-json record 1090 field 2 = 5450
+json record 1090 field 2 := 5450
 json record 1090 field 3 = 6540
 json record 1090 field 4 = 7630
 json record 1090 field 5 = 8720
 json record 1090 field 6 = 9810
+checked 1090
+checked 1090
+checked 1090
