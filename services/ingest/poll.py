@@ -13,6 +13,7 @@ def poll(fetch, retries=3):
     for attempt in range(retries):
         try:
             return fetch()
-        except OSError:
+        except OSError as error:
+            log.warning("poll failed: %s", error)
             time.sleep(backoff(attempt))
     return None
