@@ -4,5 +4,5 @@ export function formatDate(seconds) {
 
 export function formatWeight(grams) {
   if (grams < 1000) return `${grams} g`;
-  return `${(grams / 1000).toFixed(1)} kg`;
+  return `${(grams / 1000).toFixed(2)} kg`;
 }
