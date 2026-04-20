@@ -18,7 +18,7 @@ def latest(scans):
     newest = {}
     for scan in scans:
         current = newest.get(scan.parcel)
-        if current is None or scan.at > current.at:
+        if current is None or scan.at < current.at:
             newest[scan.parcel] = scan
     return newest
 
