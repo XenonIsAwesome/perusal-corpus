@@ -16,6 +16,7 @@ export function App({ base }: { base: string }) {
       <input value={id} onChange={(e) => setId(e.target.value)} />
       <button onClick={look}>Track</button>
       <p>{answer}</p>
+      <footer>Lanternfish</footer>
     </main>
   );
 }

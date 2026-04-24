@@ -18,3 +18,7 @@ main {
 button {
   padding: 0.5rem 1rem;
 }
+
+footer {
+  opacity: 0.6;
+}
