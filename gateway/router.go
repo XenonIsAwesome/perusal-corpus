@@ -32,6 +32,7 @@ func routes(s *store) *http.ServeMux {
 			http.NotFound(w, r)
 			return
 		}
+		w.Header().Set("Content-Type", "application/json")
 		_ = json.NewEncoder(w).Encode(map[string]string{"id": id, "state": state})
 	})
 	return mux

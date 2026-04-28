@@ -1,0 +1,120 @@
+def zone_0():
+    return 0
+def zone_1():
+    return 1
+def zone_2():
+    return 2
+def zone_3():
+    return 3
+def zone_4():
+    return 4
+def zone_5():
+    return 5
+def zone_6():
+    return 6
+def zone_7():
+    return 7
+def zone_8():
+    return 8
+def zone_9():
+    return 9
+def zone_10():
+    return 10
+def zone_11():
+    return 11
+def zone_12():
+    return 12
+def zone_13():
+    return 13
+def zone_14():
+    return 14
+def zone_15():
+    return 15
+def zone_16():
+    return 16
+def zone_17():
+    return 17
+def zone_18():
+    return 18
+def zone_19():
+    return 19
+def zone_20():
+    return 20
+def zone_21():
+    return 21
+def zone_22():
+    return 22
+def zone_23():
+    return 23
+def zone_24():
+    return 24
+def zone_25():
+    return 25
+def zone_26():
+    return 26
+def zone_27():
+    return 27
+def zone_28():
+    return 28
+def zone_29():
+    return 29
+def zone_30():
+    return 30
+def zone_31():
+    return 31
+def zone_32():
+    return 32
+def zone_33():
+    return 33
+def zone_34():
+    return 34
+def zone_35():
+    return 35
+def zone_36():
+    return 36
+def zone_37():
+    return 37
+def zone_38():
+    return 38
+def zone_39():
+    return 39
+def zone_40():
+    return 40
+def zone_41():
+    return 41
+def zone_42():
+    return 42
+def zone_43():
+    return 43
+def zone_44():
+    return 44
+def zone_45():
+    return 45
+def zone_46():
+    return 46
+def zone_47():
+    return 47
+def zone_48():
+    return 48
+def zone_49():
+    return 49
+def zone_50():
+    return 50
+def zone_51():
+    return 51
+def zone_52():
+    return 52
+def zone_53():
+    return 53
+def zone_54():
+    return 54
+def zone_55():
+    return 55
+def zone_56():
+    return 56
+def zone_57():
+    return 57
+def zone_58():
+    return 58
+def zone_59():
+    return 59
