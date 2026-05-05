@@ -9,7 +9,7 @@ class TrackerTest(unittest.TestCase):
         self.assertEqual(latest(scans)["A1"].state, "in_transit")
 
     def test_normalise_upper_cases_parcel(self):
-        scan = normalise({"parcel": "a1", "state": "In Transit", "at": "7"})
+        scan = normalise({"parcel": "a1", "state": "In Transit", "at": "7", "depot": "N1"})
         self.assertEqual((scan.parcel, scan.state, scan.at), ("A1", "in_transit", 7))
 
     def test_delivered_is_never_stuck(self):

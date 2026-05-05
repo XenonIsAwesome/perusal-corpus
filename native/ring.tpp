@@ -1,0 +1,1 @@
+// Ring member definitions.

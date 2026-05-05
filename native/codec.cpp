@@ -26,4 +26,8 @@ bool valid_label(const std::string &label) {
     return check_digit(body) == label.back() - '0';
 }
 
+int depot_of(const std::string &label) {
+    return label.empty() ? 0 : label.front() - '0';
+}
+
 }  // namespace lanternfish

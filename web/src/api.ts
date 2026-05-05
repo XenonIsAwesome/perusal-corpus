@@ -2,6 +2,7 @@ export interface Parcel {
   id: string;
   state: string;
   updatedAt: number;
+  depot?: string;
 }
 
 export async function fetchParcel(base: string, id: string): Promise<Parcel> {

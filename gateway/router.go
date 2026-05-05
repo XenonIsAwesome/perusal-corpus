@@ -10,6 +10,7 @@ import (
 type store struct {
 	mu     sync.RWMutex
 	states map[string]string
+	depots map[string]string
 }
 
 func newStore() *store {

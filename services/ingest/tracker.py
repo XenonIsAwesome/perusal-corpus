@@ -11,6 +11,7 @@ class Scan:
     state: str
     at: int
     depot: str = ""
+    bay: int = 0
 
 
 def latest(scans):

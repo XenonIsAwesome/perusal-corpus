@@ -7,4 +7,5 @@ type Parcel struct {
 	Id        string
 	State     string
 	UpdatedAt int64
+	Depot     string
 }
