@@ -3,7 +3,7 @@
 name: corpus-bot
 on:
   pull_request:
-    types: [opened]
+    types: [opened, synchronize, reopened]
     branches: ["corpus/**"]
 permissions:
   contents: read
@@ -22,6 +22,8 @@ jobs:
         run: |
           line=$(gh api "repos/$REPO/contents/services/ingest/rates.py?ref=$SHA" \
             -H 'Accept: application/vnd.github.raw' | grep -n 'def surcharge' | cut -d: -f1)
+          # One review is enough, however often this runs.
+          if gh api "repos/$REPO/pulls/$PR/reviews" --jq '.[].user.type' | grep -q Bot; then exit 0; fi
           cat > review.json <<JSON
           {"commit_id": "$SHA", "event": "REQUEST_CHANGES",
            "body": "Bot review: one change requested before this can merge.",
