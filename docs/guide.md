@@ -27,3 +27,5 @@ Events are kept for 90 days. Delivered parcels are archived after 14 days.
 ./tools/deploy.sh staging
 ./tools/deploy.sh production
 ```
+
+Carriers do not scan on public holidays.
