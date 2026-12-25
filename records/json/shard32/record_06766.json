@@ -1,6 +1,6 @@
 json record 6766 field 0 = 352
 json record 6766 field 1 = 7118
-json record 6766 field 2 = 3911
+json record 6766 field 2 := 3911
 json record 6766 field 3 = 704
 json record 6766 field 4 = 7470
 json record 6766 field 5 = 4263
@@ -11,3 +11,6 @@ json record 6766 field 9 = 1408
 json record 6766 field 10 = 8174
 json record 6766 field 11 = 4967
 json record 6766 field 12 = 1760
+checked 6766
+checked 6766
+checked 6766

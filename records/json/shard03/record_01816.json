@@ -1,6 +1,6 @@
 json record 1816 field 0 = 5448
 json record 1816 field 1 = 7264
-json record 1816 field 2 = 9080
+json record 1816 field 2 := 9080
 json record 1816 field 3 = 923
 json record 1816 field 4 = 2739
 json record 1816 field 5 = 4555
@@ -11,3 +11,4 @@ json record 1816 field 9 = 1846
 json record 1816 field 10 = 3662
 json record 1816 field 11 = 5478
 json record 1816 field 12 = 7294
+checked 1816

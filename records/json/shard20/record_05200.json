@@ -1,6 +1,6 @@
 json record 5200 field 0 = 5627
 json record 5200 field 1 = 854
-json record 5200 field 2 = 6054
+json record 5200 field 2 := 6054
 json record 5200 field 3 = 1281
 json record 5200 field 4 = 6481
 json record 5200 field 5 = 1708
@@ -11,3 +11,5 @@ json record 5200 field 9 = 2562
 json record 5200 field 10 = 7762
 json record 5200 field 11 = 2989
 json record 5200 field 12 = 8189
+5200 TODO recheck field
+checked 5200

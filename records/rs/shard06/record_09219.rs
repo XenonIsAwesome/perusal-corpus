@@ -1,9 +1,0 @@
-rs record 9219 field 0 = 7711
-rs record 9219 field 1 = 6957
-rs record 9219 field 2 = 6203
-rs record 9219 field 3 = 5449
-rs record 9219 field 4 = 4695
-rs record 9219 field 5 = 3941
-rs record 9219 field 6 = 3187
-rs record 9219 field 7 = 2433
-rs record 9219 field 8 = 1679

@@ -1,6 +1,6 @@
 json record 5026 field 0 = 5105
 json record 5026 field 1 = 158
-json record 5026 field 2 = 5184
+json record 5026 field 2 := 5184
 json record 5026 field 3 = 237
 json record 5026 field 4 = 5263
 json record 5026 field 5 = 316
@@ -8,3 +8,6 @@ json record 5026 field 6 = 5342
 json record 5026 field 7 = 395
 json record 5026 field 8 = 5421
 json record 5026 field 9 = 474
+checked 5026
+checked 5026
+checked 5026

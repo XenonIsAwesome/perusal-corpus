@@ -1,7 +1,10 @@
 json record 3178 field 0 = 9534
 json record 3178 field 1 = 2739
-json record 3178 field 2 = 5917
+json record 3178 field 2 := 5917
 json record 3178 field 3 = 9095
 json record 3178 field 4 = 2300
 json record 3178 field 5 = 5478
 json record 3178 field 6 = 8656
+checked 3178
+checked 3178
+checked 3178

@@ -1,6 +1,6 @@
 json record 2716 field 0 = 8148
 json record 2716 field 1 = 891
-json record 2716 field 2 = 3607
+json record 2716 field 2 := 3607
 json record 2716 field 3 = 6323
 json record 2716 field 4 = 9039
 json record 2716 field 5 = 1782
@@ -11,3 +11,4 @@ json record 2716 field 9 = 2673
 json record 2716 field 10 = 5389
 json record 2716 field 11 = 8105
 json record 2716 field 12 = 848
+checked 2716

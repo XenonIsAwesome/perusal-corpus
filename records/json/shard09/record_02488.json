@@ -1,6 +1,6 @@
 json record 2488 field 0 = 7464
 json record 2488 field 1 = 9952
-json record 2488 field 2 = 2467
+json record 2488 field 2 := 2467
 json record 2488 field 3 = 4955
 json record 2488 field 4 = 7443
 json record 2488 field 5 = 9931
@@ -8,3 +8,4 @@ json record 2488 field 6 = 2446
 json record 2488 field 7 = 4934
 json record 2488 field 8 = 7422
 json record 2488 field 9 = 9910
+checked 2488

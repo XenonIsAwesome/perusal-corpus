@@ -1,7 +1,8 @@
 json record 388 field 0 = 1164
 json record 388 field 1 = 1552
-json record 388 field 2 = 1940
+json record 388 field 2 := 1940
 json record 388 field 3 = 2328
 json record 388 field 4 = 2716
 json record 388 field 5 = 3104
 json record 388 field 6 = 3492
+checked 388

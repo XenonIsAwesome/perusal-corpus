@@ -1,7 +1,8 @@
 json record 1396 field 0 = 4188
 json record 1396 field 1 = 5584
-json record 1396 field 2 = 6980
+json record 1396 field 2 := 6980
 json record 1396 field 3 = 8376
 json record 1396 field 4 = 9772
 json record 1396 field 5 = 1195
 json record 1396 field 6 = 2591
+checked 1396

@@ -1,6 +1,6 @@
 json record 3454 field 0 = 389
 json record 3454 field 1 = 3843
-json record 3454 field 2 = 7297
+json record 3454 field 2 := 7297
 json record 3454 field 3 = 778
 json record 3454 field 4 = 4232
 json record 3454 field 5 = 7686
@@ -11,3 +11,6 @@ json record 3454 field 9 = 1556
 json record 3454 field 10 = 5010
 json record 3454 field 11 = 8464
 json record 3454 field 12 = 1945
+checked 3454
+checked 3454
+checked 3454

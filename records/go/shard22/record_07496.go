@@ -1,6 +1,6 @@
 go record 7496 field 0 = 2542
 go record 7496 field 1 = 65
-go record 7496 field 2 = 7561
+go record 7496 field 2 := 7561
 go record 7496 field 3 = 5084
 go record 7496 field 4 = 2607
 go record 7496 field 5 = 130
@@ -12,3 +12,4 @@ go record 7496 field 10 = 7691
 go record 7496 field 11 = 5214
 go record 7496 field 12 = 2737
 go record 7496 field 13 = 260
+checked 7496

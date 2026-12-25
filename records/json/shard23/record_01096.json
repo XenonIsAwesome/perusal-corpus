@@ -1,6 +1,6 @@
 json record 1096 field 0 = 3288
 json record 1096 field 1 = 4384
-json record 1096 field 2 = 5480
+json record 1096 field 2 := 5480
 json record 1096 field 3 = 6576
 json record 1096 field 4 = 7672
 json record 1096 field 5 = 8768
@@ -11,3 +11,4 @@ json record 1096 field 9 = 3179
 json record 1096 field 10 = 4275
 json record 1096 field 11 = 5371
 json record 1096 field 12 = 6467
+checked 1096

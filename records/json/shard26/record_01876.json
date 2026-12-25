@@ -1,6 +1,6 @@
 json record 1876 field 0 = 5628
 json record 1876 field 1 = 7504
-json record 1876 field 2 = 9380
+json record 1876 field 2 := 9380
 json record 1876 field 3 = 1283
 json record 1876 field 4 = 3159
 json record 1876 field 5 = 5035
@@ -8,3 +8,4 @@ json record 1876 field 6 = 6911
 json record 1876 field 7 = 8787
 json record 1876 field 8 = 690
 json record 1876 field 9 = 2566
+checked 1876

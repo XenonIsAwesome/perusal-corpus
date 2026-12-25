@@ -1,6 +1,6 @@
 go record 1394 field 0 = 4182
 go record 1394 field 1 = 5576
-go record 1394 field 2 = 6970
+go record 1394 field 2 := 6970
 go record 1394 field 3 = 8364
 go record 1394 field 4 = 9758
 go record 1394 field 5 = 1179
@@ -12,3 +12,6 @@ go record 1394 field 10 = 8149
 go record 1394 field 11 = 9543
 go record 1394 field 12 = 964
 go record 1394 field 13 = 2358
+checked 1394
+checked 1394
+checked 1394

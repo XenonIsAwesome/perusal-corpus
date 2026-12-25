@@ -1,6 +1,6 @@
 json record 1726 field 0 = 5178
 json record 1726 field 1 = 6904
-json record 1726 field 2 = 8630
+json record 1726 field 2 := 8630
 json record 1726 field 3 = 383
 json record 1726 field 4 = 2109
 json record 1726 field 5 = 3835
@@ -11,3 +11,6 @@ json record 1726 field 9 = 766
 json record 1726 field 10 = 2492
 json record 1726 field 11 = 4218
 json record 1726 field 12 = 5944
+checked 1726
+checked 1726
+checked 1726

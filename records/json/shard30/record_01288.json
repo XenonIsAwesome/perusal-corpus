@@ -1,7 +1,8 @@
 json record 1288 field 0 = 3864
 json record 1288 field 1 = 5152
-json record 1288 field 2 = 6440
+json record 1288 field 2 := 6440
 json record 1288 field 3 = 7728
 json record 1288 field 4 = 9016
 json record 1288 field 5 = 331
 json record 1288 field 6 = 1619
+checked 1288

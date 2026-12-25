@@ -1,7 +1,10 @@
 json record 5518 field 0 = 6581
 json record 5518 field 1 = 2126
-json record 5518 field 2 = 7644
+json record 5518 field 2 := 7644
 json record 5518 field 3 = 3189
 json record 5518 field 4 = 8707
 json record 5518 field 5 = 4252
 json record 5518 field 6 = 9770
+checked 5518
+checked 5518
+checked 5518

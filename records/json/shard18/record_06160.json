@@ -1,6 +1,6 @@
 json record 6160 field 0 = 8507
 json record 6160 field 1 = 4694
-json record 6160 field 2 = 881
+json record 6160 field 2 := 881
 json record 6160 field 3 = 7041
 json record 6160 field 4 = 3228
 json record 6160 field 5 = 9388
@@ -8,3 +8,4 @@ json record 6160 field 6 = 5575
 json record 6160 field 7 = 1762
 json record 6160 field 8 = 7922
 json record 6160 field 9 = 4109
+checked 6160

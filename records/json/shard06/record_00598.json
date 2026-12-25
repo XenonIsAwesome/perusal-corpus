@@ -1,6 +1,6 @@
 json record 598 field 0 = 1794
 json record 598 field 1 = 2392
-json record 598 field 2 = 2990
+json record 598 field 2 := 2990
 json record 598 field 3 = 3588
 json record 598 field 4 = 4186
 json record 598 field 5 = 4784
@@ -8,3 +8,6 @@ json record 598 field 6 = 5382
 json record 598 field 7 = 5980
 json record 598 field 8 = 6578
 json record 598 field 9 = 7176
+checked 598
+checked 598
+checked 598

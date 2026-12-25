@@ -1,6 +1,6 @@
 json record 6304 field 0 = 8939
 json record 6304 field 1 = 5270
-json record 6304 field 2 = 1601
+json record 6304 field 2 := 1601
 json record 6304 field 3 = 7905
 json record 6304 field 4 = 4236
 json record 6304 field 5 = 567
@@ -8,3 +8,4 @@ json record 6304 field 6 = 6871
 json record 6304 field 7 = 3202
 json record 6304 field 8 = 9506
 json record 6304 field 9 = 5837
+checked 6304

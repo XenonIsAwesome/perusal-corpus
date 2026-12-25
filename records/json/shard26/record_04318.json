@@ -1,6 +1,6 @@
 json record 4318 field 0 = 2981
 json record 4318 field 1 = 7299
-json record 4318 field 2 = 1644
+json record 4318 field 2 := 1644
 json record 4318 field 3 = 5962
 json record 4318 field 4 = 307
 json record 4318 field 5 = 4625
@@ -11,3 +11,6 @@ json record 4318 field 9 = 1951
 json record 4318 field 10 = 6269
 json record 4318 field 11 = 614
 json record 4318 field 12 = 4932
+checked 4318
+checked 4318
+checked 4318

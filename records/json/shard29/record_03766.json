@@ -1,6 +1,6 @@
 json record 3766 field 0 = 1325
 json record 3766 field 1 = 5091
-json record 3766 field 2 = 8857
+json record 3766 field 2 := 8857
 json record 3766 field 3 = 2650
 json record 3766 field 4 = 6416
 json record 3766 field 5 = 209
@@ -8,3 +8,6 @@ json record 3766 field 6 = 3975
 json record 3766 field 7 = 7741
 json record 3766 field 8 = 1534
 json record 3766 field 9 = 5300
+checked 3766
+checked 3766
+checked 3766

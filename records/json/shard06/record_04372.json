@@ -1,6 +1,6 @@
 json record 4372 field 0 = 3143
 json record 4372 field 1 = 7515
-json record 4372 field 2 = 1914
+json record 4372 field 2 := 1914
 json record 4372 field 3 = 6286
 json record 4372 field 4 = 685
 json record 4372 field 5 = 5057
@@ -11,3 +11,4 @@ json record 4372 field 9 = 2599
 json record 4372 field 10 = 6971
 json record 4372 field 11 = 1370
 json record 4372 field 12 = 5742
+checked 4372

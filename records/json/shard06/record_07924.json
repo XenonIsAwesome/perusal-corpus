@@ -1,6 +1,6 @@
 json record 7924 field 0 = 3826
 json record 7924 field 1 = 1777
-json record 7924 field 2 = 9701
+json record 7924 field 2 := 9701
 json record 7924 field 3 = 7652
 json record 7924 field 4 = 5603
 json record 7924 field 5 = 3554
@@ -8,3 +8,4 @@ json record 7924 field 6 = 1505
 json record 7924 field 7 = 9429
 json record 7924 field 8 = 7380
 json record 7924 field 9 = 5331
+checked 7924

@@ -1,6 +1,6 @@
 json record 3370 field 0 = 137
 json record 3370 field 1 = 3507
-json record 3370 field 2 = 6877
+json record 3370 field 2 := 6877
 json record 3370 field 3 = 274
 json record 3370 field 4 = 3644
 json record 3370 field 5 = 7014
@@ -8,3 +8,6 @@ json record 3370 field 6 = 411
 json record 3370 field 7 = 3781
 json record 3370 field 8 = 7151
 json record 3370 field 9 = 548
+checked 3370
+checked 3370
+checked 3370

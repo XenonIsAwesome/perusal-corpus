@@ -1,6 +1,6 @@
 json record 4768 field 0 = 4331
 json record 4768 field 1 = 9099
-json record 4768 field 2 = 3894
+json record 4768 field 2 := 3894
 json record 4768 field 3 = 8662
 json record 4768 field 4 = 3457
 json record 4768 field 5 = 8225
@@ -11,3 +11,4 @@ json record 4768 field 9 = 7351
 json record 4768 field 10 = 2146
 json record 4768 field 11 = 6914
 json record 4768 field 12 = 1709
+checked 4768

@@ -1,6 +1,6 @@
 json record 4990 field 0 = 4997
 json record 4990 field 1 = 14
-json record 4990 field 2 = 5004
+json record 4990 field 2 := 5004
 json record 4990 field 3 = 21
 json record 4990 field 4 = 5011
 json record 4990 field 5 = 28
@@ -8,3 +8,6 @@ json record 4990 field 6 = 5018
 json record 4990 field 7 = 35
 json record 4990 field 8 = 5025
 json record 4990 field 9 = 42
+checked 4990
+checked 4990
+checked 4990

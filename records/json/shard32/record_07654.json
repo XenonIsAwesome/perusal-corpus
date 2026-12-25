@@ -1,6 +1,6 @@
 json record 7654 field 0 = 3016
 json record 7654 field 1 = 697
-json record 7654 field 2 = 8351
+json record 7654 field 2 := 8351
 json record 7654 field 3 = 6032
 json record 7654 field 4 = 3713
 json record 7654 field 5 = 1394
@@ -8,3 +8,6 @@ json record 7654 field 6 = 9048
 json record 7654 field 7 = 6729
 json record 7654 field 8 = 4410
 json record 7654 field 9 = 2091
+checked 7654
+checked 7654
+checked 7654

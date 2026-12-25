@@ -1,6 +1,6 @@
 json record 3202 field 0 = 9606
 json record 3202 field 1 = 2835
-json record 3202 field 2 = 6037
+json record 3202 field 2 := 6037
 json record 3202 field 3 = 9239
 json record 3202 field 4 = 2468
 json record 3202 field 5 = 5670
@@ -11,3 +11,6 @@ json record 3202 field 9 = 8505
 json record 3202 field 10 = 1734
 json record 3202 field 11 = 4936
 json record 3202 field 12 = 8138
+checked 3202
+checked 3202
+checked 3202

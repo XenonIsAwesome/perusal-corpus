@@ -1,6 +1,6 @@
 json record 8050 field 0 = 4204
 json record 8050 field 1 = 2281
-json record 8050 field 2 = 358
+json record 8050 field 2 := 358
 json record 8050 field 3 = 8408
 json record 8050 field 4 = 6485
 json record 8050 field 5 = 4562
@@ -8,3 +8,7 @@ json record 8050 field 6 = 2639
 json record 8050 field 7 = 716
 json record 8050 field 8 = 8766
 json record 8050 field 9 = 6843
+8050 TODO recheck field
+checked 8050
+checked 8050
+checked 8050

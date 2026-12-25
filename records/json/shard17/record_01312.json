@@ -1,6 +1,6 @@
 json record 1312 field 0 = 3936
 json record 1312 field 1 = 5248
-json record 1312 field 2 = 6560
+json record 1312 field 2 := 6560
 json record 1312 field 3 = 7872
 json record 1312 field 4 = 9184
 json record 1312 field 5 = 523
@@ -11,3 +11,4 @@ json record 1312 field 9 = 5771
 json record 1312 field 10 = 7083
 json record 1312 field 11 = 8395
 json record 1312 field 12 = 9707
+checked 1312

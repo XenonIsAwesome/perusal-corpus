@@ -1,6 +1,6 @@
 json record 6088 field 0 = 8291
 json record 6088 field 1 = 4406
-json record 6088 field 2 = 521
+json record 6088 field 2 := 521
 json record 6088 field 3 = 6609
 json record 6088 field 4 = 2724
 json record 6088 field 5 = 8812
@@ -8,3 +8,4 @@ json record 6088 field 6 = 4927
 json record 6088 field 7 = 1042
 json record 6088 field 8 = 7130
 json record 6088 field 9 = 3245
+checked 6088

@@ -1,6 +1,6 @@
 json record 1426 field 0 = 4278
 json record 1426 field 1 = 5704
-json record 1426 field 2 = 7130
+json record 1426 field 2 := 7130
 json record 1426 field 3 = 8556
 json record 1426 field 4 = 9
 json record 1426 field 5 = 1435
@@ -8,3 +8,6 @@ json record 1426 field 6 = 2861
 json record 1426 field 7 = 4287
 json record 1426 field 8 = 5713
 json record 1426 field 9 = 7139
+checked 1426
+checked 1426
+checked 1426

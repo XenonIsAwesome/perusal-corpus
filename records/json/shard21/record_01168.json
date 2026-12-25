@@ -1,6 +1,6 @@
 json record 1168 field 0 = 3504
 json record 1168 field 1 = 4672
-json record 1168 field 2 = 5840
+json record 1168 field 2 := 5840
 json record 1168 field 3 = 7008
 json record 1168 field 4 = 8176
 json record 1168 field 5 = 9344
@@ -11,3 +11,4 @@ json record 1168 field 9 = 4043
 json record 1168 field 10 = 5211
 json record 1168 field 11 = 6379
 json record 1168 field 12 = 7547
+checked 1168

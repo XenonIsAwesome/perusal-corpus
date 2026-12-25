@@ -1,6 +1,6 @@
 json record 4738 field 0 = 4241
 json record 4738 field 1 = 8979
-json record 4738 field 2 = 3744
+json record 4738 field 2 := 3744
 json record 4738 field 3 = 8482
 json record 4738 field 4 = 3247
 json record 4738 field 5 = 7985
@@ -8,3 +8,6 @@ json record 4738 field 6 = 2750
 json record 4738 field 7 = 7488
 json record 4738 field 8 = 2253
 json record 4738 field 9 = 6991
+checked 4738
+checked 4738
+checked 4738

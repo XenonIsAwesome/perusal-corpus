@@ -1,6 +1,6 @@
 json record 5188 field 0 = 5591
 json record 5188 field 1 = 806
-json record 5188 field 2 = 5994
+json record 5188 field 2 := 5994
 json record 5188 field 3 = 1209
 json record 5188 field 4 = 6397
 json record 5188 field 5 = 1612
@@ -8,3 +8,4 @@ json record 5188 field 6 = 6800
 json record 5188 field 7 = 2015
 json record 5188 field 8 = 7203
 json record 5188 field 9 = 2418
+checked 5188

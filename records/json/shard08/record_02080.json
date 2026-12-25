@@ -1,7 +1,8 @@
 json record 2080 field 0 = 6240
 json record 2080 field 1 = 8320
-json record 2080 field 2 = 427
+json record 2080 field 2 := 427
 json record 2080 field 3 = 2507
 json record 2080 field 4 = 4587
 json record 2080 field 5 = 6667
 json record 2080 field 6 = 8747
+checked 2080

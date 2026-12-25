@@ -1,6 +1,6 @@
 json record 106 field 0 = 318
 json record 106 field 1 = 424
-json record 106 field 2 = 530
+json record 106 field 2 := 530
 json record 106 field 3 = 636
 json record 106 field 4 = 742
 json record 106 field 5 = 848
@@ -11,3 +11,6 @@ json record 106 field 9 = 1272
 json record 106 field 10 = 1378
 json record 106 field 11 = 1484
 json record 106 field 12 = 1590
+checked 106
+checked 106
+checked 106

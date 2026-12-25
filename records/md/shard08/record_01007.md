@@ -1,6 +1,6 @@
 md record 1007 field 0 = 3021
 md record 1007 field 1 = 4028
-md record 1007 field 2 = 5035
+md record 1007 field 2 := 5035
 md record 1007 field 3 = 6042
 md record 1007 field 4 = 7049
 md record 1007 field 5 = 8056
@@ -12,3 +12,7 @@ md record 1007 field 10 = 3118
 md record 1007 field 11 = 4125
 md record 1007 field 12 = 5132
 md record 1007 field 13 = 6139
+checked 1007
+checked 1007
+checked 1007
+checked 1007

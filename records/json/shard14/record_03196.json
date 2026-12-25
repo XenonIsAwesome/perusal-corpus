@@ -1,7 +1,8 @@
 json record 3196 field 0 = 9588
 json record 3196 field 1 = 2811
-json record 3196 field 2 = 6007
+json record 3196 field 2 := 6007
 json record 3196 field 3 = 9203
 json record 3196 field 4 = 2426
 json record 3196 field 5 = 5622
 json record 3196 field 6 = 8818
+checked 3196

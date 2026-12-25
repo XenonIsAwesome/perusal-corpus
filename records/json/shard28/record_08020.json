@@ -1,7 +1,8 @@
 json record 8020 field 0 = 4114
 json record 8020 field 1 = 2161
-json record 8020 field 2 = 208
+json record 8020 field 2 := 208
 json record 8020 field 3 = 8228
 json record 8020 field 4 = 6275
 json record 8020 field 5 = 4322
 json record 8020 field 6 = 2369
+checked 8020

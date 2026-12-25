@@ -1,7 +1,9 @@
 json record 1900 field 0 = 5700
 json record 1900 field 1 = 7600
-json record 1900 field 2 = 9500
+json record 1900 field 2 := 9500
 json record 1900 field 3 = 1427
 json record 1900 field 4 = 3327
 json record 1900 field 5 = 5227
 json record 1900 field 6 = 7127
+1900 TODO recheck field
+checked 1900

@@ -1,6 +1,6 @@
 json record 1570 field 0 = 4710
 json record 1570 field 1 = 6280
-json record 1570 field 2 = 7850
+json record 1570 field 2 := 7850
 json record 1570 field 3 = 9420
 json record 1570 field 4 = 1017
 json record 1570 field 5 = 2587
@@ -8,3 +8,6 @@ json record 1570 field 6 = 4157
 json record 1570 field 7 = 5727
 json record 1570 field 8 = 7297
 json record 1570 field 9 = 8867
+checked 1570
+checked 1570
+checked 1570

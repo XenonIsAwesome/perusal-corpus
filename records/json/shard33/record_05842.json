@@ -1,7 +1,10 @@
 json record 5842 field 0 = 7553
 json record 5842 field 1 = 3422
-json record 5842 field 2 = 9264
+json record 5842 field 2 := 9264
 json record 5842 field 3 = 5133
 json record 5842 field 4 = 1002
 json record 5842 field 5 = 6844
 json record 5842 field 6 = 2713
+checked 5842
+checked 5842
+checked 5842

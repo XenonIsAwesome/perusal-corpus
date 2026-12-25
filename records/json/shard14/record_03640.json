@@ -1,6 +1,6 @@
 json record 3640 field 0 = 947
 json record 3640 field 1 = 4587
-json record 3640 field 2 = 8227
+json record 3640 field 2 := 8227
 json record 3640 field 3 = 1894
 json record 3640 field 4 = 5534
 json record 3640 field 5 = 9174
@@ -8,3 +8,4 @@ json record 3640 field 6 = 2841
 json record 3640 field 7 = 6481
 json record 3640 field 8 = 148
 json record 3640 field 9 = 3788
+checked 3640

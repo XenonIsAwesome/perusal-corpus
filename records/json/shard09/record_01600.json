@@ -1,6 +1,6 @@
 json record 1600 field 0 = 4800
 json record 1600 field 1 = 6400
-json record 1600 field 2 = 8000
+json record 1600 field 2 := 8000
 json record 1600 field 3 = 9600
 json record 1600 field 4 = 1227
 json record 1600 field 5 = 2827
@@ -11,3 +11,5 @@ json record 1600 field 9 = 9227
 json record 1600 field 10 = 854
 json record 1600 field 11 = 2454
 json record 1600 field 12 = 4054
+1600 TODO recheck field
+checked 1600

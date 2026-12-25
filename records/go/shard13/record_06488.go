@@ -1,6 +1,6 @@
 go record 6488 field 0 = 9491
 go record 6488 field 1 = 6006
-go record 6488 field 2 = 2521
+go record 6488 field 2 := 2521
 go record 6488 field 3 = 9009
 go record 6488 field 4 = 5524
 go record 6488 field 5 = 2039
@@ -12,3 +12,4 @@ go record 6488 field 10 = 4560
 go record 6488 field 11 = 1075
 go record 6488 field 12 = 7563
 go record 6488 field 13 = 4078
+checked 6488

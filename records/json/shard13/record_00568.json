@@ -1,7 +1,8 @@
 json record 568 field 0 = 1704
 json record 568 field 1 = 2272
-json record 568 field 2 = 2840
+json record 568 field 2 := 2840
 json record 568 field 3 = 3408
 json record 568 field 4 = 3976
 json record 568 field 5 = 4544
 json record 568 field 6 = 5112
+checked 568

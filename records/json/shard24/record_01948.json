@@ -1,6 +1,6 @@
 json record 1948 field 0 = 5844
 json record 1948 field 1 = 7792
-json record 1948 field 2 = 9740
+json record 1948 field 2 := 9740
 json record 1948 field 3 = 1715
 json record 1948 field 4 = 3663
 json record 1948 field 5 = 5611
@@ -8,3 +8,4 @@ json record 1948 field 6 = 7559
 json record 1948 field 7 = 9507
 json record 1948 field 8 = 1482
 json record 1948 field 9 = 3430
+checked 1948

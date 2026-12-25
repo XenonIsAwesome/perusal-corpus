@@ -1,7 +1,10 @@
 json record 6238 field 0 = 8741
 json record 6238 field 1 = 5006
-json record 6238 field 2 = 1271
+json record 6238 field 2 := 1271
 json record 6238 field 3 = 7509
 json record 6238 field 4 = 3774
 json record 6238 field 5 = 39
 json record 6238 field 6 = 6277
+checked 6238
+checked 6238
+checked 6238

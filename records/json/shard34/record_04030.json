@@ -1,6 +1,6 @@
 json record 4030 field 0 = 2117
 json record 4030 field 1 = 6147
-json record 4030 field 2 = 204
+json record 4030 field 2 := 204
 json record 4030 field 3 = 4234
 json record 4030 field 4 = 8264
 json record 4030 field 5 = 2321
@@ -11,3 +11,6 @@ json record 4030 field 9 = 8468
 json record 4030 field 10 = 2525
 json record 4030 field 11 = 6555
 json record 4030 field 12 = 612
+checked 4030
+checked 4030
+checked 4030

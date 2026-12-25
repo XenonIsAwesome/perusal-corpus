@@ -1,7 +1,10 @@
 json record 190 field 0 = 570
 json record 190 field 1 = 760
-json record 190 field 2 = 950
+json record 190 field 2 := 950
 json record 190 field 3 = 1140
 json record 190 field 4 = 1330
 json record 190 field 5 = 1520
 json record 190 field 6 = 1710
+checked 190
+checked 190
+checked 190

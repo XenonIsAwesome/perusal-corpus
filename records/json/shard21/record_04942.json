@@ -1,7 +1,10 @@
 json record 4942 field 0 = 4853
 json record 4942 field 1 = 9795
-json record 4942 field 2 = 4764
+json record 4942 field 2 := 4764
 json record 4942 field 3 = 9706
 json record 4942 field 4 = 4675
 json record 4942 field 5 = 9617
 json record 4942 field 6 = 4586
+checked 4942
+checked 4942
+checked 4942

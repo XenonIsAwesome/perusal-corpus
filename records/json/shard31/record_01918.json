@@ -1,7 +1,10 @@
 json record 1918 field 0 = 5754
 json record 1918 field 1 = 7672
-json record 1918 field 2 = 9590
+json record 1918 field 2 := 9590
 json record 1918 field 3 = 1535
 json record 1918 field 4 = 3453
 json record 1918 field 5 = 5371
 json record 1918 field 6 = 7289
+checked 1918
+checked 1918
+checked 1918

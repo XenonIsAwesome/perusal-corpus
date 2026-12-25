@@ -1,7 +1,10 @@
 json record 3394 field 0 = 209
 json record 3394 field 1 = 3603
-json record 3394 field 2 = 6997
+json record 3394 field 2 := 6997
 json record 3394 field 3 = 418
 json record 3394 field 4 = 3812
 json record 3394 field 5 = 7206
 json record 3394 field 6 = 627
+checked 3394
+checked 3394
+checked 3394

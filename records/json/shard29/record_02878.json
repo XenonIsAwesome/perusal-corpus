@@ -1,6 +1,6 @@
 json record 2878 field 0 = 8634
 json record 2878 field 1 = 1539
-json record 2878 field 2 = 4417
+json record 2878 field 2 := 4417
 json record 2878 field 3 = 7295
 json record 2878 field 4 = 200
 json record 2878 field 5 = 3078
@@ -11,3 +11,6 @@ json record 2878 field 9 = 4617
 json record 2878 field 10 = 7495
 json record 2878 field 11 = 400
 json record 2878 field 12 = 3278
+checked 2878
+checked 2878
+checked 2878

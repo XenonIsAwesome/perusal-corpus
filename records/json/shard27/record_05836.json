@@ -1,6 +1,6 @@
 json record 5836 field 0 = 7535
 json record 5836 field 1 = 3398
-json record 5836 field 2 = 9234
+json record 5836 field 2 := 9234
 json record 5836 field 3 = 5097
 json record 5836 field 4 = 960
 json record 5836 field 5 = 6796
@@ -8,3 +8,4 @@ json record 5836 field 6 = 2659
 json record 5836 field 7 = 8495
 json record 5836 field 8 = 4358
 json record 5836 field 9 = 221
+checked 5836

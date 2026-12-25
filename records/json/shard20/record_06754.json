@@ -1,6 +1,6 @@
 json record 6754 field 0 = 316
 json record 6754 field 1 = 7070
-json record 6754 field 2 = 3851
+json record 6754 field 2 := 3851
 json record 6754 field 3 = 632
 json record 6754 field 4 = 7386
 json record 6754 field 5 = 4167
@@ -8,3 +8,6 @@ json record 6754 field 6 = 948
 json record 6754 field 7 = 7702
 json record 6754 field 8 = 4483
 json record 6754 field 9 = 1264
+checked 6754
+checked 6754
+checked 6754

@@ -1,6 +1,6 @@
 json record 256 field 0 = 768
 json record 256 field 1 = 1024
-json record 256 field 2 = 1280
+json record 256 field 2 := 1280
 json record 256 field 3 = 1536
 json record 256 field 4 = 1792
 json record 256 field 5 = 2048
@@ -8,3 +8,4 @@ json record 256 field 6 = 2304
 json record 256 field 7 = 2560
 json record 256 field 8 = 2816
 json record 256 field 9 = 3072
+checked 256

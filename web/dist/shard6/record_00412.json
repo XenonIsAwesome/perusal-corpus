@@ -1,6 +1,6 @@
 json record 412 field 0 = 1236
 json record 412 field 1 = 1648
-json record 412 field 2 = 2060
+json record 412 field 2 := 2060
 json record 412 field 3 = 2472
 json record 412 field 4 = 2884
 json record 412 field 5 = 3296
@@ -11,3 +11,4 @@ json record 412 field 9 = 4944
 json record 412 field 10 = 5356
 json record 412 field 11 = 5768
 json record 412 field 12 = 6180
+checked 412

@@ -1,7 +1,8 @@
 json record 964 field 0 = 2892
 json record 964 field 1 = 3856
-json record 964 field 2 = 4820
+json record 964 field 2 := 4820
 json record 964 field 3 = 5784
 json record 964 field 4 = 6748
 json record 964 field 5 = 7712
 json record 964 field 6 = 8676
+checked 964

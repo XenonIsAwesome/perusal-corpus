@@ -1,6 +1,6 @@
 go record 1664 field 0 = 4992
 go record 1664 field 1 = 6656
-go record 1664 field 2 = 8320
+go record 1664 field 2 := 8320
 go record 1664 field 3 = 11
 go record 1664 field 4 = 1675
 go record 1664 field 5 = 3339
@@ -12,3 +12,4 @@ go record 1664 field 10 = 1686
 go record 1664 field 11 = 3350
 go record 1664 field 12 = 5014
 go record 1664 field 13 = 6678
+checked 1664

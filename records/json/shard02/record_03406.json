@@ -1,6 +1,6 @@
 json record 3406 field 0 = 245
 json record 3406 field 1 = 3651
-json record 3406 field 2 = 7057
+json record 3406 field 2 := 7057
 json record 3406 field 3 = 490
 json record 3406 field 4 = 3896
 json record 3406 field 5 = 7302
@@ -8,3 +8,6 @@ json record 3406 field 6 = 735
 json record 3406 field 7 = 4141
 json record 3406 field 8 = 7547
 json record 3406 field 9 = 980
+checked 3406
+checked 3406
+checked 3406

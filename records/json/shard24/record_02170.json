@@ -1,7 +1,10 @@
 json record 2170 field 0 = 6510
 json record 2170 field 1 = 8680
-json record 2170 field 2 = 877
+json record 2170 field 2 := 877
 json record 2170 field 3 = 3047
 json record 2170 field 4 = 5217
 json record 2170 field 5 = 7387
 json record 2170 field 6 = 9557
+checked 2170
+checked 2170
+checked 2170

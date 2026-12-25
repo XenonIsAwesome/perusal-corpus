@@ -1,6 +1,6 @@
 json record 6316 field 0 = 8975
 json record 6316 field 1 = 5318
-json record 6316 field 2 = 1661
+json record 6316 field 2 := 1661
 json record 6316 field 3 = 7977
 json record 6316 field 4 = 4320
 json record 6316 field 5 = 663
@@ -11,3 +11,4 @@ json record 6316 field 9 = 5981
 json record 6316 field 10 = 2324
 json record 6316 field 11 = 8640
 json record 6316 field 12 = 4983
+checked 6316

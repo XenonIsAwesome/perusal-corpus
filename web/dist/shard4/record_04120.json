@@ -1,6 +1,6 @@
 json record 4120 field 0 = 2387
 json record 4120 field 1 = 6507
-json record 4120 field 2 = 654
+json record 4120 field 2 := 654
 json record 4120 field 3 = 4774
 json record 4120 field 4 = 8894
 json record 4120 field 5 = 3041
@@ -11,3 +11,4 @@ json record 4120 field 9 = 9548
 json record 4120 field 10 = 3695
 json record 4120 field 11 = 7815
 json record 4120 field 12 = 1962
+checked 4120

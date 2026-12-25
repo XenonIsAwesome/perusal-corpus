@@ -1,6 +1,6 @@
 json record 4246 field 0 = 2765
 json record 4246 field 1 = 7011
-json record 4246 field 2 = 1284
+json record 4246 field 2 := 1284
 json record 4246 field 3 = 5530
 json record 4246 field 4 = 9776
 json record 4246 field 5 = 4049
@@ -11,3 +11,6 @@ json record 4246 field 9 = 1087
 json record 4246 field 10 = 5333
 json record 4246 field 11 = 9579
 json record 4246 field 12 = 3852
+checked 4246
+checked 4246
+checked 4246

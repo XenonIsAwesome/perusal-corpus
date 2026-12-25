@@ -1,7 +1,10 @@
 json record 3502 field 0 = 533
 json record 3502 field 1 = 4035
-json record 3502 field 2 = 7537
+json record 3502 field 2 := 7537
 json record 3502 field 3 = 1066
 json record 3502 field 4 = 4568
 json record 3502 field 5 = 8070
 json record 3502 field 6 = 1599
+checked 3502
+checked 3502
+checked 3502

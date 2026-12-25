@@ -1,6 +1,6 @@
 json record 5128 field 0 = 5411
 json record 5128 field 1 = 566
-json record 5128 field 2 = 5694
+json record 5128 field 2 := 5694
 json record 5128 field 3 = 849
 json record 5128 field 4 = 5977
 json record 5128 field 5 = 1132
@@ -11,3 +11,4 @@ json record 5128 field 9 = 1698
 json record 5128 field 10 = 6826
 json record 5128 field 11 = 1981
 json record 5128 field 12 = 7109
+checked 5128

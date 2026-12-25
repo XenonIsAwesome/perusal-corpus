@@ -1,6 +1,6 @@
 json record 5218 field 0 = 5681
 json record 5218 field 1 = 926
-json record 5218 field 2 = 6144
+json record 5218 field 2 := 6144
 json record 5218 field 3 = 1389
 json record 5218 field 4 = 6607
 json record 5218 field 5 = 1852
@@ -11,3 +11,6 @@ json record 5218 field 9 = 2778
 json record 5218 field 10 = 7996
 json record 5218 field 11 = 3241
 json record 5218 field 12 = 8459
+checked 5218
+checked 5218
+checked 5218

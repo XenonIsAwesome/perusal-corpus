@@ -1,6 +1,6 @@
 json record 3040 field 0 = 9120
 json record 3040 field 1 = 2187
-json record 3040 field 2 = 5227
+json record 3040 field 2 := 5227
 json record 3040 field 3 = 8267
 json record 3040 field 4 = 1334
 json record 3040 field 5 = 4374
@@ -11,3 +11,4 @@ json record 3040 field 9 = 6561
 json record 3040 field 10 = 9601
 json record 3040 field 11 = 2668
 json record 3040 field 12 = 5708
+checked 3040

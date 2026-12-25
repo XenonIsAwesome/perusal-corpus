@@ -1,6 +1,6 @@
 json record 5782 field 0 = 7373
 json record 5782 field 1 = 3182
-json record 5782 field 2 = 8964
+json record 5782 field 2 := 8964
 json record 5782 field 3 = 4773
 json record 5782 field 4 = 582
 json record 5782 field 5 = 6364
@@ -8,3 +8,6 @@ json record 5782 field 6 = 2173
 json record 5782 field 7 = 7955
 json record 5782 field 8 = 3764
 json record 5782 field 9 = 9546
+checked 5782
+checked 5782
+checked 5782

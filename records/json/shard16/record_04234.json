@@ -1,6 +1,6 @@
 json record 4234 field 0 = 2729
 json record 4234 field 1 = 6963
-json record 4234 field 2 = 1224
+json record 4234 field 2 := 1224
 json record 4234 field 3 = 5458
 json record 4234 field 4 = 9692
 json record 4234 field 5 = 3953
@@ -8,3 +8,6 @@ json record 4234 field 6 = 8187
 json record 4234 field 7 = 2448
 json record 4234 field 8 = 6682
 json record 4234 field 9 = 943
+checked 4234
+checked 4234
+checked 4234

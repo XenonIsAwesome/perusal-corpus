@@ -1,6 +1,6 @@
 json record 5596 field 0 = 6815
 json record 5596 field 1 = 2438
-json record 5596 field 2 = 8034
+json record 5596 field 2 := 8034
 json record 5596 field 3 = 3657
 json record 5596 field 4 = 9253
 json record 5596 field 5 = 4876
@@ -11,3 +11,4 @@ json record 5596 field 9 = 7314
 json record 5596 field 10 = 2937
 json record 5596 field 11 = 8533
 json record 5596 field 12 = 4156
+checked 5596

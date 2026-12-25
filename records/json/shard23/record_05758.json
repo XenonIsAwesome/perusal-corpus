@@ -1,6 +1,6 @@
 json record 5758 field 0 = 7301
 json record 5758 field 1 = 3086
-json record 5758 field 2 = 8844
+json record 5758 field 2 := 8844
 json record 5758 field 3 = 4629
 json record 5758 field 4 = 414
 json record 5758 field 5 = 6172
@@ -11,3 +11,6 @@ json record 5758 field 9 = 9258
 json record 5758 field 10 = 5043
 json record 5758 field 11 = 828
 json record 5758 field 12 = 6586
+checked 5758
+checked 5758
+checked 5758

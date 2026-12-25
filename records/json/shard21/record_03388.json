@@ -1,6 +1,6 @@
 json record 3388 field 0 = 191
 json record 3388 field 1 = 3579
-json record 3388 field 2 = 6967
+json record 3388 field 2 := 6967
 json record 3388 field 3 = 382
 json record 3388 field 4 = 3770
 json record 3388 field 5 = 7158
@@ -8,3 +8,4 @@ json record 3388 field 6 = 573
 json record 3388 field 7 = 3961
 json record 3388 field 8 = 7349
 json record 3388 field 9 = 764
+checked 3388

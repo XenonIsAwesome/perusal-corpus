@@ -1,7 +1,10 @@
 json record 8326 field 0 = 5032
 json record 8326 field 1 = 3385
-json record 8326 field 2 = 1738
+json record 8326 field 2 := 1738
 json record 8326 field 3 = 91
 json record 8326 field 4 = 8417
 json record 8326 field 5 = 6770
 json record 8326 field 6 = 5123
+checked 8326
+checked 8326
+checked 8326

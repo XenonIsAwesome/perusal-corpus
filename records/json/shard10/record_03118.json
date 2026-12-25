@@ -1,6 +1,6 @@
 json record 3118 field 0 = 9354
 json record 3118 field 1 = 2499
-json record 3118 field 2 = 5617
+json record 3118 field 2 := 5617
 json record 3118 field 3 = 8735
 json record 3118 field 4 = 1880
 json record 3118 field 5 = 4998
@@ -8,3 +8,6 @@ json record 3118 field 6 = 8116
 json record 3118 field 7 = 1261
 json record 3118 field 8 = 4379
 json record 3118 field 9 = 7497
+checked 3118
+checked 3118
+checked 3118

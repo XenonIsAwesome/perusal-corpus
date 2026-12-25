@@ -1,6 +1,6 @@
 json record 2542 field 0 = 7626
 json record 2542 field 1 = 195
-json record 2542 field 2 = 2737
+json record 2542 field 2 := 2737
 json record 2542 field 3 = 5279
 json record 2542 field 4 = 7821
 json record 2542 field 5 = 390
@@ -8,3 +8,6 @@ json record 2542 field 6 = 2932
 json record 2542 field 7 = 5474
 json record 2542 field 8 = 8016
 json record 2542 field 9 = 585
+checked 2542
+checked 2542
+checked 2542

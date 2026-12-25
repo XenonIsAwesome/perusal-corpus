@@ -1,6 +1,6 @@
 json record 3658 field 0 = 1001
 json record 3658 field 1 = 4659
-json record 3658 field 2 = 8317
+json record 3658 field 2 := 8317
 json record 3658 field 3 = 2002
 json record 3658 field 4 = 5660
 json record 3658 field 5 = 9318
@@ -8,3 +8,6 @@ json record 3658 field 6 = 3003
 json record 3658 field 7 = 6661
 json record 3658 field 8 = 346
 json record 3658 field 9 = 4004
+checked 3658
+checked 3658
+checked 3658

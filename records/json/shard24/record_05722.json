@@ -1,6 +1,6 @@
 json record 5722 field 0 = 7193
 json record 5722 field 1 = 2942
-json record 5722 field 2 = 8664
+json record 5722 field 2 := 8664
 json record 5722 field 3 = 4413
 json record 5722 field 4 = 162
 json record 5722 field 5 = 5884
@@ -11,3 +11,6 @@ json record 5722 field 9 = 8826
 json record 5722 field 10 = 4575
 json record 5722 field 11 = 324
 json record 5722 field 12 = 6046
+checked 5722
+checked 5722
+checked 5722

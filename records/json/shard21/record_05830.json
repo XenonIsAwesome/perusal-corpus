@@ -1,6 +1,6 @@
 json record 5830 field 0 = 7517
 json record 5830 field 1 = 3374
-json record 5830 field 2 = 9204
+json record 5830 field 2 := 9204
 json record 5830 field 3 = 5061
 json record 5830 field 4 = 918
 json record 5830 field 5 = 6748
@@ -11,3 +11,6 @@ json record 5830 field 9 = 149
 json record 5830 field 10 = 5979
 json record 5830 field 11 = 1836
 json record 5830 field 12 = 7666
+checked 5830
+checked 5830
+checked 5830

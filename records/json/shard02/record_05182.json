@@ -1,6 +1,6 @@
 json record 5182 field 0 = 5573
 json record 5182 field 1 = 782
-json record 5182 field 2 = 5964
+json record 5182 field 2 := 5964
 json record 5182 field 3 = 1173
 json record 5182 field 4 = 6355
 json record 5182 field 5 = 1564
@@ -11,3 +11,6 @@ json record 5182 field 9 = 2346
 json record 5182 field 10 = 7528
 json record 5182 field 11 = 2737
 json record 5182 field 12 = 7919
+checked 5182
+checked 5182
+checked 5182

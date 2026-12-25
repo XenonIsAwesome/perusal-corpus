@@ -1,7 +1,8 @@
 json record 1252 field 0 = 3756
 json record 1252 field 1 = 5008
-json record 1252 field 2 = 6260
+json record 1252 field 2 := 6260
 json record 1252 field 3 = 7512
 json record 1252 field 4 = 8764
 json record 1252 field 5 = 43
 json record 1252 field 6 = 1295
+checked 1252

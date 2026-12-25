@@ -1,7 +1,10 @@
 json record 1666 field 0 = 4998
 json record 1666 field 1 = 6664
-json record 1666 field 2 = 8330
+json record 1666 field 2 := 8330
 json record 1666 field 3 = 23
 json record 1666 field 4 = 1689
 json record 1666 field 5 = 3355
 json record 1666 field 6 = 5021
+checked 1666
+checked 1666
+checked 1666

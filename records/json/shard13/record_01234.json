@@ -1,7 +1,10 @@
 json record 1234 field 0 = 3702
 json record 1234 field 1 = 4936
-json record 1234 field 2 = 6170
+json record 1234 field 2 := 6170
 json record 1234 field 3 = 7404
 json record 1234 field 4 = 8638
 json record 1234 field 5 = 9872
 json record 1234 field 6 = 1133
+checked 1234
+checked 1234
+checked 1234

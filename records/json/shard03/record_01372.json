@@ -1,6 +1,6 @@
 json record 1372 field 0 = 4116
 json record 1372 field 1 = 5488
-json record 1372 field 2 = 6860
+json record 1372 field 2 := 6860
 json record 1372 field 3 = 8232
 json record 1372 field 4 = 9604
 json record 1372 field 5 = 1003
@@ -8,3 +8,4 @@ json record 1372 field 6 = 2375
 json record 1372 field 7 = 3747
 json record 1372 field 8 = 5119
 json record 1372 field 9 = 6491
+checked 1372

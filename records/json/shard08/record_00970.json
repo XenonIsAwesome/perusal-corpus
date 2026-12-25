@@ -1,6 +1,6 @@
 json record 970 field 0 = 2910
 json record 970 field 1 = 3880
-json record 970 field 2 = 4850
+json record 970 field 2 := 4850
 json record 970 field 3 = 5820
 json record 970 field 4 = 6790
 json record 970 field 5 = 7760
@@ -11,3 +11,6 @@ json record 970 field 9 = 1667
 json record 970 field 10 = 2637
 json record 970 field 11 = 3607
 json record 970 field 12 = 4577
+checked 970
+checked 970
+checked 970

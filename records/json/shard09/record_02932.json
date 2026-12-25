@@ -1,6 +1,6 @@
 json record 2932 field 0 = 8796
 json record 2932 field 1 = 1755
-json record 2932 field 2 = 4687
+json record 2932 field 2 := 4687
 json record 2932 field 3 = 7619
 json record 2932 field 4 = 578
 json record 2932 field 5 = 3510
@@ -11,3 +11,4 @@ json record 2932 field 9 = 5265
 json record 2932 field 10 = 8197
 json record 2932 field 11 = 1156
 json record 2932 field 12 = 4088
+checked 2932

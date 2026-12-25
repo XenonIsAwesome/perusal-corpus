@@ -1,7 +1,10 @@
 json record 6130 field 0 = 8417
 json record 6130 field 1 = 4574
-json record 6130 field 2 = 731
+json record 6130 field 2 := 731
 json record 6130 field 3 = 6861
 json record 6130 field 4 = 3018
 json record 6130 field 5 = 9148
 json record 6130 field 6 = 5305
+checked 6130
+checked 6130
+checked 6130

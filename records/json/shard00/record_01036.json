@@ -1,7 +1,8 @@
 json record 1036 field 0 = 3108
 json record 1036 field 1 = 4144
-json record 1036 field 2 = 5180
+json record 1036 field 2 := 5180
 json record 1036 field 3 = 6216
 json record 1036 field 4 = 7252
 json record 1036 field 5 = 8288
 json record 1036 field 6 = 9324
+checked 1036

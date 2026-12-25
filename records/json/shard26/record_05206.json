@@ -1,6 +1,6 @@
 json record 5206 field 0 = 5645
 json record 5206 field 1 = 878
-json record 5206 field 2 = 6084
+json record 5206 field 2 := 6084
 json record 5206 field 3 = 1317
 json record 5206 field 4 = 6523
 json record 5206 field 5 = 1756
@@ -8,3 +8,6 @@ json record 5206 field 6 = 6962
 json record 5206 field 7 = 2195
 json record 5206 field 8 = 7401
 json record 5206 field 9 = 2634
+checked 5206
+checked 5206
+checked 5206

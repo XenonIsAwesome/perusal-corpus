@@ -1,7 +1,9 @@
 json record 100 field 0 = 300
 json record 100 field 1 = 400
-json record 100 field 2 = 500
+json record 100 field 2 := 500
 json record 100 field 3 = 600
 json record 100 field 4 = 700
 json record 100 field 5 = 800
 json record 100 field 6 = 900
+100 TODO recheck field
+checked 100

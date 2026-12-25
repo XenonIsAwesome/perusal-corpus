@@ -1,7 +1,8 @@
 json record 1936 field 0 = 5808
 json record 1936 field 1 = 7744
-json record 1936 field 2 = 9680
+json record 1936 field 2 := 9680
 json record 1936 field 3 = 1643
 json record 1936 field 4 = 3579
 json record 1936 field 5 = 5515
 json record 1936 field 6 = 7451
+checked 1936

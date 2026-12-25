@@ -1,6 +1,6 @@
 json record 220 field 0 = 660
 json record 220 field 1 = 880
-json record 220 field 2 = 1100
+json record 220 field 2 := 1100
 json record 220 field 3 = 1320
 json record 220 field 4 = 1540
 json record 220 field 5 = 1760
@@ -8,3 +8,4 @@ json record 220 field 6 = 1980
 json record 220 field 7 = 2200
 json record 220 field 8 = 2420
 json record 220 field 9 = 2640
+checked 220

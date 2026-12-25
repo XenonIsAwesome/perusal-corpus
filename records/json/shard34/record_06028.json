@@ -1,6 +1,6 @@
 json record 6028 field 0 = 8111
 json record 6028 field 1 = 4166
-json record 6028 field 2 = 221
+json record 6028 field 2 := 221
 json record 6028 field 3 = 6249
 json record 6028 field 4 = 2304
 json record 6028 field 5 = 8332
@@ -11,3 +11,4 @@ json record 6028 field 9 = 2525
 json record 6028 field 10 = 8553
 json record 6028 field 11 = 4608
 json record 6028 field 12 = 663
+checked 6028

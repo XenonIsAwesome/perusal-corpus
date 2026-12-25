@@ -1,6 +1,6 @@
 json record 6802 field 0 = 460
 json record 6802 field 1 = 7262
-json record 6802 field 2 = 4091
+json record 6802 field 2 := 4091
 json record 6802 field 3 = 920
 json record 6802 field 4 = 7722
 json record 6802 field 5 = 4551
@@ -11,3 +11,6 @@ json record 6802 field 9 = 1840
 json record 6802 field 10 = 8642
 json record 6802 field 11 = 5471
 json record 6802 field 12 = 2300
+checked 6802
+checked 6802
+checked 6802

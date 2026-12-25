@@ -1,7 +1,10 @@
 json record 2962 field 0 = 8886
 json record 2962 field 1 = 1875
-json record 2962 field 2 = 4837
+json record 2962 field 2 := 4837
 json record 2962 field 3 = 7799
 json record 2962 field 4 = 788
 json record 2962 field 5 = 3750
 json record 2962 field 6 = 6712
+checked 2962
+checked 2962
+checked 2962

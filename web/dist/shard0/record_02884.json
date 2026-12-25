@@ -1,6 +1,6 @@
 json record 2884 field 0 = 8652
 json record 2884 field 1 = 1563
-json record 2884 field 2 = 4447
+json record 2884 field 2 := 4447
 json record 2884 field 3 = 7331
 json record 2884 field 4 = 242
 json record 2884 field 5 = 3126
@@ -8,3 +8,4 @@ json record 2884 field 6 = 6010
 json record 2884 field 7 = 8894
 json record 2884 field 8 = 1805
 json record 2884 field 9 = 4689
+checked 2884

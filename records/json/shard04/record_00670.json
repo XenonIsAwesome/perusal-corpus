@@ -1,6 +1,6 @@
 json record 670 field 0 = 2010
 json record 670 field 1 = 2680
-json record 670 field 2 = 3350
+json record 670 field 2 := 3350
 json record 670 field 3 = 4020
 json record 670 field 4 = 4690
 json record 670 field 5 = 5360
@@ -8,3 +8,6 @@ json record 670 field 6 = 6030
 json record 670 field 7 = 6700
 json record 670 field 8 = 7370
 json record 670 field 9 = 8040
+checked 670
+checked 670
+checked 670

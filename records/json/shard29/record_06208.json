@@ -1,6 +1,6 @@
 json record 6208 field 0 = 8651
 json record 6208 field 1 = 4886
-json record 6208 field 2 = 1121
+json record 6208 field 2 := 1121
 json record 6208 field 3 = 7329
 json record 6208 field 4 = 3564
 json record 6208 field 5 = 9772
@@ -11,3 +11,4 @@ json record 6208 field 9 = 4685
 json record 6208 field 10 = 920
 json record 6208 field 11 = 7128
 json record 6208 field 12 = 3363
+checked 6208

@@ -1,6 +1,6 @@
 json record 6286 field 0 = 8885
 json record 6286 field 1 = 5198
-json record 6286 field 2 = 1511
+json record 6286 field 2 := 1511
 json record 6286 field 3 = 7797
 json record 6286 field 4 = 4110
 json record 6286 field 5 = 423
@@ -8,3 +8,6 @@ json record 6286 field 6 = 6709
 json record 6286 field 7 = 3022
 json record 6286 field 8 = 9308
 json record 6286 field 9 = 5621
+checked 6286
+checked 6286
+checked 6286

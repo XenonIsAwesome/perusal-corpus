@@ -1,7 +1,10 @@
 json record 2566 field 0 = 7698
 json record 2566 field 1 = 291
-json record 2566 field 2 = 2857
+json record 2566 field 2 := 2857
 json record 2566 field 3 = 5423
 json record 2566 field 4 = 7989
 json record 2566 field 5 = 582
 json record 2566 field 6 = 3148
+checked 2566
+checked 2566
+checked 2566

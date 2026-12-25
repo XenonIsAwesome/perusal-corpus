@@ -1,6 +1,6 @@
 json record 3904 field 0 = 1739
 json record 3904 field 1 = 5643
-json record 3904 field 2 = 9547
+json record 3904 field 2 := 9547
 json record 3904 field 3 = 3478
 json record 3904 field 4 = 7382
 json record 3904 field 5 = 1313
@@ -11,3 +11,4 @@ json record 3904 field 9 = 6956
 json record 3904 field 10 = 887
 json record 3904 field 11 = 4791
 json record 3904 field 12 = 8695
+checked 3904

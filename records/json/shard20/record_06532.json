@@ -1,6 +1,6 @@
 json record 6532 field 0 = 9623
 json record 6532 field 1 = 6182
-json record 6532 field 2 = 2741
+json record 6532 field 2 := 2741
 json record 6532 field 3 = 9273
 json record 6532 field 4 = 5832
 json record 6532 field 5 = 2391
@@ -11,3 +11,4 @@ json record 6532 field 9 = 8573
 json record 6532 field 10 = 5132
 json record 6532 field 11 = 1691
 json record 6532 field 12 = 8223
+checked 6532

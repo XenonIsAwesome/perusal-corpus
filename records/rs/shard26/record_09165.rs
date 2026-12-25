@@ -1,9 +1,0 @@
-rs record 9165 field 0 = 7549
-rs record 9165 field 1 = 6741
-rs record 9165 field 2 = 5933
-rs record 9165 field 3 = 5125
-rs record 9165 field 4 = 4317
-rs record 9165 field 5 = 3509
-rs record 9165 field 6 = 2701
-rs record 9165 field 7 = 1893
-rs record 9165 field 8 = 1085

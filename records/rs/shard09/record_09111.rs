@@ -1,9 +1,0 @@
-rs record 9111 field 0 = 7387
-rs record 9111 field 1 = 6525
-rs record 9111 field 2 = 5663
-rs record 9111 field 3 = 4801
-rs record 9111 field 4 = 3939
-rs record 9111 field 5 = 3077
-rs record 9111 field 6 = 2215
-rs record 9111 field 7 = 1353
-rs record 9111 field 8 = 491

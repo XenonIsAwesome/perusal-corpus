@@ -1,6 +1,6 @@
 json record 484 field 0 = 1452
 json record 484 field 1 = 1936
-json record 484 field 2 = 2420
+json record 484 field 2 := 2420
 json record 484 field 3 = 2904
 json record 484 field 4 = 3388
 json record 484 field 5 = 3872
@@ -11,3 +11,4 @@ json record 484 field 9 = 5808
 json record 484 field 10 = 6292
 json record 484 field 11 = 6776
 json record 484 field 12 = 7260
+checked 484

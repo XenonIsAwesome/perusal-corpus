@@ -1,6 +1,6 @@
 json record 8086 field 0 = 4312
 json record 8086 field 1 = 2425
-json record 8086 field 2 = 538
+json record 8086 field 2 := 538
 json record 8086 field 3 = 8624
 json record 8086 field 4 = 6737
 json record 8086 field 5 = 4850
@@ -8,3 +8,6 @@ json record 8086 field 6 = 2963
 json record 8086 field 7 = 1076
 json record 8086 field 8 = 9162
 json record 8086 field 9 = 7275
+checked 8086
+checked 8086
+checked 8086

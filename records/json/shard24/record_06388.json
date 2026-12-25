@@ -1,6 +1,6 @@
 json record 6388 field 0 = 9191
 json record 6388 field 1 = 5606
-json record 6388 field 2 = 2021
+json record 6388 field 2 := 2021
 json record 6388 field 3 = 8409
 json record 6388 field 4 = 4824
 json record 6388 field 5 = 1239
@@ -11,3 +11,4 @@ json record 6388 field 9 = 6845
 json record 6388 field 10 = 3260
 json record 6388 field 11 = 9648
 json record 6388 field 12 = 6063
+checked 6388

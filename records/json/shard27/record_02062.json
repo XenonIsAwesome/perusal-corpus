@@ -1,7 +1,10 @@
 json record 2062 field 0 = 6186
 json record 2062 field 1 = 8248
-json record 2062 field 2 = 337
+json record 2062 field 2 := 337
 json record 2062 field 3 = 2399
 json record 2062 field 4 = 4461
 json record 2062 field 5 = 6523
 json record 2062 field 6 = 8585
+checked 2062
+checked 2062
+checked 2062

@@ -1,6 +1,6 @@
 json record 5494 field 0 = 6509
 json record 5494 field 1 = 2030
-json record 5494 field 2 = 7524
+json record 5494 field 2 := 7524
 json record 5494 field 3 = 3045
 json record 5494 field 4 = 8539
 json record 5494 field 5 = 4060
@@ -8,3 +8,6 @@ json record 5494 field 6 = 9554
 json record 5494 field 7 = 5075
 json record 5494 field 8 = 596
 json record 5494 field 9 = 6090
+checked 5494
+checked 5494
+checked 5494

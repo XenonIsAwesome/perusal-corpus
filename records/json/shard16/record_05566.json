@@ -1,6 +1,6 @@
 json record 5566 field 0 = 6725
 json record 5566 field 1 = 2318
-json record 5566 field 2 = 7884
+json record 5566 field 2 := 7884
 json record 5566 field 3 = 3477
 json record 5566 field 4 = 9043
 json record 5566 field 5 = 4636
@@ -8,3 +8,6 @@ json record 5566 field 6 = 229
 json record 5566 field 7 = 5795
 json record 5566 field 8 = 1388
 json record 5566 field 9 = 6954
+checked 5566
+checked 5566
+checked 5566

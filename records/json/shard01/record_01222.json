@@ -1,6 +1,6 @@
 json record 1222 field 0 = 3666
 json record 1222 field 1 = 4888
-json record 1222 field 2 = 6110
+json record 1222 field 2 := 6110
 json record 1222 field 3 = 7332
 json record 1222 field 4 = 8554
 json record 1222 field 5 = 9776
@@ -11,3 +11,6 @@ json record 1222 field 9 = 4691
 json record 1222 field 10 = 5913
 json record 1222 field 11 = 7135
 json record 1222 field 12 = 8357
+checked 1222
+checked 1222
+checked 1222

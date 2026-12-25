@@ -1,9 +1,0 @@
-rs record 9201 field 0 = 7657
-rs record 9201 field 1 = 6885
-rs record 9201 field 2 = 6113
-rs record 9201 field 3 = 5341
-rs record 9201 field 4 = 4569
-rs record 9201 field 5 = 3797
-rs record 9201 field 6 = 3025
-rs record 9201 field 7 = 2253
-rs record 9201 field 8 = 1481

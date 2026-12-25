@@ -1,6 +1,6 @@
 json record 4396 field 0 = 3215
 json record 4396 field 1 = 7611
-json record 4396 field 2 = 2034
+json record 4396 field 2 := 2034
 json record 4396 field 3 = 6430
 json record 4396 field 4 = 853
 json record 4396 field 5 = 5249
@@ -8,3 +8,4 @@ json record 4396 field 6 = 9645
 json record 4396 field 7 = 4068
 json record 4396 field 8 = 8464
 json record 4396 field 9 = 2887
+checked 4396

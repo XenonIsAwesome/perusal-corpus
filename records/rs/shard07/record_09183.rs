@@ -1,9 +1,0 @@
-rs record 9183 field 0 = 7603
-rs record 9183 field 1 = 6813
-rs record 9183 field 2 = 6023
-rs record 9183 field 3 = 5233
-rs record 9183 field 4 = 4443
-rs record 9183 field 5 = 3653
-rs record 9183 field 6 = 2863
-rs record 9183 field 7 = 2073
-rs record 9183 field 8 = 1283

@@ -1,6 +1,6 @@
 json record 1732 field 0 = 5196
 json record 1732 field 1 = 6928
-json record 1732 field 2 = 8660
+json record 1732 field 2 := 8660
 json record 1732 field 3 = 419
 json record 1732 field 4 = 2151
 json record 1732 field 5 = 3883
@@ -8,3 +8,4 @@ json record 1732 field 6 = 5615
 json record 1732 field 7 = 7347
 json record 1732 field 8 = 9079
 json record 1732 field 9 = 838
+checked 1732

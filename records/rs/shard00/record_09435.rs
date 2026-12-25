@@ -1,9 +1,0 @@
-rs record 9435 field 0 = 8359
-rs record 9435 field 1 = 7821
-rs record 9435 field 2 = 7283
-rs record 9435 field 3 = 6745
-rs record 9435 field 4 = 6207
-rs record 9435 field 5 = 5669
-rs record 9435 field 6 = 5131
-rs record 9435 field 7 = 4593
-rs record 9435 field 8 = 4055

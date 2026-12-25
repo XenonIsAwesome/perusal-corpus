@@ -1,6 +1,6 @@
 json record 3226 field 0 = 9678
 json record 3226 field 1 = 2931
-json record 3226 field 2 = 6157
+json record 3226 field 2 := 6157
 json record 3226 field 3 = 9383
 json record 3226 field 4 = 2636
 json record 3226 field 5 = 5862
@@ -8,3 +8,6 @@ json record 3226 field 6 = 9088
 json record 3226 field 7 = 2341
 json record 3226 field 8 = 5567
 json record 3226 field 9 = 8793
+checked 3226
+checked 3226
+checked 3226

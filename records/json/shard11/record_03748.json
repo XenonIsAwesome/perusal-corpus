@@ -1,6 +1,6 @@
 json record 3748 field 0 = 1271
 json record 3748 field 1 = 5019
-json record 3748 field 2 = 8767
+json record 3748 field 2 := 8767
 json record 3748 field 3 = 2542
 json record 3748 field 4 = 6290
 json record 3748 field 5 = 65
@@ -8,3 +8,4 @@ json record 3748 field 6 = 3813
 json record 3748 field 7 = 7561
 json record 3748 field 8 = 1336
 json record 3748 field 9 = 5084
+checked 3748

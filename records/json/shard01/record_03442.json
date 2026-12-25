@@ -1,6 +1,6 @@
 json record 3442 field 0 = 353
 json record 3442 field 1 = 3795
-json record 3442 field 2 = 7237
+json record 3442 field 2 := 7237
 json record 3442 field 3 = 706
 json record 3442 field 4 = 4148
 json record 3442 field 5 = 7590
@@ -8,3 +8,6 @@ json record 3442 field 6 = 1059
 json record 3442 field 7 = 4501
 json record 3442 field 8 = 7943
 json record 3442 field 9 = 1412
+checked 3442
+checked 3442
+checked 3442

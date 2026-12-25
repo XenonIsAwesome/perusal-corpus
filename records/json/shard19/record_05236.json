@@ -1,6 +1,6 @@
 json record 5236 field 0 = 5735
 json record 5236 field 1 = 998
-json record 5236 field 2 = 6234
+json record 5236 field 2 := 6234
 json record 5236 field 3 = 1497
 json record 5236 field 4 = 6733
 json record 5236 field 5 = 1996
@@ -11,3 +11,4 @@ json record 5236 field 9 = 2994
 json record 5236 field 10 = 8230
 json record 5236 field 11 = 3493
 json record 5236 field 12 = 8729
+checked 5236

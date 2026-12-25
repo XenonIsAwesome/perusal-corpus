@@ -1,6 +1,6 @@
 json record 2320 field 0 = 6960
 json record 2320 field 1 = 9280
-json record 2320 field 2 = 1627
+json record 2320 field 2 := 1627
 json record 2320 field 3 = 3947
 json record 2320 field 4 = 6267
 json record 2320 field 5 = 8587
@@ -11,3 +11,4 @@ json record 2320 field 9 = 7894
 json record 2320 field 10 = 241
 json record 2320 field 11 = 2561
 json record 2320 field 12 = 4881
+checked 2320

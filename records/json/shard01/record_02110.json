@@ -1,6 +1,6 @@
 json record 2110 field 0 = 6330
 json record 2110 field 1 = 8440
-json record 2110 field 2 = 577
+json record 2110 field 2 := 577
 json record 2110 field 3 = 2687
 json record 2110 field 4 = 4797
 json record 2110 field 5 = 6907
@@ -8,3 +8,6 @@ json record 2110 field 6 = 9017
 json record 2110 field 7 = 1154
 json record 2110 field 8 = 3264
 json record 2110 field 9 = 5374
+checked 2110
+checked 2110
+checked 2110

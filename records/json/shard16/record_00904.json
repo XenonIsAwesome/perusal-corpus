@@ -1,6 +1,6 @@
 json record 904 field 0 = 2712
 json record 904 field 1 = 3616
-json record 904 field 2 = 4520
+json record 904 field 2 := 4520
 json record 904 field 3 = 5424
 json record 904 field 4 = 6328
 json record 904 field 5 = 7232
@@ -8,3 +8,4 @@ json record 904 field 6 = 8136
 json record 904 field 7 = 9040
 json record 904 field 8 = 9944
 json record 904 field 9 = 875
+checked 904

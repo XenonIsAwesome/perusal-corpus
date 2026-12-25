@@ -1,9 +1,0 @@
-py record 9174 field 0 = 7576
-py record 9174 field 1 = 6777
-py record 9174 field 2 = 5978
-py record 9174 field 3 = 5179
-py record 9174 field 4 = 4380
-py record 9174 field 5 = 3581
-py record 9174 field 6 = 2782
-py record 9174 field 7 = 1983
-py record 9174 field 8 = 1184

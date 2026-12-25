@@ -1,7 +1,8 @@
 json record 1360 field 0 = 4080
 json record 1360 field 1 = 5440
-json record 1360 field 2 = 6800
+json record 1360 field 2 := 6800
 json record 1360 field 3 = 8160
 json record 1360 field 4 = 9520
 json record 1360 field 5 = 907
 json record 1360 field 6 = 2267
+checked 1360

@@ -1,6 +1,6 @@
 json record 3382 field 0 = 173
 json record 3382 field 1 = 3555
-json record 3382 field 2 = 6937
+json record 3382 field 2 := 6937
 json record 3382 field 3 = 346
 json record 3382 field 4 = 3728
 json record 3382 field 5 = 7110
@@ -11,3 +11,6 @@ json record 3382 field 9 = 692
 json record 3382 field 10 = 4074
 json record 3382 field 11 = 7456
 json record 3382 field 12 = 865
+checked 3382
+checked 3382
+checked 3382

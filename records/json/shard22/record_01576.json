@@ -1,7 +1,8 @@
 json record 1576 field 0 = 4728
 json record 1576 field 1 = 6304
-json record 1576 field 2 = 7880
+json record 1576 field 2 := 7880
 json record 1576 field 3 = 9456
 json record 1576 field 4 = 1059
 json record 1576 field 5 = 2635
 json record 1576 field 6 = 4211
+checked 1576

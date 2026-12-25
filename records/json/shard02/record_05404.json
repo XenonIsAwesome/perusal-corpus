@@ -1,6 +1,6 @@
 json record 5404 field 0 = 6239
 json record 5404 field 1 = 1670
-json record 5404 field 2 = 7074
+json record 5404 field 2 := 7074
 json record 5404 field 3 = 2505
 json record 5404 field 4 = 7909
 json record 5404 field 5 = 3340
@@ -8,3 +8,4 @@ json record 5404 field 6 = 8744
 json record 5404 field 7 = 4175
 json record 5404 field 8 = 9579
 json record 5404 field 9 = 5010
+checked 5404

@@ -1,6 +1,6 @@
 json record 6586 field 0 = 9785
 json record 6586 field 1 = 6398
-json record 6586 field 2 = 3011
+json record 6586 field 2 := 3011
 json record 6586 field 3 = 9597
 json record 6586 field 4 = 6210
 json record 6586 field 5 = 2823
@@ -11,3 +11,6 @@ json record 6586 field 9 = 9221
 json record 6586 field 10 = 5834
 json record 6586 field 11 = 2447
 json record 6586 field 12 = 9033
+checked 6586
+checked 6586
+checked 6586

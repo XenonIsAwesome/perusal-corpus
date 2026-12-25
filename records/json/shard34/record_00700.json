@@ -1,6 +1,6 @@
 json record 700 field 0 = 2100
 json record 700 field 1 = 2800
-json record 700 field 2 = 3500
+json record 700 field 2 := 3500
 json record 700 field 3 = 4200
 json record 700 field 4 = 4900
 json record 700 field 5 = 5600
@@ -11,3 +11,5 @@ json record 700 field 9 = 8400
 json record 700 field 10 = 9100
 json record 700 field 11 = 9800
 json record 700 field 12 = 527
+700 TODO recheck field
+checked 700

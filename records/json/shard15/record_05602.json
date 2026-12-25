@@ -1,6 +1,6 @@
 json record 5602 field 0 = 6833
 json record 5602 field 1 = 2462
-json record 5602 field 2 = 8064
+json record 5602 field 2 := 8064
 json record 5602 field 3 = 3693
 json record 5602 field 4 = 9295
 json record 5602 field 5 = 4924
@@ -8,3 +8,6 @@ json record 5602 field 6 = 553
 json record 5602 field 7 = 6155
 json record 5602 field 8 = 1784
 json record 5602 field 9 = 7386
+checked 5602
+checked 5602
+checked 5602

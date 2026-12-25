@@ -1,6 +1,6 @@
 json record 2524 field 0 = 7572
 json record 2524 field 1 = 123
-json record 2524 field 2 = 2647
+json record 2524 field 2 := 2647
 json record 2524 field 3 = 5171
 json record 2524 field 4 = 7695
 json record 2524 field 5 = 246
@@ -8,3 +8,4 @@ json record 2524 field 6 = 2770
 json record 2524 field 7 = 5294
 json record 2524 field 8 = 7818
 json record 2524 field 9 = 369
+checked 2524

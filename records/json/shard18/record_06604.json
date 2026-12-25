@@ -1,6 +1,6 @@
 json record 6604 field 0 = 9839
 json record 6604 field 1 = 6470
-json record 6604 field 2 = 3101
+json record 6604 field 2 := 3101
 json record 6604 field 3 = 9705
 json record 6604 field 4 = 6336
 json record 6604 field 5 = 2967
@@ -11,3 +11,4 @@ json record 6604 field 9 = 9437
 json record 6604 field 10 = 6068
 json record 6604 field 11 = 2699
 json record 6604 field 12 = 9303
+checked 6604

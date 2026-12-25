@@ -1,6 +1,6 @@
 json record 1060 field 0 = 3180
 json record 1060 field 1 = 4240
-json record 1060 field 2 = 5300
+json record 1060 field 2 := 5300
 json record 1060 field 3 = 6360
 json record 1060 field 4 = 7420
 json record 1060 field 5 = 8480
@@ -11,3 +11,4 @@ json record 1060 field 9 = 2747
 json record 1060 field 10 = 3807
 json record 1060 field 11 = 4867
 json record 1060 field 12 = 5927
+checked 1060

@@ -1,7 +1,10 @@
 json record 1486 field 0 = 4458
 json record 1486 field 1 = 5944
-json record 1486 field 2 = 7430
+json record 1486 field 2 := 7430
 json record 1486 field 3 = 8916
 json record 1486 field 4 = 429
 json record 1486 field 5 = 1915
 json record 1486 field 6 = 3401
+checked 1486
+checked 1486
+checked 1486

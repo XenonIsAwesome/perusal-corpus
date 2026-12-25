@@ -1,6 +1,6 @@
 json record 5620 field 0 = 6887
 json record 5620 field 1 = 2534
-json record 5620 field 2 = 8154
+json record 5620 field 2 := 8154
 json record 5620 field 3 = 3801
 json record 5620 field 4 = 9421
 json record 5620 field 5 = 5068
@@ -8,3 +8,4 @@ json record 5620 field 6 = 715
 json record 5620 field 7 = 6335
 json record 5620 field 8 = 1982
 json record 5620 field 9 = 7602
+checked 5620

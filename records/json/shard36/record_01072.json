@@ -1,7 +1,8 @@
 json record 1072 field 0 = 3216
 json record 1072 field 1 = 4288
-json record 1072 field 2 = 5360
+json record 1072 field 2 := 5360
 json record 1072 field 3 = 6432
 json record 1072 field 4 = 7504
 json record 1072 field 5 = 8576
 json record 1072 field 6 = 9648
+checked 1072

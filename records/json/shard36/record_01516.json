@@ -1,6 +1,6 @@
 json record 1516 field 0 = 4548
 json record 1516 field 1 = 6064
-json record 1516 field 2 = 7580
+json record 1516 field 2 := 7580
 json record 1516 field 3 = 9096
 json record 1516 field 4 = 639
 json record 1516 field 5 = 2155
@@ -8,3 +8,4 @@ json record 1516 field 6 = 3671
 json record 1516 field 7 = 5187
 json record 1516 field 8 = 6703
 json record 1516 field 9 = 8219
+checked 1516

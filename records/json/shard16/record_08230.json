@@ -1,6 +1,6 @@
 json record 8230 field 0 = 4744
 json record 8230 field 1 = 3001
-json record 8230 field 2 = 1258
+json record 8230 field 2 := 1258
 json record 8230 field 3 = 9488
 json record 8230 field 4 = 7745
 json record 8230 field 5 = 6002
@@ -8,3 +8,6 @@ json record 8230 field 6 = 4259
 json record 8230 field 7 = 2516
 json record 8230 field 8 = 773
 json record 8230 field 9 = 9003
+checked 8230
+checked 8230
+checked 8230

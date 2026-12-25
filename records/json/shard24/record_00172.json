@@ -1,7 +1,8 @@
 json record 172 field 0 = 516
 json record 172 field 1 = 688
-json record 172 field 2 = 860
+json record 172 field 2 := 860
 json record 172 field 3 = 1032
 json record 172 field 4 = 1204
 json record 172 field 5 = 1376
 json record 172 field 6 = 1548
+checked 172

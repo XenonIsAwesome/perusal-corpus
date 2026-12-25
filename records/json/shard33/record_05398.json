@@ -1,6 +1,6 @@
 json record 5398 field 0 = 6221
 json record 5398 field 1 = 1646
-json record 5398 field 2 = 7044
+json record 5398 field 2 := 7044
 json record 5398 field 3 = 2469
 json record 5398 field 4 = 7867
 json record 5398 field 5 = 3292
@@ -11,3 +11,6 @@ json record 5398 field 9 = 4938
 json record 5398 field 10 = 363
 json record 5398 field 11 = 5761
 json record 5398 field 12 = 1186
+checked 5398
+checked 5398
+checked 5398

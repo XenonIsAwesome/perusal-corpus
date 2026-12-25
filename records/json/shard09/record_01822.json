@@ -1,6 +1,6 @@
 json record 1822 field 0 = 5466
 json record 1822 field 1 = 7288
-json record 1822 field 2 = 9110
+json record 1822 field 2 := 9110
 json record 1822 field 3 = 959
 json record 1822 field 4 = 2781
 json record 1822 field 5 = 4603
@@ -8,3 +8,6 @@ json record 1822 field 6 = 6425
 json record 1822 field 7 = 8247
 json record 1822 field 8 = 96
 json record 1822 field 9 = 1918
+checked 1822
+checked 1822
+checked 1822

@@ -1,7 +1,9 @@
 json record 4600 field 0 = 3827
 json record 4600 field 1 = 8427
-json record 4600 field 2 = 3054
+json record 4600 field 2 := 3054
 json record 4600 field 3 = 7654
 json record 4600 field 4 = 2281
 json record 4600 field 5 = 6881
 json record 4600 field 6 = 1508
+4600 TODO recheck field
+checked 4600

@@ -1,6 +1,6 @@
 json record 8080 field 0 = 4294
 json record 8080 field 1 = 2401
-json record 8080 field 2 = 508
+json record 8080 field 2 := 508
 json record 8080 field 3 = 8588
 json record 8080 field 4 = 6695
 json record 8080 field 5 = 4802
@@ -11,3 +11,4 @@ json record 8080 field 9 = 7203
 json record 8080 field 10 = 5310
 json record 8080 field 11 = 3417
 json record 8080 field 12 = 1524
+checked 8080

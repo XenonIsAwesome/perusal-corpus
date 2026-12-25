@@ -1,7 +1,10 @@
 json record 4366 field 0 = 3125
 json record 4366 field 1 = 7491
-json record 4366 field 2 = 1884
+json record 4366 field 2 := 1884
 json record 4366 field 3 = 6250
 json record 4366 field 4 = 643
 json record 4366 field 5 = 5009
 json record 4366 field 6 = 9375
+checked 4366
+checked 4366
+checked 4366

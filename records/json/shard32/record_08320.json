@@ -1,6 +1,6 @@
 json record 8320 field 0 = 5014
 json record 8320 field 1 = 3361
-json record 8320 field 2 = 1708
+json record 8320 field 2 := 1708
 json record 8320 field 3 = 55
 json record 8320 field 4 = 8375
 json record 8320 field 5 = 6722
@@ -8,3 +8,4 @@ json record 8320 field 6 = 5069
 json record 8320 field 7 = 3416
 json record 8320 field 8 = 1763
 json record 8320 field 9 = 110
+checked 8320

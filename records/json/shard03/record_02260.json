@@ -1,7 +1,8 @@
 json record 2260 field 0 = 6780
 json record 2260 field 1 = 9040
-json record 2260 field 2 = 1327
+json record 2260 field 2 := 1327
 json record 2260 field 3 = 3587
 json record 2260 field 4 = 5847
 json record 2260 field 5 = 8107
 json record 2260 field 6 = 394
+checked 2260

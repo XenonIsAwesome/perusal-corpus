@@ -1,7 +1,8 @@
 json record 3916 field 0 = 1775
 json record 3916 field 1 = 5691
-json record 3916 field 2 = 9607
+json record 3916 field 2 := 9607
 json record 3916 field 3 = 3550
 json record 3916 field 4 = 7466
 json record 3916 field 5 = 1409
 json record 3916 field 6 = 5325
+checked 3916

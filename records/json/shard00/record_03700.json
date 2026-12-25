@@ -1,7 +1,9 @@
 json record 3700 field 0 = 1127
 json record 3700 field 1 = 4827
-json record 3700 field 2 = 8527
+json record 3700 field 2 := 8527
 json record 3700 field 3 = 2254
 json record 3700 field 4 = 5954
 json record 3700 field 5 = 9654
 json record 3700 field 6 = 3381
+3700 TODO recheck field
+checked 3700

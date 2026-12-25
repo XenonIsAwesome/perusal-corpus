@@ -1,6 +1,6 @@
 json record 4 field 0 = 12
 json record 4 field 1 = 16
-json record 4 field 2 = 20
+json record 4 field 2 := 20
 json record 4 field 3 = 24
 json record 4 field 4 = 28
 json record 4 field 5 = 32
@@ -8,3 +8,4 @@ json record 4 field 6 = 36
 json record 4 field 7 = 40
 json record 4 field 8 = 44
 json record 4 field 9 = 48
+checked 4

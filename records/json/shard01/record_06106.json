@@ -1,6 +1,6 @@
 json record 6106 field 0 = 8345
 json record 6106 field 1 = 4478
-json record 6106 field 2 = 611
+json record 6106 field 2 := 611
 json record 6106 field 3 = 6717
 json record 6106 field 4 = 2850
 json record 6106 field 5 = 8956
@@ -8,3 +8,6 @@ json record 6106 field 6 = 5089
 json record 6106 field 7 = 1222
 json record 6106 field 8 = 7328
 json record 6106 field 9 = 3461
+checked 6106
+checked 6106
+checked 6106

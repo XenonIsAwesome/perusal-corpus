@@ -1,6 +1,6 @@
 json record 6748 field 0 = 298
 json record 6748 field 1 = 7046
-json record 6748 field 2 = 3821
+json record 6748 field 2 := 3821
 json record 6748 field 3 = 596
 json record 6748 field 4 = 7344
 json record 6748 field 5 = 4119
@@ -11,3 +11,4 @@ json record 6748 field 9 = 1192
 json record 6748 field 10 = 7940
 json record 6748 field 11 = 4715
 json record 6748 field 12 = 1490
+checked 6748

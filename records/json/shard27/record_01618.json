@@ -1,6 +1,6 @@
 json record 1618 field 0 = 4854
 json record 1618 field 1 = 6472
-json record 1618 field 2 = 8090
+json record 1618 field 2 := 8090
 json record 1618 field 3 = 9708
 json record 1618 field 4 = 1353
 json record 1618 field 5 = 2971
@@ -11,3 +11,6 @@ json record 1618 field 9 = 9443
 json record 1618 field 10 = 1088
 json record 1618 field 11 = 2706
 json record 1618 field 12 = 4324
+checked 1618
+checked 1618
+checked 1618

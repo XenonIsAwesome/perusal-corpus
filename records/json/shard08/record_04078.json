@@ -1,7 +1,10 @@
 json record 4078 field 0 = 2261
 json record 4078 field 1 = 6339
-json record 4078 field 2 = 444
+json record 4078 field 2 := 444
 json record 4078 field 3 = 4522
 json record 4078 field 4 = 8600
 json record 4078 field 5 = 2705
 json record 4078 field 6 = 6783
+checked 4078
+checked 4078
+checked 4078

@@ -1,6 +1,6 @@
 json record 6478 field 0 = 9461
 json record 6478 field 1 = 5966
-json record 6478 field 2 = 2471
+json record 6478 field 2 := 2471
 json record 6478 field 3 = 8949
 json record 6478 field 4 = 5454
 json record 6478 field 5 = 1959
@@ -11,3 +11,6 @@ json record 6478 field 9 = 7925
 json record 6478 field 10 = 4430
 json record 6478 field 11 = 935
 json record 6478 field 12 = 7413
+checked 6478
+checked 6478
+checked 6478

@@ -1,6 +1,6 @@
 json record 250 field 0 = 750
 json record 250 field 1 = 1000
-json record 250 field 2 = 1250
+json record 250 field 2 := 1250
 json record 250 field 3 = 1500
 json record 250 field 4 = 1750
 json record 250 field 5 = 2000
@@ -11,3 +11,7 @@ json record 250 field 9 = 3000
 json record 250 field 10 = 3250
 json record 250 field 11 = 3500
 json record 250 field 12 = 3750
+250 TODO recheck field
+checked 250
+checked 250
+checked 250

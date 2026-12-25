@@ -1,6 +1,6 @@
 json record 130 field 0 = 390
 json record 130 field 1 = 520
-json record 130 field 2 = 650
+json record 130 field 2 := 650
 json record 130 field 3 = 780
 json record 130 field 4 = 910
 json record 130 field 5 = 1040
@@ -8,3 +8,6 @@ json record 130 field 6 = 1170
 json record 130 field 7 = 1300
 json record 130 field 8 = 1430
 json record 130 field 9 = 1560
+checked 130
+checked 130
+checked 130

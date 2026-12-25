@@ -1,6 +1,6 @@
 json record 3850 field 0 = 1577
 json record 3850 field 1 = 5427
-json record 3850 field 2 = 9277
+json record 3850 field 2 := 9277
 json record 3850 field 3 = 3154
 json record 3850 field 4 = 7004
 json record 3850 field 5 = 881
@@ -11,3 +11,7 @@ json record 3850 field 9 = 6308
 json record 3850 field 10 = 185
 json record 3850 field 11 = 4035
 json record 3850 field 12 = 7885
+3850 TODO recheck field
+checked 3850
+checked 3850
+checked 3850

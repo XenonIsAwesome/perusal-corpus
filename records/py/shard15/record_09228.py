@@ -1,9 +1,0 @@
-py record 9228 field 0 = 7738
-py record 9228 field 1 = 6993
-py record 9228 field 2 = 6248
-py record 9228 field 3 = 5503
-py record 9228 field 4 = 4758
-py record 9228 field 5 = 4013
-py record 9228 field 6 = 3268
-py record 9228 field 7 = 2523
-py record 9228 field 8 = 1778

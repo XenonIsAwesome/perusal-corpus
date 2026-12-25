@@ -1,9 +1,0 @@
-rs record 9237 field 0 = 7765
-rs record 9237 field 1 = 7029
-rs record 9237 field 2 = 6293
-rs record 9237 field 3 = 5557
-rs record 9237 field 4 = 4821
-rs record 9237 field 5 = 4085
-rs record 9237 field 6 = 3349
-rs record 9237 field 7 = 2613
-rs record 9237 field 8 = 1877

@@ -1,6 +1,6 @@
 json record 1294 field 0 = 3882
 json record 1294 field 1 = 5176
-json record 1294 field 2 = 6470
+json record 1294 field 2 := 6470
 json record 1294 field 3 = 7764
 json record 1294 field 4 = 9058
 json record 1294 field 5 = 379
@@ -11,3 +11,6 @@ json record 1294 field 9 = 5555
 json record 1294 field 10 = 6849
 json record 1294 field 11 = 8143
 json record 1294 field 12 = 9437
+checked 1294
+checked 1294
+checked 1294

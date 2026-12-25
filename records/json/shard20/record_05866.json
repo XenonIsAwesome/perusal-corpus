@@ -1,6 +1,6 @@
 json record 5866 field 0 = 7625
 json record 5866 field 1 = 3518
-json record 5866 field 2 = 9384
+json record 5866 field 2 := 9384
 json record 5866 field 3 = 5277
 json record 5866 field 4 = 1170
 json record 5866 field 5 = 7036
@@ -11,3 +11,6 @@ json record 5866 field 9 = 581
 json record 5866 field 10 = 6447
 json record 5866 field 11 = 2340
 json record 5866 field 12 = 8206
+checked 5866
+checked 5866
+checked 5866

@@ -1,6 +1,6 @@
 json record 1120 field 0 = 3360
 json record 1120 field 1 = 4480
-json record 1120 field 2 = 5600
+json record 1120 field 2 := 5600
 json record 1120 field 3 = 6720
 json record 1120 field 4 = 7840
 json record 1120 field 5 = 8960
@@ -8,3 +8,4 @@ json record 1120 field 6 = 107
 json record 1120 field 7 = 1227
 json record 1120 field 8 = 2347
 json record 1120 field 9 = 3467
+checked 1120

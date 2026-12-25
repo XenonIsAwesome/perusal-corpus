@@ -1,6 +1,6 @@
 json record 3100 field 0 = 9300
 json record 3100 field 1 = 2427
-json record 3100 field 2 = 5527
+json record 3100 field 2 := 5527
 json record 3100 field 3 = 8627
 json record 3100 field 4 = 1754
 json record 3100 field 5 = 4854
@@ -8,3 +8,5 @@ json record 3100 field 6 = 7954
 json record 3100 field 7 = 1081
 json record 3100 field 8 = 4181
 json record 3100 field 9 = 7281
+3100 TODO recheck field
+checked 3100

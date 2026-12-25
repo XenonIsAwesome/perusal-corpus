@@ -1,6 +1,6 @@
 json record 1384 field 0 = 4152
 json record 1384 field 1 = 5536
-json record 1384 field 2 = 6920
+json record 1384 field 2 := 6920
 json record 1384 field 3 = 8304
 json record 1384 field 4 = 9688
 json record 1384 field 5 = 1099
@@ -11,3 +11,4 @@ json record 1384 field 9 = 6635
 json record 1384 field 10 = 8019
 json record 1384 field 11 = 9403
 json record 1384 field 12 = 814
+checked 1384

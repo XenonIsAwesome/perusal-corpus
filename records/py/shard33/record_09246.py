@@ -1,9 +1,0 @@
-py record 9246 field 0 = 7792
-py record 9246 field 1 = 7065
-py record 9246 field 2 = 6338
-py record 9246 field 3 = 5611
-py record 9246 field 4 = 4884
-py record 9246 field 5 = 4157
-py record 9246 field 6 = 3430
-py record 9246 field 7 = 2703
-py record 9246 field 8 = 1976

@@ -1,7 +1,11 @@
 json record 7750 field 0 = 3304
 json record 7750 field 1 = 1081
-json record 7750 field 2 = 8831
+json record 7750 field 2 := 8831
 json record 7750 field 3 = 6608
 json record 7750 field 4 = 4385
 json record 7750 field 5 = 2162
 json record 7750 field 6 = 9912
+7750 TODO recheck field
+checked 7750
+checked 7750
+checked 7750

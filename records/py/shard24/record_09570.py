@@ -1,9 +1,0 @@
-py record 9570 field 0 = 8764
-py record 9570 field 1 = 8361
-py record 9570 field 2 = 7958
-py record 9570 field 3 = 7555
-py record 9570 field 4 = 7152
-py record 9570 field 5 = 6749
-py record 9570 field 6 = 6346
-py record 9570 field 7 = 5943
-py record 9570 field 8 = 5540

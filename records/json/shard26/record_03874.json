@@ -1,6 +1,6 @@
 json record 3874 field 0 = 1649
 json record 3874 field 1 = 5523
-json record 3874 field 2 = 9397
+json record 3874 field 2 := 9397
 json record 3874 field 3 = 3298
 json record 3874 field 4 = 7172
 json record 3874 field 5 = 1073
@@ -8,3 +8,6 @@ json record 3874 field 6 = 4947
 json record 3874 field 7 = 8821
 json record 3874 field 8 = 2722
 json record 3874 field 9 = 6596
+checked 3874
+checked 3874
+checked 3874

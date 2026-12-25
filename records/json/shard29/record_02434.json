@@ -1,6 +1,6 @@
 json record 2434 field 0 = 7302
 json record 2434 field 1 = 9736
-json record 2434 field 2 = 2197
+json record 2434 field 2 := 2197
 json record 2434 field 3 = 4631
 json record 2434 field 4 = 7065
 json record 2434 field 5 = 9499
@@ -8,3 +8,6 @@ json record 2434 field 6 = 1960
 json record 2434 field 7 = 4394
 json record 2434 field 8 = 6828
 json record 2434 field 9 = 9262
+checked 2434
+checked 2434
+checked 2434

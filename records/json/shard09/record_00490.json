@@ -1,6 +1,6 @@
 json record 490 field 0 = 1470
 json record 490 field 1 = 1960
-json record 490 field 2 = 2450
+json record 490 field 2 := 2450
 json record 490 field 3 = 2940
 json record 490 field 4 = 3430
 json record 490 field 5 = 3920
@@ -8,3 +8,6 @@ json record 490 field 6 = 4410
 json record 490 field 7 = 4900
 json record 490 field 8 = 5390
 json record 490 field 9 = 5880
+checked 490
+checked 490
+checked 490

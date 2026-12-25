@@ -1,6 +1,6 @@
 json record 6676 field 0 = 82
 json record 6676 field 1 = 6758
-json record 6676 field 2 = 3461
+json record 6676 field 2 := 3461
 json record 6676 field 3 = 164
 json record 6676 field 4 = 6840
 json record 6676 field 5 = 3543
@@ -11,3 +11,4 @@ json record 6676 field 9 = 328
 json record 6676 field 10 = 7004
 json record 6676 field 11 = 3707
 json record 6676 field 12 = 410
+checked 6676

@@ -1,6 +1,6 @@
 json record 6280 field 0 = 8867
 json record 6280 field 1 = 5174
-json record 6280 field 2 = 1481
+json record 6280 field 2 := 1481
 json record 6280 field 3 = 7761
 json record 6280 field 4 = 4068
 json record 6280 field 5 = 375
@@ -11,3 +11,4 @@ json record 6280 field 9 = 5549
 json record 6280 field 10 = 1856
 json record 6280 field 11 = 8136
 json record 6280 field 12 = 4443
+checked 6280

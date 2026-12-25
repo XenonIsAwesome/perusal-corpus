@@ -1,6 +1,6 @@
 json record 5434 field 0 = 6329
 json record 5434 field 1 = 1790
-json record 5434 field 2 = 7224
+json record 5434 field 2 := 7224
 json record 5434 field 3 = 2685
 json record 5434 field 4 = 8119
 json record 5434 field 5 = 3580
@@ -11,3 +11,6 @@ json record 5434 field 9 = 5370
 json record 5434 field 10 = 831
 json record 5434 field 11 = 6265
 json record 5434 field 12 = 1726
+checked 5434
+checked 5434
+checked 5434

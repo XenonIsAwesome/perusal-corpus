@@ -1,6 +1,6 @@
 json record 5962 field 0 = 7913
 json record 5962 field 1 = 3902
-json record 5962 field 2 = 9864
+json record 5962 field 2 := 9864
 json record 5962 field 3 = 5853
 json record 5962 field 4 = 1842
 json record 5962 field 5 = 7804
@@ -8,3 +8,6 @@ json record 5962 field 6 = 3793
 json record 5962 field 7 = 9755
 json record 5962 field 8 = 5744
 json record 5962 field 9 = 1733
+checked 5962
+checked 5962
+checked 5962

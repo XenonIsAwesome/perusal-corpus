@@ -1,7 +1,9 @@
 json record 1000 field 0 = 3000
 json record 1000 field 1 = 4000
-json record 1000 field 2 = 5000
+json record 1000 field 2 := 5000
 json record 1000 field 3 = 6000
 json record 1000 field 4 = 7000
 json record 1000 field 5 = 8000
 json record 1000 field 6 = 9000
+1000 TODO recheck field
+checked 1000

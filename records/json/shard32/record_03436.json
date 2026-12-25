@@ -1,6 +1,6 @@
 json record 3436 field 0 = 335
 json record 3436 field 1 = 3771
-json record 3436 field 2 = 7207
+json record 3436 field 2 := 7207
 json record 3436 field 3 = 670
 json record 3436 field 4 = 4106
 json record 3436 field 5 = 7542
@@ -11,3 +11,4 @@ json record 3436 field 9 = 1340
 json record 3436 field 10 = 4776
 json record 3436 field 11 = 8212
 json record 3436 field 12 = 1675
+checked 3436

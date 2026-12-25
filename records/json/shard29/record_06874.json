@@ -1,6 +1,6 @@
 json record 6874 field 0 = 676
 json record 6874 field 1 = 7550
-json record 6874 field 2 = 4451
+json record 6874 field 2 := 4451
 json record 6874 field 3 = 1352
 json record 6874 field 4 = 8226
 json record 6874 field 5 = 5127
@@ -11,3 +11,6 @@ json record 6874 field 9 = 2704
 json record 6874 field 10 = 9578
 json record 6874 field 11 = 6479
 json record 6874 field 12 = 3380
+checked 6874
+checked 6874
+checked 6874

@@ -1,7 +1,8 @@
 json record 4888 field 0 = 4691
 json record 4888 field 1 = 9579
-json record 4888 field 2 = 4494
+json record 4888 field 2 := 4494
 json record 4888 field 3 = 9382
 json record 4888 field 4 = 4297
 json record 4888 field 5 = 9185
 json record 4888 field 6 = 4100
+checked 4888

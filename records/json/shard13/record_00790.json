@@ -1,6 +1,6 @@
 json record 790 field 0 = 2370
 json record 790 field 1 = 3160
-json record 790 field 2 = 3950
+json record 790 field 2 := 3950
 json record 790 field 3 = 4740
 json record 790 field 4 = 5530
 json record 790 field 5 = 6320
@@ -11,3 +11,6 @@ json record 790 field 9 = 9480
 json record 790 field 10 = 297
 json record 790 field 11 = 1087
 json record 790 field 12 = 1877
+checked 790
+checked 790
+checked 790

@@ -1,6 +1,6 @@
 json record 3688 field 0 = 1091
 json record 3688 field 1 = 4779
-json record 3688 field 2 = 8467
+json record 3688 field 2 := 8467
 json record 3688 field 3 = 2182
 json record 3688 field 4 = 5870
 json record 3688 field 5 = 9558
@@ -11,3 +11,4 @@ json record 3688 field 9 = 4364
 json record 3688 field 10 = 8052
 json record 3688 field 11 = 1767
 json record 3688 field 12 = 5455
+checked 3688

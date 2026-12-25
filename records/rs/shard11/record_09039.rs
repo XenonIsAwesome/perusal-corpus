@@ -1,9 +1,0 @@
-rs record 9039 field 0 = 7171
-rs record 9039 field 1 = 6237
-rs record 9039 field 2 = 5303
-rs record 9039 field 3 = 4369
-rs record 9039 field 4 = 3435
-rs record 9039 field 5 = 2501
-rs record 9039 field 6 = 1567
-rs record 9039 field 7 = 633
-rs record 9039 field 8 = 9672

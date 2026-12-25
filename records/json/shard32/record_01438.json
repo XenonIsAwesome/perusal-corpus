@@ -1,6 +1,6 @@
 json record 1438 field 0 = 4314
 json record 1438 field 1 = 5752
-json record 1438 field 2 = 7190
+json record 1438 field 2 := 7190
 json record 1438 field 3 = 8628
 json record 1438 field 4 = 93
 json record 1438 field 5 = 1531
@@ -11,3 +11,6 @@ json record 1438 field 9 = 7283
 json record 1438 field 10 = 8721
 json record 1438 field 11 = 186
 json record 1438 field 12 = 1624
+checked 1438
+checked 1438
+checked 1438

@@ -1,6 +1,6 @@
 json record 5944 field 0 = 7859
 json record 5944 field 1 = 3830
-json record 5944 field 2 = 9774
+json record 5944 field 2 := 9774
 json record 5944 field 3 = 5745
 json record 5944 field 4 = 1716
 json record 5944 field 5 = 7660
@@ -8,3 +8,4 @@ json record 5944 field 6 = 3631
 json record 5944 field 7 = 9575
 json record 5944 field 8 = 5546
 json record 5944 field 9 = 1517
+checked 5944

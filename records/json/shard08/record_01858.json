@@ -1,6 +1,6 @@
 json record 1858 field 0 = 5574
 json record 1858 field 1 = 7432
-json record 1858 field 2 = 9290
+json record 1858 field 2 := 9290
 json record 1858 field 3 = 1175
 json record 1858 field 4 = 3033
 json record 1858 field 5 = 4891
@@ -8,3 +8,6 @@ json record 1858 field 6 = 6749
 json record 1858 field 7 = 8607
 json record 1858 field 8 = 492
 json record 1858 field 9 = 2350
+checked 1858
+checked 1858
+checked 1858

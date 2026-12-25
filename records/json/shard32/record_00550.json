@@ -1,7 +1,11 @@
 json record 550 field 0 = 1650
 json record 550 field 1 = 2200
-json record 550 field 2 = 2750
+json record 550 field 2 := 2750
 json record 550 field 3 = 3300
 json record 550 field 4 = 3850
 json record 550 field 5 = 4400
 json record 550 field 6 = 4950
+550 TODO recheck field
+checked 550
+checked 550
+checked 550

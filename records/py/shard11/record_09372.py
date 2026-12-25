@@ -1,9 +1,0 @@
-py record 9372 field 0 = 8170
-py record 9372 field 1 = 7569
-py record 9372 field 2 = 6968
-py record 9372 field 3 = 6367
-py record 9372 field 4 = 5766
-py record 9372 field 5 = 5165
-py record 9372 field 6 = 4564
-py record 9372 field 7 = 3963
-py record 9372 field 8 = 3362

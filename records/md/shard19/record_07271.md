@@ -1,6 +1,6 @@
 md record 7271 field 0 = 1867
 md record 7271 field 1 = 9138
-md record 7271 field 2 = 6436
+md record 7271 field 2 := 6436
 md record 7271 field 3 = 3734
 md record 7271 field 4 = 1032
 md record 7271 field 5 = 8303
@@ -12,3 +12,7 @@ md record 7271 field 10 = 4766
 md record 7271 field 11 = 2064
 md record 7271 field 12 = 9335
 md record 7271 field 13 = 6633
+checked 7271
+checked 7271
+checked 7271
+checked 7271

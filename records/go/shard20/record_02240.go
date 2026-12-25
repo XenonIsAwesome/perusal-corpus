@@ -1,6 +1,6 @@
 go record 2240 field 0 = 6720
 go record 2240 field 1 = 8960
-go record 2240 field 2 = 1227
+go record 2240 field 2 := 1227
 go record 2240 field 3 = 3467
 go record 2240 field 4 = 5707
 go record 2240 field 5 = 7947
@@ -12,3 +12,4 @@ go record 2240 field 10 = 9174
 go record 2240 field 11 = 1441
 go record 2240 field 12 = 3681
 go record 2240 field 13 = 5921
+checked 2240

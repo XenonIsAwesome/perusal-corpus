@@ -1,6 +1,6 @@
 json record 3586 field 0 = 785
 json record 3586 field 1 = 4371
-json record 3586 field 2 = 7957
+json record 3586 field 2 := 7957
 json record 3586 field 3 = 1570
 json record 3586 field 4 = 5156
 json record 3586 field 5 = 8742
@@ -8,3 +8,6 @@ json record 3586 field 6 = 2355
 json record 3586 field 7 = 5941
 json record 3586 field 8 = 9527
 json record 3586 field 9 = 3140
+checked 3586
+checked 3586
+checked 3586

@@ -1,6 +1,6 @@
 json record 1696 field 0 = 5088
 json record 1696 field 1 = 6784
-json record 1696 field 2 = 8480
+json record 1696 field 2 := 8480
 json record 1696 field 3 = 203
 json record 1696 field 4 = 1899
 json record 1696 field 5 = 3595
@@ -8,3 +8,4 @@ json record 1696 field 6 = 5291
 json record 1696 field 7 = 6987
 json record 1696 field 8 = 8683
 json record 1696 field 9 = 406
+checked 1696

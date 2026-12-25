@@ -1,6 +1,6 @@
 json record 7486 field 0 = 2512
 json record 7486 field 1 = 25
-json record 7486 field 2 = 7511
+json record 7486 field 2 := 7511
 json record 7486 field 3 = 5024
 json record 7486 field 4 = 2537
 json record 7486 field 5 = 50
@@ -11,3 +11,6 @@ json record 7486 field 9 = 75
 json record 7486 field 10 = 7561
 json record 7486 field 11 = 5074
 json record 7486 field 12 = 2587
+checked 7486
+checked 7486
+checked 7486

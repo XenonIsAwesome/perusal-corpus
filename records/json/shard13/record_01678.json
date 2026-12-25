@@ -1,6 +1,6 @@
 json record 1678 field 0 = 5034
 json record 1678 field 1 = 6712
-json record 1678 field 2 = 8390
+json record 1678 field 2 := 8390
 json record 1678 field 3 = 95
 json record 1678 field 4 = 1773
 json record 1678 field 5 = 3451
@@ -8,3 +8,6 @@ json record 1678 field 6 = 5129
 json record 1678 field 7 = 6807
 json record 1678 field 8 = 8485
 json record 1678 field 9 = 190
+checked 1678
+checked 1678
+checked 1678

@@ -1,7 +1,11 @@
 json record 6850 field 0 = 604
 json record 6850 field 1 = 7454
-json record 6850 field 2 = 4331
+json record 6850 field 2 := 4331
 json record 6850 field 3 = 1208
 json record 6850 field 4 = 8058
 json record 6850 field 5 = 4935
 json record 6850 field 6 = 1812
+6850 TODO recheck field
+checked 6850
+checked 6850
+checked 6850

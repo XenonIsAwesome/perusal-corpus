@@ -1,6 +1,6 @@
 json record 6232 field 0 = 8723
 json record 6232 field 1 = 4982
-json record 6232 field 2 = 1241
+json record 6232 field 2 := 1241
 json record 6232 field 3 = 7473
 json record 6232 field 4 = 3732
 json record 6232 field 5 = 9964
@@ -8,3 +8,4 @@ json record 6232 field 6 = 6223
 json record 6232 field 7 = 2482
 json record 6232 field 8 = 8714
 json record 6232 field 9 = 4973
+checked 6232

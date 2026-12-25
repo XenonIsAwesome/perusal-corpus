@@ -1,6 +1,6 @@
 json record 6808 field 0 = 478
 json record 6808 field 1 = 7286
-json record 6808 field 2 = 4121
+json record 6808 field 2 := 4121
 json record 6808 field 3 = 956
 json record 6808 field 4 = 7764
 json record 6808 field 5 = 4599
@@ -8,3 +8,4 @@ json record 6808 field 6 = 1434
 json record 6808 field 7 = 8242
 json record 6808 field 8 = 5077
 json record 6808 field 9 = 1912
+checked 6808

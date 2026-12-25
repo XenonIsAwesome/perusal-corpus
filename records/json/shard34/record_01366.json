@@ -1,6 +1,6 @@
 json record 1366 field 0 = 4098
 json record 1366 field 1 = 5464
-json record 1366 field 2 = 6830
+json record 1366 field 2 := 6830
 json record 1366 field 3 = 8196
 json record 1366 field 4 = 9562
 json record 1366 field 5 = 955
@@ -11,3 +11,6 @@ json record 1366 field 9 = 6419
 json record 1366 field 10 = 7785
 json record 1366 field 11 = 9151
 json record 1366 field 12 = 544
+checked 1366
+checked 1366
+checked 1366

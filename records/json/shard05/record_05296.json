@@ -1,6 +1,6 @@
 json record 5296 field 0 = 5915
 json record 5296 field 1 = 1238
-json record 5296 field 2 = 6534
+json record 5296 field 2 := 6534
 json record 5296 field 3 = 1857
 json record 5296 field 4 = 7153
 json record 5296 field 5 = 2476
@@ -8,3 +8,4 @@ json record 5296 field 6 = 7772
 json record 5296 field 7 = 3095
 json record 5296 field 8 = 8391
 json record 5296 field 9 = 3714
+checked 5296

@@ -1,6 +1,6 @@
 json record 4378 field 0 = 3161
 json record 4378 field 1 = 7539
-json record 4378 field 2 = 1944
+json record 4378 field 2 := 1944
 json record 4378 field 3 = 6322
 json record 4378 field 4 = 727
 json record 4378 field 5 = 5105
@@ -8,3 +8,6 @@ json record 4378 field 6 = 9483
 json record 4378 field 7 = 3888
 json record 4378 field 8 = 8266
 json record 4378 field 9 = 2671
+checked 4378
+checked 4378
+checked 4378

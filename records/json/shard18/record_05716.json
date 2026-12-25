@@ -1,7 +1,8 @@
 json record 5716 field 0 = 7175
 json record 5716 field 1 = 2918
-json record 5716 field 2 = 8634
+json record 5716 field 2 := 8634
 json record 5716 field 3 = 4377
 json record 5716 field 4 = 120
 json record 5716 field 5 = 5836
 json record 5716 field 6 = 1579
+checked 5716

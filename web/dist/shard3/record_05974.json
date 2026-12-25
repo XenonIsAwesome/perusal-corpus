@@ -1,6 +1,6 @@
 json record 5974 field 0 = 7949
 json record 5974 field 1 = 3950
-json record 5974 field 2 = 9924
+json record 5974 field 2 := 9924
 json record 5974 field 3 = 5925
 json record 5974 field 4 = 1926
 json record 5974 field 5 = 7900
@@ -11,3 +11,6 @@ json record 5974 field 9 = 1877
 json record 5974 field 10 = 7851
 json record 5974 field 11 = 3852
 json record 5974 field 12 = 9826
+checked 5974
+checked 5974
+checked 5974

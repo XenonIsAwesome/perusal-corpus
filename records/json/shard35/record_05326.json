@@ -1,6 +1,6 @@
 json record 5326 field 0 = 6005
 json record 5326 field 1 = 1358
-json record 5326 field 2 = 6684
+json record 5326 field 2 := 6684
 json record 5326 field 3 = 2037
 json record 5326 field 4 = 7363
 json record 5326 field 5 = 2716
@@ -11,3 +11,6 @@ json record 5326 field 9 = 4074
 json record 5326 field 10 = 9400
 json record 5326 field 11 = 4753
 json record 5326 field 12 = 106
+checked 5326
+checked 5326
+checked 5326

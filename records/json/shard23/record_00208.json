@@ -1,7 +1,8 @@
 json record 208 field 0 = 624
 json record 208 field 1 = 832
-json record 208 field 2 = 1040
+json record 208 field 2 := 1040
 json record 208 field 3 = 1248
 json record 208 field 4 = 1456
 json record 208 field 5 = 1664
 json record 208 field 6 = 1872
+checked 208

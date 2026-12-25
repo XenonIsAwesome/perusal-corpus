@@ -1,6 +1,6 @@
 json record 4570 field 0 = 3737
 json record 4570 field 1 = 8307
-json record 4570 field 2 = 2904
+json record 4570 field 2 := 2904
 json record 4570 field 3 = 7474
 json record 4570 field 4 = 2071
 json record 4570 field 5 = 6641
@@ -11,3 +11,6 @@ json record 4570 field 9 = 4975
 json record 4570 field 10 = 9545
 json record 4570 field 11 = 4142
 json record 4570 field 12 = 8712
+checked 4570
+checked 4570
+checked 4570

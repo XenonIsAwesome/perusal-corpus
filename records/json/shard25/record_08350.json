@@ -1,6 +1,6 @@
 json record 8350 field 0 = 5104
 json record 8350 field 1 = 3481
-json record 8350 field 2 = 1858
+json record 8350 field 2 := 1858
 json record 8350 field 3 = 235
 json record 8350 field 4 = 8585
 json record 8350 field 5 = 6962
@@ -11,3 +11,7 @@ json record 8350 field 9 = 470
 json record 8350 field 10 = 8820
 json record 8350 field 11 = 7197
 json record 8350 field 12 = 5574
+8350 TODO recheck field
+checked 8350
+checked 8350
+checked 8350

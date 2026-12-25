@@ -1,7 +1,8 @@
 json record 7660 field 0 = 3034
 json record 7660 field 1 = 721
-json record 7660 field 2 = 8381
+json record 7660 field 2 := 8381
 json record 7660 field 3 = 6068
 json record 7660 field 4 = 3755
 json record 7660 field 5 = 1442
 json record 7660 field 6 = 9102
+checked 7660

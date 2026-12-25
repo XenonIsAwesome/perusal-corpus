@@ -1,6 +1,6 @@
 json record 2842 field 0 = 8526
 json record 2842 field 1 = 1395
-json record 2842 field 2 = 4237
+json record 2842 field 2 := 4237
 json record 2842 field 3 = 7079
 json record 2842 field 4 = 9921
 json record 2842 field 5 = 2790
@@ -11,3 +11,6 @@ json record 2842 field 9 = 4185
 json record 2842 field 10 = 7027
 json record 2842 field 11 = 9869
 json record 2842 field 12 = 2738
+checked 2842
+checked 2842
+checked 2842

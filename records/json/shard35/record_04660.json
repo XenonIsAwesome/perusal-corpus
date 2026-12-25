@@ -1,6 +1,6 @@
 json record 4660 field 0 = 4007
 json record 4660 field 1 = 8667
-json record 4660 field 2 = 3354
+json record 4660 field 2 := 3354
 json record 4660 field 3 = 8014
 json record 4660 field 4 = 2701
 json record 4660 field 5 = 7361
@@ -11,3 +11,4 @@ json record 4660 field 9 = 6055
 json record 4660 field 10 = 742
 json record 4660 field 11 = 5402
 json record 4660 field 12 = 89
+checked 4660

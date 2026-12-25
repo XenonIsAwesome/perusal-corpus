@@ -1,6 +1,6 @@
 json record 4144 field 0 = 2459
 json record 4144 field 1 = 6603
-json record 4144 field 2 = 774
+json record 4144 field 2 := 774
 json record 4144 field 3 = 4918
 json record 4144 field 4 = 9062
 json record 4144 field 5 = 3233
@@ -8,3 +8,4 @@ json record 4144 field 6 = 7377
 json record 4144 field 7 = 1548
 json record 4144 field 8 = 5692
 json record 4144 field 9 = 9836
+checked 4144

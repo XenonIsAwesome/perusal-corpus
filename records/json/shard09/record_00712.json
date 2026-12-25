@@ -1,7 +1,8 @@
 json record 712 field 0 = 2136
 json record 712 field 1 = 2848
-json record 712 field 2 = 3560
+json record 712 field 2 := 3560
 json record 712 field 3 = 4272
 json record 712 field 4 = 4984
 json record 712 field 5 = 5696
 json record 712 field 6 = 6408
+checked 712

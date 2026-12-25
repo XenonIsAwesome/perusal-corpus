@@ -1,9 +1,0 @@
-py record 9444 field 0 = 8386
-py record 9444 field 1 = 7857
-py record 9444 field 2 = 7328
-py record 9444 field 3 = 6799
-py record 9444 field 4 = 6270
-py record 9444 field 5 = 5741
-py record 9444 field 6 = 5212
-py record 9444 field 7 = 4683
-py record 9444 field 8 = 4154

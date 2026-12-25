@@ -1,6 +1,6 @@
 json record 6772 field 0 = 370
 json record 6772 field 1 = 7142
-json record 6772 field 2 = 3941
+json record 6772 field 2 := 3941
 json record 6772 field 3 = 740
 json record 6772 field 4 = 7512
 json record 6772 field 5 = 4311
@@ -8,3 +8,4 @@ json record 6772 field 6 = 1110
 json record 6772 field 7 = 7882
 json record 6772 field 8 = 4681
 json record 6772 field 9 = 1480
+checked 6772

@@ -1,9 +1,0 @@
-rs record 9561 field 0 = 8737
-rs record 9561 field 1 = 8325
-rs record 9561 field 2 = 7913
-rs record 9561 field 3 = 7501
-rs record 9561 field 4 = 7089
-rs record 9561 field 5 = 6677
-rs record 9561 field 6 = 6265
-rs record 9561 field 7 = 5853
-rs record 9561 field 8 = 5441

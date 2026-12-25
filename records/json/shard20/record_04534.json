@@ -1,6 +1,6 @@
 json record 4534 field 0 = 3629
 json record 4534 field 1 = 8163
-json record 4534 field 2 = 2724
+json record 4534 field 2 := 2724
 json record 4534 field 3 = 7258
 json record 4534 field 4 = 1819
 json record 4534 field 5 = 6353
@@ -11,3 +11,6 @@ json record 4534 field 9 = 4543
 json record 4534 field 10 = 9077
 json record 4534 field 11 = 3638
 json record 4534 field 12 = 8172
+checked 4534
+checked 4534
+checked 4534

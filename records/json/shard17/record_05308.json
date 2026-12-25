@@ -1,6 +1,6 @@
 json record 5308 field 0 = 5951
 json record 5308 field 1 = 1286
-json record 5308 field 2 = 6594
+json record 5308 field 2 := 6594
 json record 5308 field 3 = 1929
 json record 5308 field 4 = 7237
 json record 5308 field 5 = 2572
@@ -11,3 +11,4 @@ json record 5308 field 9 = 3858
 json record 5308 field 10 = 9166
 json record 5308 field 11 = 4501
 json record 5308 field 12 = 9809
+checked 5308

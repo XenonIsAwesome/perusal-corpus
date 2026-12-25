@@ -1,6 +1,6 @@
 go record 7136 field 0 = 1462
 go record 7136 field 1 = 8598
-go record 7136 field 2 = 5761
+go record 7136 field 2 := 5761
 go record 7136 field 3 = 2924
 go record 7136 field 4 = 87
 go record 7136 field 5 = 7223
@@ -12,3 +12,4 @@ go record 7136 field 10 = 3011
 go record 7136 field 11 = 174
 go record 7136 field 12 = 7310
 go record 7136 field 13 = 4473
+checked 7136

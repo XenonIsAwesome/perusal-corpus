@@ -1,7 +1,10 @@
 json record 3322 field 0 = 9966
 json record 3322 field 1 = 3315
-json record 3322 field 2 = 6637
+json record 3322 field 2 := 6637
 json record 3322 field 3 = 9959
 json record 3322 field 4 = 3308
 json record 3322 field 5 = 6630
 json record 3322 field 6 = 9952
+checked 3322
+checked 3322
+checked 3322

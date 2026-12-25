@@ -1,7 +1,10 @@
 json record 8074 field 0 = 4276
 json record 8074 field 1 = 2377
-json record 8074 field 2 = 478
+json record 8074 field 2 := 478
 json record 8074 field 3 = 8552
 json record 8074 field 4 = 6653
 json record 8074 field 5 = 4754
 json record 8074 field 6 = 2855
+checked 8074
+checked 8074
+checked 8074

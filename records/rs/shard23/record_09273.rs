@@ -1,9 +1,0 @@
-rs record 9273 field 0 = 7873
-rs record 9273 field 1 = 7173
-rs record 9273 field 2 = 6473
-rs record 9273 field 3 = 5773
-rs record 9273 field 4 = 5073
-rs record 9273 field 5 = 4373
-rs record 9273 field 6 = 3673
-rs record 9273 field 7 = 2973
-rs record 9273 field 8 = 2273

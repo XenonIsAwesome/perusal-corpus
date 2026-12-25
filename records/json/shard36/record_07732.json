@@ -1,7 +1,8 @@
 json record 7732 field 0 = 3250
 json record 7732 field 1 = 1009
-json record 7732 field 2 = 8741
+json record 7732 field 2 := 8741
 json record 7732 field 3 = 6500
 json record 7732 field 4 = 4259
 json record 7732 field 5 = 2018
 json record 7732 field 6 = 9750
+checked 7732

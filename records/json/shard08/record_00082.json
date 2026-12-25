@@ -1,7 +1,10 @@
 json record 82 field 0 = 246
 json record 82 field 1 = 328
-json record 82 field 2 = 410
+json record 82 field 2 := 410
 json record 82 field 3 = 492
 json record 82 field 4 = 574
 json record 82 field 5 = 656
 json record 82 field 6 = 738
+checked 82
+checked 82
+checked 82

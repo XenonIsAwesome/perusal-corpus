@@ -1,6 +1,6 @@
 json record 3568 field 0 = 731
 json record 3568 field 1 = 4299
-json record 3568 field 2 = 7867
+json record 3568 field 2 := 7867
 json record 3568 field 3 = 1462
 json record 3568 field 4 = 5030
 json record 3568 field 5 = 8598
@@ -8,3 +8,4 @@ json record 3568 field 6 = 2193
 json record 3568 field 7 = 5761
 json record 3568 field 8 = 9329
 json record 3568 field 9 = 2924
+checked 3568

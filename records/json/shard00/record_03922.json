@@ -1,6 +1,6 @@
 json record 3922 field 0 = 1793
 json record 3922 field 1 = 5715
-json record 3922 field 2 = 9637
+json record 3922 field 2 := 9637
 json record 3922 field 3 = 3586
 json record 3922 field 4 = 7508
 json record 3922 field 5 = 1457
@@ -11,3 +11,6 @@ json record 3922 field 9 = 7172
 json record 3922 field 10 = 1121
 json record 3922 field 11 = 5043
 json record 3922 field 12 = 8965
+checked 3922
+checked 3922
+checked 3922

@@ -1,6 +1,6 @@
 json record 6520 field 0 = 9587
 json record 6520 field 1 = 6134
-json record 6520 field 2 = 2681
+json record 6520 field 2 := 2681
 json record 6520 field 3 = 9201
 json record 6520 field 4 = 5748
 json record 6520 field 5 = 2295
@@ -8,3 +8,4 @@ json record 6520 field 6 = 8815
 json record 6520 field 7 = 5362
 json record 6520 field 8 = 1909
 json record 6520 field 9 = 8429
+checked 6520

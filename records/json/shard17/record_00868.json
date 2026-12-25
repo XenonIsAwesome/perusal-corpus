@@ -1,6 +1,6 @@
 json record 868 field 0 = 2604
 json record 868 field 1 = 3472
-json record 868 field 2 = 4340
+json record 868 field 2 := 4340
 json record 868 field 3 = 5208
 json record 868 field 4 = 6076
 json record 868 field 5 = 6944
@@ -8,3 +8,4 @@ json record 868 field 6 = 7812
 json record 868 field 7 = 8680
 json record 868 field 8 = 9548
 json record 868 field 9 = 443
+checked 868

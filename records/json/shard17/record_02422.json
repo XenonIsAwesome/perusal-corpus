@@ -1,7 +1,10 @@
 json record 2422 field 0 = 7266
 json record 2422 field 1 = 9688
-json record 2422 field 2 = 2137
+json record 2422 field 2 := 2137
 json record 2422 field 3 = 4559
 json record 2422 field 4 = 6981
 json record 2422 field 5 = 9403
 json record 2422 field 6 = 1852
+checked 2422
+checked 2422
+checked 2422

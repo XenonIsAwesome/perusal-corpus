@@ -1,6 +1,6 @@
 json record 4774 field 0 = 4349
 json record 4774 field 1 = 9123
-json record 4774 field 2 = 3924
+json record 4774 field 2 := 3924
 json record 4774 field 3 = 8698
 json record 4774 field 4 = 3499
 json record 4774 field 5 = 8273
@@ -8,3 +8,6 @@ json record 4774 field 6 = 3074
 json record 4774 field 7 = 7848
 json record 4774 field 8 = 2649
 json record 4774 field 9 = 7423
+checked 4774
+checked 4774
+checked 4774

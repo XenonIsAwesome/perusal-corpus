@@ -1,9 +1,0 @@
-py record 9048 field 0 = 7198
-py record 9048 field 1 = 6273
-py record 9048 field 2 = 5348
-py record 9048 field 3 = 4423
-py record 9048 field 4 = 3498
-py record 9048 field 5 = 2573
-py record 9048 field 6 = 1648
-py record 9048 field 7 = 723
-py record 9048 field 8 = 9771

@@ -1,7 +1,8 @@
 json record 1828 field 0 = 5484
 json record 1828 field 1 = 7312
-json record 1828 field 2 = 9140
+json record 1828 field 2 := 9140
 json record 1828 field 3 = 995
 json record 1828 field 4 = 2823
 json record 1828 field 5 = 4651
 json record 1828 field 6 = 6479
+checked 1828
