@@ -15,6 +15,9 @@ class TrackerTest(unittest.TestCase):
     def test_delivered_is_never_stuck(self):
         self.assertFalse(is_stuck(Scan("A1", "delivered", 0), now=10**9))
 
+    def test_stuck_at_the_limit(self):
+        self.assertTrue(is_stuck(Scan("A1", "in_transit", 0), now=72 * 3600))
+
 
 if __name__ == "__main__":
     unittest.main()
