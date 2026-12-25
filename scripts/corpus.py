@@ -236,6 +236,10 @@ def plan(forge, wanted):
     after = {"advance": "push new commits", "force": "force-push", "merge": "merge", "ff": "fast-forward merge",
              "close": "close"}
     print(f"dry run against {where}: nothing is written")
+    print(f"always: push {scenarios.TRUNK}; re-apply missing labels, assignee, comments, replies and CI statuses")
+    if not forge or forge.name == "gitlab":
+        print("GitLab: create the project (private) and its main from origin/main if missing; turn Auto DevOps "
+              "and source-branch removal off")
     for r in wanted:
         info = existing.get(r.branch)
         steps = [] if info else [f"push {r.branch}", f"open against {r.base}" + (" as a draft" if r.draft else ""),
@@ -300,6 +304,7 @@ def reset(forge, args):
     print("\n".join(specs))
     for r, info, head in restored:
         if info:
+            forge.restore_state(r, info)
             forge.wait_head(info["number"], head.sha) if info["state"] == "open" else None
             forge.sync_ci(r, head.sha)
 
@@ -354,6 +359,8 @@ def activity(forge, args):
     if args.action in ("rerun-ci", "push-more", "force-push", "set-status"):
         request = next((r for r in scenarios.build()[1] if r.slug == args.slug), None)
     if args.action == "rerun-ci" and forge.name == "gitlab":
+        if not request:
+            sys.exit(f"{args.slug} has no CI definition to run again")
         forge.rerun_ci(request, info["head"])
     elif args.action == "rerun-ci":
         # Two pushes: a temporary commit, then the old head again, so workflows run on the canonical head only.
@@ -401,7 +408,7 @@ def verify(forge, args):
     problems = forge.verify([r for r in requests if not only or r.slug in only], anchor)
     print("\n".join(problems) or "verify: the merge requests match the definitions")
     if problems:
-        sys.exit(1)
+        sys.exit(3)     # apart from "the run failed": scripts/gitlab_stack.py tells them apart
 
 
 # ------------------------------------------------------------------------------------------- checks

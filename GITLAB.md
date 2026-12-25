@@ -51,7 +51,8 @@ python3 scripts/corpus.py --forge gitlab verify
 
 `verify` compares each merge request with its definition: state, head, draft, labels, assignee, conflict,
 pipeline state, comments, threads, replies, resolved state, reactions and the second reviewer. It does not count
-duplicates.
+duplicates. It exits 3 when something differs, for example after `activity`; `reset` undoes branches, closed or
+reopened requests and pipelines, but not added comments.
 
 Sign in to Perusal with `perusal-cli auth login gitlab.com --from-cli` (the `glab` login), then
 `perusal-cli review open https://gitlab.com/group/perusal-corpus/-/merge_requests/1`.

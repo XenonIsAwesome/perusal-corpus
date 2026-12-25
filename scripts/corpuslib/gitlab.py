@@ -5,6 +5,7 @@ GITLAB_BOT_TOKEN (optional, the second reviewer). GITLAB.md says what each needs
 """
 
 import hashlib
+import http.client
 import json
 import os
 import re
@@ -20,6 +21,16 @@ from .forge import ForgeError, credential_options, plain
 EMOJI = {"+1": "thumbsup", "-1": "thumbsdown", "laugh": "laughing", "confused": "confused", "heart": "heart",
          "hooray": "tada", "rocket": "rocket", "eyes": "eyes"}
 TERMINAL = ("success", "failed", "canceled", "skipped")
+
+
+class NoRedirect(urllib.request.HTTPRedirectHandler):
+    """A redirect would hand the token to another address and turn a write into a read."""
+
+    def redirect_request(self, *args):
+        return None
+
+
+OPEN = urllib.request.build_opener(NoRedirect).open
 
 
 def quote(text):
@@ -81,11 +92,13 @@ class GitLab:
                      "User-Agent": "perusal-corpus"})
         for attempt in range(attempts):
             try:
-                with urllib.request.urlopen(request, timeout=120) as response:
+                with OPEN(request, timeout=120) as response:
                     text = response.read()
                     return json.loads(text) if text else None
             except urllib.error.HTTPError as error:
                 detail = error.read().decode(errors="replace")[:600]
+                if 300 <= error.code < 400:
+                    detail = f"redirected to {error.headers.get('Location')}; set GITLAB_URL to the final address"
                 # A 429 was not processed, so any call may be repeated; a gateway error may have been.
                 if attempt + 1 < attempts and (error.code == 429 or method == "GET" and error.code in (502, 503, 504)):
                     time.sleep(int(error.headers.get("Retry-After") or 5 * (attempt + 1)))
@@ -93,11 +106,11 @@ class GitLab:
                 failure = ForgeError(f"{method} {path}: HTTP {error.code}: {detail}")
                 failure.status = error.code
                 raise failure
-            except urllib.error.URLError as error:
+            except (OSError, http.client.HTTPException) as error:     # URLError, timeouts, dropped connections
                 if attempt + 1 < attempts and method == "GET":
                     time.sleep(5 * (attempt + 1))
                     continue
-                raise ForgeError(f"{method} {path}: {error.reason}")
+                raise ForgeError(f"{method} {path}: {getattr(error, 'reason', error)}")
 
     def find(self, path):
         """The object, or None if it is not there."""
@@ -169,10 +182,17 @@ class GitLab:
                 "merged": mr["state"] == "merged", "head": mr["sha"], "base": mr["target_branch"]}
 
     def create(self, title, head, base, body, draft):
-        mr = self.api("POST", f"{self.base}/merge_requests", {
-            "source_branch": head, "target_branch": base, "description": body,
-            "title": f"Draft: {title}" if draft else title, "remove_source_branch": False, "squash": False})
-        return self.info(mr)
+        data = {"source_branch": head, "target_branch": base, "description": body,
+                "title": f"Draft: {title}" if draft else title, "remove_source_branch": False, "squash": False}
+        deadline = time.time() + 300
+        while True:
+            try:
+                return self.info(self.api("POST", f"{self.base}/merge_requests", data))
+            except ForgeError as error:
+                # A just-pushed branch is taken in by GitLab in the background.
+                if "does not exist" not in str(error) or time.time() > deadline:
+                    raise
+                time.sleep(3)
 
     def close(self, number):
         self.api("PUT", f"{self.base}/merge_requests/{number}", {"state_event": "close"})
@@ -378,7 +398,10 @@ class GitLab:
         self.set_status(sha, state, name, "set by corpus.py", request.branch)
 
     def sync_ci(self, request, sha):
-        if not sha or not request.ci:
+        if not sha:
+            return
+        if not request.ci:
+            self.drop_pipelines(request, sha)
             return
         now = self.statuses(sha)
         if self.stuck(request, sha, now):
@@ -392,15 +415,31 @@ class GitLab:
         removed and made anew. Removing needs the Owner role."""
         if not now or {state for _, state in request.ci} != {"pending"}:
             return False
+        return self.drop_pipelines(request, sha, keep="pending")
+
+    def drop_pipelines(self, request, sha, keep=None):
+        """Removes the statuses' pipelines of a commit (needs Owner); True if any went."""
         path = f"{self.base}/pipelines"
-        stale = [p for p in self.pages(f"{path}?sha={sha}&source=external") if p["status"] != "pending"]
+        stale = [p for p in self.pages(f"{path}?sha={sha}&source=external") if p["status"] != keep]
         for pipeline in stale:
             try:
                 self.api("DELETE", f"{path}/{pipeline['id']}")
             except ForgeError as error:
-                print(f"  warning: {request.slug} cannot show pending again (needs Owner): {error}")
+                print(f"  warning: {request.slug}: its pipeline cannot be restored (needs Owner): {error}")
                 return False
         return bool(stale)
+
+    def restore_state(self, request, info):
+        """Undoes `activity close` and `reopen`; a merge cannot be undone."""
+        if info["merged"]:
+            return
+        if request.then == "close" and info["state"] == "open":
+            self.wait_pipeline(info["number"], request)
+            self.close(info["number"])
+            info["state"] = "closed"
+        elif request.then != "close" and info["state"] == "closed":
+            self.reopen(info["number"])
+            info["state"] = "open"
 
     def rerun_ci(self, request, sha):
         """Every status goes round again: what a tester watching the request sees as CI running again."""

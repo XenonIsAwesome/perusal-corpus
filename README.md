@@ -96,7 +96,7 @@ python3 scripts/corpus.py status                             # every request wit
 python3 scripts/corpus.py reset                              # branches back to their canonical state
 ```
 
-`reset` restores branches. It does not delete comments, reactions or reviews testers added.
+`reset` restores branches (on GitLab also closed or reopened requests and CI). It does not delete comments, reactions or reviews testers added.
 
 ## Adding a scenario
 
