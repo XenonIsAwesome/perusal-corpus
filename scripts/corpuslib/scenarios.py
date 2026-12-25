@@ -203,7 +203,7 @@ def threads(h, trunk):
         threads=[
             Thread("services/ingest/rates.py", "Below 1 kg `extra` is negative. Is `steps` still 0?",
                    at="steps = (extra + 499) // 500",
-                   replies=["For 0 < extra > -499 it floors to 0, under that it goes negative.",
+                   replies=["For -500 < extra <= 0 it floors to 0; under that it goes negative.",
                             "Then please clamp it with `max(0, ...)`."],
                    reactions=["+1", "eyes"]),
             Thread("services/ingest/rates.py",
@@ -773,6 +773,15 @@ def build():
     h = History()
     trunk = build_trunk(h)
     requests = [make(h, trunk) for make in SCENARIOS]
+    # The target branch moves on after the requests branched off. Their diffs do not change, but CI takes
+    # its workflows from the merge with the target, so this reaches every request.
+    h.ref(TRUNK, on(h, trunk[-1], at(5, 11), "tomas", "ci: let the bot reviewer run again after a push", edit={
+        ".github/workflows/corpus-bot.yml": chain(
+            sub("types: [opened]", "types: [opened, synchronize, reopened]"),
+            sub('          cat > review.json <<JSON\n',
+                '          # One review is enough, however often this runs.\n'
+                '          if gh api "repos/$REPO/pulls/$PR/reviews" --jq \'.[].user.type\' | grep -q Bot; then exit 0; fi\n'
+                '          cat > review.json <<JSON\n'))}))
     for r in requests:
         h.ref(r.branch, r.head)
         if r.base != TRUNK:

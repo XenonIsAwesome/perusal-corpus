@@ -128,7 +128,7 @@ class GitHub:
         except ForgeError as graphql_error:
             # Some sandboxes refuse GraphQL but offer a REST route for this one operation.
             try:
-                self.api("PUT", f"repos/{self.repo}/pulls/{number}/ccr/comments/{comment_id}/resolve")
+                self.api("POST", f"repos/{self.repo}/pulls/{number}/ccr/comments/{comment_id}/resolve")
             except ForgeError:
                 raise graphql_error
 

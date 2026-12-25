@@ -1,0 +1,31 @@
+{
+  "repo": "XenonIsAwesome/perusal-corpus",
+  "pulls": {
+    "small-fix": 1,
+    "threads": 2,
+    "old-side": 3,
+    "renames": 4,
+    "binary-images": 5,
+    "large-files": 6,
+    "huge": 7,
+    "multi-commit": 8,
+    "new-commits": 9,
+    "force-push": 10,
+    "ci-failing": 11,
+    "ci-pending": 12,
+    "ci-running": 13,
+    "ci-canceled": 14,
+    "ci-none": 15,
+    "conflict": 16,
+    "merged": 17,
+    "merged-ff": 18,
+    "closed": 19,
+    "draft-overview": 20,
+    "filters": 21,
+    "edge-files": 22,
+    "markdown": 23,
+    "grouping": 24,
+    "languages": 25,
+    "ai-review": 26
+  }
+}

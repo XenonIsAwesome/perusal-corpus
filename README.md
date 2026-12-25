@@ -11,7 +11,7 @@ real pull requests on that history, one or more for every Perusal feature. All n
 | | |
 | --- | --- |
 | `main` (this branch) | the tooling and these documents; no fake code is developed here |
-| `corpus/trunk` | the fake project's main line |
+| `corpus/trunk` | the fake project's main line (one commit ahead of where the requests branched) |
 | `corpus/pr/<slug>` | the source branch of each request |
 | `corpus/base/<slug>` | target branches of requests that need their own (merged, conflicting, huge, ...) |
 | `fixtures/base/` | the files the trunk is built from |
@@ -50,7 +50,15 @@ will differ, so commit the new `pulls.json` and `FEATURES.md`.
 
 Two things come from GitHub Actions inside the corpus, a few minutes after a request opens: the second
 reviewer's "changes requested" review (on `threads`) and the commit statuses (including the one that stays
-pending). The workflows are part of the fake history (`fixtures/base/.github/workflows/`).
+pending). The workflows are part of the fake history (`fixtures/base/.github/workflows/`). If Actions was off when
+the requests were opened, turn it on and run:
+
+```sh
+for slug in small-fix threads ci-failing ci-pending ci-running ci-canceled; do
+  python3 scripts/corpus.py activity rerun-ci $slug
+done
+python3 scripts/corpus.py recreate    # replies to the bot once its review is there
+```
 
 ## Using it for QA
 
@@ -74,6 +82,7 @@ need something to happen on the host while a review is open:
 ```sh
 python3 scripts/corpus.py activity push-more new-commits     # a new commit
 python3 scripts/corpus.py activity force-push force-push     # replace the tip
+python3 scripts/corpus.py activity rerun-ci ci-failing       # run the workflows again
 python3 scripts/corpus.py activity reply threads             # a new reply
 python3 scripts/corpus.py activity set-status ci-pending success
 python3 scripts/corpus.py activity close closed              # or reopen

@@ -22,7 +22,7 @@ AREAS = {
         ("Filter language: fields, `content ~`, aggregates, `top()`; `filter check/test/suggest`", "`content ~ \"TODO\"`, `top(10, changed)`, `status == \"renamed\"`", ["huge", "filters"]),
         ("Sort tiers, presets (global and project)", "`changed desc, path asc`", ["huge", "filters"]),
         ("Noisy and generated files collapsed; `--exclude-noisy`", "lockfiles, `vendor/`, `dist/`, minified, map, >1 MB, >5,000 changed lines", ["filters", "large-files", "huge"]),
-        ("Whitespace-only files, hide-whitespace toggle, `whitespace`/`meaningful`", "`tracker.py`, `rates.py`; 100 files in huge", ["filters", "huge"]),
+        ("Whitespace-only files, hide-whitespace toggle, `whitespace`/`meaningful`", "`tracker.py` and `rates.py` in filters; about 100 files in huge", ["filters", "huge"]),
         ("Grouping rules, batches, panes and pane layouts; custom rule", "built-in pairs; add the Go rule from `guide files`", ["grouping"]),
         ("Manual groups (Review together), viewed marks, progress, `batch next|back|walk`", "group two shards; mark and unmark", ["grouping", "huge"]),
         ("Tree view with compressed single-child folders", "`packaging/linux/usr/share/...`", ["edge-files", "huge"]),
@@ -128,4 +128,9 @@ def render(requests, repo, numbers):
     unused = {r.slug for r in requests} - covered
     if unknown or unused:
         raise ValueError(f"features.py: unknown {sorted(unknown)}, unused {sorted(unused)}")
+    out += ["", "## Not covered", "",
+            "* Approve and request-changes from the tester: GitHub refuses both on your own request, and every "
+            "request here is opened by the token's owner. Use a second account.",
+            "* `mr request-review` for real: needs a second account.",
+            "* GitLab: the merge requests come in a later ticket."]
     return "\n".join(out) + "\n"
