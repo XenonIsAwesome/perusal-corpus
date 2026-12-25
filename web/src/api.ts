@@ -9,6 +9,7 @@ export async function fetchParcel(base: string, id: string): Promise<Parcel> {
   if (!response.ok) {
     throw new Error(`lookup failed: ${response.status}`);
   }
+  // TODO: validate the shape
   return response.json();
 }
 
