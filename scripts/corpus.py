@@ -4,7 +4,8 @@
     build                 the history in a local bare repository (.build/corpus.git), no network
     check                 build, then verify SHAs against refs.lock, comment anchors and file counts
     lock                  rewrite refs.lock after an intended change
-    recreate              push the branches and open every request that is missing (idempotent)
+    recreate              push the branches and open every request that is missing (idempotent);
+                          --dry-run only says what it would do
     reset [SLUG...]       force the branches back to their canonical final state
     features              rewrite FEATURES.md from corpuslib/features.py and pulls.json
     status                each request with its state and CI
@@ -161,6 +162,8 @@ def discuss(forge, request, number, wait_bot):
 def recreate(forge, args):
     history, requests = build()
     wanted = [r for r in requests if not args.only or r.slug in args.only]
+    if args.dry_run:
+        return plan(forge, wanted)
     forge.prepare(ROOT)
     existing = forge.requests()
     missing = [r for r in wanted if r.branch not in existing]
@@ -214,6 +217,34 @@ def recreate(forge, args):
     write_features(forge.name)
 
 
+def plan(forge, wanted):
+    """What `recreate` would do, from reads only. Without a token, or a project, everything is new."""
+    existing, where = {}, "no credentials: assuming an empty project"
+    if forge:
+        where = forge.web
+        try:
+            existing = forge.requests()
+        except ForgeError as error:
+            if getattr(error, "status", None) != 404:
+                raise
+            print(f"would create the project {forge.repo}")
+    heads = remote_heads(forge) if existing else {}
+    after = {"advance": "push new commits", "force": "force-push", "merge": "merge", "ff": "fast-forward merge",
+             "close": "close"}
+    print(f"dry run against {where}: nothing is written")
+    for r in wanted:
+        info = existing.get(r.branch)
+        steps = [] if info else [f"push {r.branch}", f"open against {r.base}" + (" as a draft" if r.draft else ""),
+                                 f"{len(r.conversation)} comments, {len(r.threads)} threads"]
+        if info is None or info["state"] == "open" and heads.get(r.branch) == r.head.sha:
+            if r.then:
+                steps.append(after[r.then])
+        print(f"{r.slug:<16}" + (f"exists ({forge.url(info['number'])}); " if info else "")
+              + (", ".join(steps) or "nothing to do but check discussion and CI"))
+    print(f"{sum(r.branch not in existing for r in wanted)} requests to open, "
+          f"{sum(r.branch in existing for r in wanted)} already there")
+
+
 def save_pulls(forge, requests, existing):
     numbers = {r.slug: existing[r.branch]["number"] for r in requests if r.branch in existing}
     with open(PULLS if forge.name == "github" else GITLAB_PULLS, "w") as handle:
@@ -231,14 +262,17 @@ def write_features(forge="github"):
     if os.path.exists(path):
         with open(path) as handle:
             data = json.load(handle)
-    text = render(requests, data["repo"], data["pulls"], forge, data.get("web"))
-    # The committed GitLab document names no project; links for yours go next to the build.
-    name = FEATURES[forge]
-    if forge == "gitlab" and data["pulls"]:
-        name = os.path.join(".build", name)
-        os.makedirs(os.path.join(ROOT, ".build"), exist_ok=True)
-    with open(os.path.join(ROOT, name), "w") as handle:
-        handle.write(text)
+    outputs = {FEATURES[forge]: render(requests, data["repo"], data["pulls"], forge, data.get("web"))}
+    if forge == "gitlab":
+        # The committed GitLab document names no project; links for yours go next to the build.
+        outputs = {FEATURES[forge]: render(requests, None, {}, forge)}
+        if data["pulls"]:
+            os.makedirs(os.path.join(ROOT, ".build"), exist_ok=True)
+            outputs[os.path.join(".build", FEATURES[forge])] = render(
+                requests, data["repo"], data["pulls"], forge, data.get("web"))
+    for name, text in outputs.items():
+        with open(os.path.join(ROOT, name), "w") as handle:
+            handle.write(text)
 
 
 def reset(forge, args):
@@ -410,6 +444,7 @@ def main():
         commands.add_parser(name)
     create = commands.add_parser("recreate")
     create.add_argument("--only", nargs="+", metavar="SLUG")
+    create.add_argument("--dry-run", action="store_true", help="say what would be done, write nothing")
     create.add_argument("--wait-bot", type=int, default=240, help="seconds to wait for the bot's review")
     restore = commands.add_parser("reset")
     restore.add_argument("slugs", nargs="*")
@@ -432,11 +467,17 @@ def main():
         return write_features(args.forge)
     if args.command == "verify" and args.forge != "gitlab":
         sys.exit("verify is for --forge gitlab")
+    dry = getattr(args, "dry_run", False)
     try:
-        forge = GitHub(repo_name(args.repo)) if args.forge == "github" else GitLab.from_env(args.repo, BUILD)
+        try:
+            forge = GitHub(repo_name(args.repo)) if args.forge == "github" else GitLab.from_env(args.repo, BUILD)
+        except ForgeError:
+            if not dry:
+                raise
+            forge = None
         {"recreate": recreate, "reset": reset, "activity": activity, "status": status,
          "verify": verify}[args.command](forge, args)
-        if args.command == "recreate" and args.forge == "gitlab":
+        if args.command == "recreate" and args.forge == "gitlab" and not dry:
             verify(forge, args)
     except ForgeError as error:
         sys.exit(str(error))

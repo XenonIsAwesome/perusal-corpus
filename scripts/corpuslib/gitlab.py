@@ -142,8 +142,12 @@ class GitLab:
         self.api("PUT", self.base, {"auto_devops_enabled": False, "remove_source_branch_after_merge": False})
         # `main` goes first: the first branch pushed to an empty project becomes its protected default.
         if self.find(f"{self.base}/repository/branches/main") is None:
+            # The published tooling, not whatever branch happens to be checked out.
+            known = subprocess.run(["git", "-C", root, "rev-parse", "--verify", "--quiet", "origin/main"],
+                                   capture_output=True)
+            source = "origin/main" if known.returncode == 0 else "HEAD"
             done = subprocess.run(["git", "-C", root, *self.git_options(), "push", "--quiet", self.git_url,
-                                   "HEAD:refs/heads/main"], capture_output=True, text=True)
+                                   f"{source}:refs/heads/main"], capture_output=True, text=True)
             if done.returncode:
                 raise ForgeError(f"cannot push main (is the clone shallow?): {done.stderr.strip()[:600]}")
             self.api("PUT", self.base, {"default_branch": "main"})
