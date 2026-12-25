@@ -2,7 +2,8 @@
 
 A QA fixture for [Perusal](https://github.com/XenonIsAwesome/Perusal), the code-review app and `perusal-cli`.
 It holds a small invented project ("Lanternfish", a parcel tracker), a scripted fake development history, and
-real pull requests on that history, one or more for every Perusal feature. All names, authors and data are fake.
+real pull requests on that history, one or more for every Perusal feature (and, with
+`--forge gitlab`, the same as merge requests). All names, authors and data are fake.
 
 [FEATURES.md](FEATURES.md) maps each feature and QA workflow to the requests that exercise it. Start there.
 
@@ -15,9 +16,10 @@ real pull requests on that history, one or more for every Perusal feature. All n
 | `corpus/pr/<slug>` | the source branch of each request |
 | `corpus/base/<slug>` | target branches of requests that need their own (merged, conflicting, huge, ...) |
 | `fixtures/base/` | the files the trunk is built from |
-| `scripts/corpus.py`, `scripts/corpuslib/` | history builder, request descriptions, GitHub client |
+| `scripts/corpus.py`, `scripts/corpuslib/` | history builder, request descriptions, GitHub and GitLab clients |
 | `refs.lock` | the SHA every branch is built to |
 | `pulls.json` | the request number of each scenario on this repository |
+| `GITLAB.md`, `FEATURES-GITLAB.md` | the GitLab mirror |
 
 The history under `corpus/` shares no commits with `main`, so changing the tooling never changes a fake SHA.
 
@@ -40,6 +42,7 @@ Needs the [GitHub CLI](https://cli.github.com) and a token in `GH_TOKEN` or `GIT
 `workflow` scopes. Actions must be enabled on the repository. The repository is `origin`, or `--repo owner/name`.
 
 ```sh
+python3 scripts/corpus.py recreate --dry-run    # reads only: what would be done
 python3 scripts/corpus.py recreate
 ```
 
@@ -93,7 +96,7 @@ python3 scripts/corpus.py status                             # every request wit
 python3 scripts/corpus.py reset                              # branches back to their canonical state
 ```
 
-`reset` restores branches. It does not delete comments, reactions or reviews testers added.
+`reset` restores branches (on GitLab also closed or reopened requests and CI). It does not delete comments, reactions or reviews testers added.
 
 ## Keeping the corpus current
 
@@ -142,11 +145,11 @@ It is generated; edit `features.py`, never the file. After changing only `featur
 python3 scripts/corpus.py features
 ```
 
-## GitLab (planned)
+## GitLab
 
-The history and the scenario descriptions are forge-neutral. What remains is a `GitLab` class next to `GitHub`
-in `scripts/corpuslib/forge.py`, a `.gitlab-ci.yml` in `fixtures/base/` with the same CI states, and a
-replacement for the bot reviewer.
+The same history and requests as merge requests: add `--forge gitlab` to any command and give it a token and a
+project. [GITLAB.md](GITLAB.md) has the setup and what GitLab cannot represent; [FEATURES-GITLAB.md](FEATURES-GITLAB.md)
+maps features to merge requests.
 
 ## License
 

@@ -1,7 +1,7 @@
 """The fake history and the requests on it.
 
 Everything here is forge-neutral: commits, branches and a description of each request and its
-discussion. `forge.py` turns the descriptions into GitHub (later GitLab) objects.
+discussion. `forge.py` turns the descriptions into GitHub objects, `gitlab.py` into GitLab ones.
 
 To add a scenario: write a function, decorate it with @scenario, and name the Perusal features it
 exercises in features.py.
@@ -51,6 +51,12 @@ class Request:
     draft: bool = False
     assign_me: bool = False
     bot_thread_reply: str = None
+    # What CI shows. On GitHub the workflows in fixtures/base/.github decide this; GitLab gets the same
+    # states as commit statuses: (name, pending | running | success | failed | canceled).
+    ci: tuple = (("unit-tests", "success"),)
+    # The second reviewer: (path, substring of the line, summary, comment). Posted by the corpus-bot
+    # workflow on GitHub (keep the texts in step; `check` compares them) and by gitlab.py on GitLab.
+    bot_review: tuple = None
 
     @property
     def branch(self):
@@ -170,7 +176,8 @@ def small_fix(h, trunk):
     return Request(
         "small-fix", "ingest: a parcel is stuck at exactly the limit",
         "One-character fix plus the test that pins it.\n\nThe smallest request in the corpus.",
-        head=head, labels=["bug"], conversation=["Looks right to me. Waiting on CI."])
+        head=head, labels=["bug"], conversation=["Looks right to me. Waiting on CI."],
+        ci=(("unit-tests", "success"), ("corpus/license-check", "success")))
 
 
 @scenario
@@ -197,6 +204,9 @@ def threads(h, trunk):
         "Splits the surcharge out of `quote` and names unknown depots.\n\n"
         "* [ ] check negative weights\n* [x] keep prices unchanged above 1 kg",
         head=head, start=tip, labels=["enhancement"],
+        bot_review=("services/ingest/rates.py", "def surcharge",
+                    "Bot review: one change requested before this can merge.",
+                    "bot: `surcharge` accepts a negative weight. Please refuse it, as `quote` does."),
         conversation=[
             "Please look at the surcharge maths in particular.",
             "Also: does the gateway care about the new depot default? See `gateway/router.go`.",
@@ -501,7 +511,8 @@ def ci_failing(h, trunk):
     head = on(h, trunk[-1], at(4, 20), "devon", "ingest: simplify latest()", edit={
         "services/ingest/tracker.py": sub("scan.at > current.at", "scan.at < current.at")})
     return Request("ci-failing", "ingest: simplify latest()",
-                   "Breaks a unit test on purpose: CI is red.", head=head, labels=["bug"])
+                   "Breaks a unit test on purpose: CI is red.", head=head, labels=["bug"],
+                   ci=(("unit-tests", "failed"),))
 
 
 @scenario
@@ -509,7 +520,8 @@ def ci_pending(h, trunk):
     head = on(h, trunk[-1], at(4, 20, 10), "mira", "web: preview deploys", edit={
         "web/preview.md": "Preview builds appear here.\n"})
     return Request("ci-pending", "web: preview deploys",
-                   "The `corpus/deploy-preview` status stays pending forever.", head=head)
+                   "The `corpus/deploy-preview` status stays pending forever.", head=head,
+                   ci=(("corpus/deploy-preview", "pending"),))
 
 
 @scenario
@@ -518,7 +530,8 @@ def ci_running(h, trunk):
         "docs/integration.md": "The slow integration job takes about forty minutes.\n"})
     return Request("ci-running", "ci: add a slow integration check",
                    "A job that runs for 40 minutes after each push, then finishes. "
-                   "`scripts/corpus.py activity push-more ci-running` starts it again.", head=head)
+                   "`scripts/corpus.py activity push-more ci-running` starts it again.", head=head,
+                   ci=(("unit-tests", "success"), ("slow-integration", "running")))
 
 
 @scenario
@@ -526,7 +539,8 @@ def ci_canceled(h, trunk):
     head = on(h, trunk[-1], at(4, 20, 12), "tomas", "ci: flaky job that gives up", edit={
         "docs/flaky.md": "One job cancels its own workflow run.\n"})
     return Request("ci-canceled", "ci: flaky job that gives up",
-                   "One job cancels its own run: CI is canceled.", head=head)
+                   "One job cancels its own run: CI is canceled.", head=head,
+                   ci=(("unit-tests", "success"), ("cancels-itself", "canceled")))
 
 
 @scenario
@@ -534,7 +548,7 @@ def ci_none(h, trunk):
     head = on(h, trunk[-1], at(4, 20, 13), "priya", "docs: note about holidays [skip ci]", edit={
         "docs/guide.md": append("\nCarriers do not scan on public holidays.\n")})
     return Request("ci-none", "docs: note about holidays",
-                   "No checks at all: CI state is none.", head=head, labels=["documentation"])
+                   "No checks at all: CI state is none.", head=head, labels=["documentation"], ci=())
 
 
 @scenario
@@ -546,7 +560,7 @@ def conflict(h, trunk):
         "services/ingest/rates.py": sub('"north": 450', '"north": 430')})
     return Request("conflict", "rates: north costs 480",
                    "The target branch changed the same line: this request has a merge conflict.",
-                   head=head, start=tip, base="corpus/base/conflict", base_commit=base,
+                   head=head, start=tip, base="corpus/base/conflict", base_commit=base, ci=(),
                    conversation=["This needs a rebase before it can merge."])
 
 
