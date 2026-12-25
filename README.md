@@ -98,10 +98,52 @@ python3 scripts/corpus.py reset                              # branches back to 
 
 `reset` restores branches (on GitLab also closed or reopened requests and CI). It does not delete comments, reactions or reviews testers added.
 
-## Adding a scenario
+## Keeping the corpus current
 
-Add a `@scenario` function in `scripts/corpuslib/scenarios.py`, name what it tests in
-`scripts/corpuslib/features.py`, then run `lock`, `check` and `recreate`.
+Every new or changed Perusal feature updates its QA **as part of the same work**: a workflow in Perusal's
+[`qa/catalogue.md`](https://github.com/XenonIsAwesome/Perusal/blob/feat/perusal-cli/qa/catalogue.md), and here the
+requests that exercise it plus their rows in `FEATURES.md`. (Requests are GitHub PRs; GitLab MRs once the mirror
+exists.) Perusal's side of the rule is in its `docs/cli-workflow.md`, "QA and the corpus".
+
+### A request for a new feature
+
+If an existing request already shows the feature, only add the row (step 2), run `features` and `check`, and commit.
+
+1. Add a `@scenario` function at the end of the scenarios in `scripts/corpuslib/scenarios.py` (before `build()`),
+   so that the numbers of a rebuilt repository keep their order.
+2. In `scripts/corpuslib/features.py`, add the slug to `PURPOSE` and name it in a row of `AREAS`.
+3. Build and verify, without network:
+
+   ```sh
+   python3 scripts/corpus.py lock
+   python3 scripts/corpus.py check
+   ```
+
+4. Open the request. This needs the token described under "Recreate the branches and requests", and it writes the
+   new number to `pulls.json` and rewrites `FEATURES.md`:
+
+   ```sh
+   python3 scripts/corpus.py recreate --only <slug>
+   ```
+
+   Without a token, stop here and ask the repository owner to run it. Do not guess the number.
+5. Commit `scripts/`, `refs.lock`, `pulls.json` and `FEATURES.md` and open a PR into `main`.
+6. In Perusal, name the number in the workflow and run `scripts/refresh-corpus.sh <this checkout>`.
+
+### A changed request
+
+Edit its scenario, then run `lock` and `check`. `python3 scripts/corpus.py reset <slug>` pushes its new branches, and
+`recreate --only <slug>` posts comments that are missing. Neither changes the title or description of a request that
+is already open (edit those on the host), and `recreate` posts no comments on a request with later commits
+(`new-commits`, `force-push`). A change to the trunk or `fixtures/base/` moves every branch: run `reset` with no slug.
+
+### FEATURES.md
+
+It is generated; edit `features.py`, never the file. After changing only `features.py`:
+
+```sh
+python3 scripts/corpus.py features
+```
 
 ## GitLab
 
