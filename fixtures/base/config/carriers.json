@@ -1,0 +1,7 @@
+{
+  "carriers": [
+    { "name": "gullway", "poll_seconds": 300 },
+    { "name": "kestrel", "poll_seconds": 300 },
+    { "name": "old-harbour", "poll_seconds": 900 }
+  ]
+}
