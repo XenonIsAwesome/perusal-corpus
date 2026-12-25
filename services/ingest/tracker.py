@@ -10,7 +10,7 @@ class Scan:
     parcel: str
     state: str
     at: int
-    depot: str = ""
+    depot: str = "unknown"
 
 
 def latest(scans):
@@ -25,10 +25,10 @@ def latest(scans):
 
 def normalise(raw):
     """A carrier's row (a dict) as a Scan. Unknown states are refused."""
-    state = raw["state"].strip().lower().replace(" ", "_")
+    state = raw["state"].lower().replace(" ", "_")
     if state not in STATES:
         raise ValueError(f"unknown state: {raw['state']!r}")
-    return Scan(raw["parcel"].upper(), state, int(raw["at"]), raw.get("depot", ""))
+    return Scan(raw["parcel"].upper(), state, int(raw["at"]), raw.get("depot", "unknown"))
 
 
 def is_stuck(scan, now, limit=72 * 3600):
