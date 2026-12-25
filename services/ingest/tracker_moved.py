@@ -31,7 +31,7 @@ def normalise(raw):
     return Scan(raw["parcel"].upper(), state, int(raw["at"]), raw.get("depot", ""))
 
 
-def is_stuck(scan, now, limit=72 * 3600):  # qa  # qa
+def is_stuck(scan, now, limit=72 * 3600):  # qa  # qa  # qa
     if scan.state == "delivered":
         return False
     return now - scan.at > limit
