@@ -364,13 +364,32 @@ class GitLab:
         if not sha or not request.ci:
             return
         now = self.statuses(sha)
+        if self.stuck(request, sha, now):
+            now = {}
         for name, state in request.ci:
             if now.get(name) != state:
                 self.put_status(request, sha, name, state, now.get(name))
 
+    def stuck(self, request, sha, now):
+        """A pipeline that has had a finished status shows "running", never "pending" again, so it is
+        removed and made anew. Removing needs the Owner role."""
+        if not now or {state for _, state in request.ci} != {"pending"}:
+            return False
+        path = f"{self.base}/pipelines"
+        stale = [p for p in self.pages(f"{path}?sha={sha}&source=external") if p["status"] != "pending"]
+        for pipeline in stale:
+            try:
+                self.api("DELETE", f"{path}/{pipeline['id']}")
+            except ForgeError as error:
+                print(f"  warning: {request.slug} cannot show pending again (needs Owner): {error}")
+                return False
+        return bool(stale)
+
     def rerun_ci(self, request, sha):
         """Every status goes round again: what a tester watching the request sees as CI running again."""
         now = self.statuses(sha)
+        if self.stuck(request, sha, now):
+            now = {}
         for name, state in request.ci:
             if state in TERMINAL:
                 self.set_status(sha, "running", name, ref=request.branch)
