@@ -70,7 +70,11 @@ class GitLab:
         project = project or os.environ.get("GITLAB_PROJECT")
         if not token or not project:
             raise ForgeError("set GITLAB_TOKEN (scope: api) and GITLAB_PROJECT (group/name); see GITLAB.md")
-        return cls(project, token, os.environ.get("GITLAB_URL") or "https://gitlab.com",
+        url = os.environ.get("GITLAB_URL") or "https://gitlab.com"
+        parts = urllib.parse.urlsplit(url)
+        if parts.scheme != "https" and parts.hostname not in ("localhost", "127.0.0.1", "::1"):
+            raise ForgeError(f"GITLAB_URL must be https ({url}): the token would be sent in clear text")
+        return cls(project, token, url,
                    os.environ.get("GITLAB_BOT_TOKEN"), build_dir)
 
     def url(self, number):
