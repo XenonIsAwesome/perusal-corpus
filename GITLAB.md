@@ -94,6 +94,7 @@ deletes its pipeline and posts the status afresh, which needs the Owner role.
 | Outdated threads | GitLab keeps a thread on the diff it was made on; its API has no `outdated` flag |
 | `refs/pull/N/head` | `refs/merge-requests/N/head` |
 | Resolving a thread needs GraphQL | REST |
+| 10,000 files listed on the request | gitlab.com counts `huge` as `3000+`; Perusal shows all 10,000 |
 
 As on GitHub, everything is authored by the token's owner at the time of the run (the fake authors and dates are
 in the commits only), so approving as the tester and `mr request-review` for real need a second account.
