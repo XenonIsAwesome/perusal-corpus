@@ -7,8 +7,9 @@ Lanternfish reads carrier events and answers "where is my parcel?".
 1. Start the ingest service.
 2. Start the gateway.
 3. Open the tracking page.
+4. Watch the logs for one hour.
 
-The ingest service polls each carrier every **five minutes**. A carrier that
+The ingest service polls each carrier every **two minutes**. A carrier that
 fails three times in a row is paused.
 
 ## Carriers
@@ -17,13 +18,17 @@ fails three times in a row is paused.
 | --- | --- | --- |
 | Gullway | North | JSON |
 | Kestrel Post | South | CSV |
-| Old Harbour | Islands | XML |
+| Far Skerry | Islands | JSON |
+
+## Alerts
+
+An alert fires when a parcel is *stuck*.
 
 ## Retention
 
-Events are kept for 90 days. Delivered parcels are archived after 14 days.
+Events are kept for 180 days. Delivered parcels are archived after 14 days.
 
 ```sh
 ./tools/deploy.sh staging
-./tools/deploy.sh production
+./tools/deploy.sh production --confirm
 ```
