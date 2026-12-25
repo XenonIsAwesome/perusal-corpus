@@ -151,6 +151,57 @@ The same history and requests as merge requests: add `--forge gitlab` to any com
 project. [GITLAB.md](GITLAB.md) has the setup and what GitLab cannot represent; [FEATURES-GITLAB.md](FEATURES-GITLAB.md)
 maps features to merge requests.
 
+## Local GitLab in Docker
+
+For testing Perusal against a self-hosted GitLab, without any account: one command starts GitLab CE in Docker on
+`https://localhost:8929` with its own CA, and seeds it with this corpus.
+
+```sh
+python3 scripts/gitlab_stack.py up      # first start: about 12 minutes; later runs: seconds, and only fill gaps
+python3 scripts/gitlab_stack.py down    # removes the container and all its data
+```
+
+Needs Docker with compose, `openssl`, `git`, Python 3.9+, about 5 GB of free memory and 1.5 GB to download.
+
+| | |
+| --- | --- |
+| URL, project | `https://localhost:8929`, `root/perusal-corpus` |
+| User, password | `root`, `Vq7-mLz2.Rt9-pXw4.Kd8` |
+| Token (`api`) | `glpat-corpusqa0000000001` |
+| Second reviewer | `corpus-bot`, token `glpat-corpusbot000000001` |
+| CA file | `.build/gitlab-stack/ssl/ca.crt` |
+
+These are public test values for a throwaway instance that listens on your machine only. Do not expose it.
+`up` exits 3 if the instance is running but the requests no longer match the definitions (say, after QA activity);
+`reset` restores them, and `down` then `up` gives a clean one.
+
+### Automated tests and CI
+
+`run` gives a command the environment it needs (`GITLAB_URL`, `GITLAB_TOKEN`, `GITLAB_PROJECT`,
+`GITLAB_HOST_NAME`, `PERUSAL_CA_FILE`, `SSL_CERT_FILE`, `GIT_SSL_CAINFO`, git credentials for that URL):
+
+```sh
+python3 scripts/gitlab_stack.py up
+python3 scripts/gitlab_stack.py run python3 scripts/corpus.py --forge gitlab verify
+python3 scripts/gitlab_stack.py run ./your-tests.sh
+python3 scripts/gitlab_stack.py down
+```
+
+Check out with full history (`fetch-depth: 0`). Optional settings: `GITLAB_STACK_PORT`, `GITLAB_STACK_HOST` (the
+name tests reach it by), `GITLAB_STACK_BIND`, `GITLAB_STACK_VERSION`.
+
+### Manual QA setup
+
+1. `python3 scripts/gitlab_stack.py up`, then `eval "$(python3 scripts/gitlab_stack.py env)"` in the shell you
+   test from. This sets `PERUSAL_CA_FILE`; start the desktop app from the same shell so that it sees it.
+2. Sign in: `printf %s "$GITLAB_TOKEN" | perusal-cli auth login localhost:8929 --kind gitlab --token-stdin`
+3. Open a request: `perusal-cli review open https://localhost:8929/root/perusal-corpus/-/merge_requests/1`
+4. Follow [FEATURES-GITLAB.md](FEATURES-GITLAB.md), reading `localhost:8929/root/perusal-corpus` for
+   `gitlab.com/GROUP/PROJECT`. `.build/FEATURES-GITLAB.md` has the same table with links.
+5. `activity ...` and `reset` are `python3 scripts/corpus.py --forge gitlab ...` in that shell.
+6. To sign in to the web page use the password above; the browser warns about the CA unless you import it.
+7. Afterwards: `perusal-cli auth logout localhost:8929` and `python3 scripts/gitlab_stack.py down`.
+
 ## License
 
 Files under `fixtures/base/engine/` are copied from Perusal; see `fixtures/base/LICENSE` (MIT).
