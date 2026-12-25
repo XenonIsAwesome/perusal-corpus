@@ -13,7 +13,7 @@ Needs `git`, Python 3.9+ and a clone with full history (not `--depth`). The GitH
 | --- | --- |
 | `GITLAB_TOKEN` | access token with the `api` scope; its owner opens every request. Needs at least Maintainer on the project (project settings and protected `main`); Owner to restore `ci-pending` |
 | `GITLAB_PROJECT` | `group/name` (or pass `--repo group/name` before the command) |
-| `GITLAB_URL` | the instance, default `https://gitlab.com` |
+| `GITLAB_URL` | the instance, default `https://gitlab.com`; `https` unless it is on this machine |
 | `GITLAB_BOT_TOKEN` | optional, `api` scope: a second account that posts the second reviewer's comment and thread. Without it they come from your own account, prefixed `bot:`. On a private project that account must be a member |
 
 The tokens are read from the environment. They are not written to any file or put on a command line.
