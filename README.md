@@ -86,6 +86,8 @@ python3 scripts/corpus.py activity rerun-ci ci-failing       # run the workflows
 python3 scripts/corpus.py activity reply threads             # a new reply
 python3 scripts/corpus.py activity set-status ci-pending success
 python3 scripts/corpus.py activity close closed              # or reopen
+python3 scripts/corpus.py activity disposable                # a throwaway request, then:
+python3 scripts/corpus.py activity merge tmp-...             # merge it
 python3 scripts/corpus.py status                             # every request with its CI
 python3 scripts/corpus.py reset                              # branches back to their canonical state
 ```

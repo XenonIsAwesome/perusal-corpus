@@ -9,7 +9,7 @@
     features              rewrite FEATURES.md from corpuslib/features.py and pulls.json
     status                each request with its state and CI
     activity ...          things a tester does to a live request: push-more, force-push, rerun-ci,
-                          reply, set-status, close, reopen
+                          reply, set-status, close, reopen, disposable, merge
 
 Token: GH_TOKEN or GITHUB_TOKEN (scopes: repo, workflow). Repository: --repo, CORPUS_REPO or `origin`.
 """
@@ -179,10 +179,11 @@ def recreate(forge, args):
             info = forge.create(r.title, r.branch, r.base, r.body, r.draft)
             existing[r.branch] = info
             print(f"#{info['number']} {r.slug}: opened")
-            if r.labels:
-                forge.label(info["number"], r.labels)
-            if r.assign_me:
-                forge.assign_me(info["number"])
+        # Outside the branch above so that a run that stopped here is finished; both calls are idempotent.
+        if info["state"] == "open" and r.labels:
+            forge.label(info["number"], r.labels)
+        if info["state"] == "open" and r.assign_me:
+            forge.assign_me(info["number"])
         save_pulls(forge, requests, existing)
 
     heads = remote_heads(forge)
@@ -260,7 +261,25 @@ def add_commit(forge, branch, amend):
     print(f"{branch} is now {commit[:12]}")
 
 
+def disposable(forge):
+    """A throwaway request on its own target branch, for events that cannot be undone (a merge)."""
+    build()
+    slug = "tmp-" + time.strftime("%Y%m%d%H%M%S", time.gmtime())
+    branch, base = f"corpus/pr/{slug}", f"corpus/base/{slug}"
+    trunk = git("rev-parse", f"refs/heads/{scenarios.TRUNK}")
+    push(forge, [f"{trunk}:refs/heads/{base}", f"{trunk}:refs/heads/{branch}"], force=False)
+    add_commit(forge, branch, False)
+    info = forge.create(f"qa: disposable request {slug}", branch, base, "Safe to merge or close.", False)
+    print(f"{slug}: {forge.url(info['number'])}")
+
+
 def activity(forge, args):
+    if args.action == "disposable":
+        return disposable(forge)
+    if not args.slug:
+        sys.exit(f"{args.action} needs a SLUG")
+    if args.action == "merge" and not args.slug.startswith("tmp-"):
+        sys.exit("only a disposable request can be merged (`activity disposable`): a merge cannot be undone")
     existing = forge.requests()
     branch = f"corpus/pr/{args.slug}"
     if branch not in existing:
@@ -287,6 +306,9 @@ def activity(forge, args):
             forge.comment(number, text)
     elif args.action == "set-status":
         forge.set_status(info["head"], args.value or "pending", "corpus/manual", "set by corpus.py")
+    elif args.action == "merge":
+        git("fetch", "--quiet", forge.git_url, f"refs/heads/{branch}")
+        push(forge, [f"{info['head']}:refs/heads/{info['base']}"], force=False)
     elif args.action == "close":
         forge.close(number)
     elif args.action == "reopen":
@@ -343,8 +365,8 @@ def main():
     restore = commands.add_parser("reset")
     restore.add_argument("slugs", nargs="*")
     act = commands.add_parser("activity")
-    act.add_argument("action", choices=["push-more", "force-push", "rerun-ci", "reply", "set-status", "close", "reopen"])
-    act.add_argument("slug")
+    act.add_argument("action", choices=["push-more", "force-push", "rerun-ci", "reply", "set-status", "close", "reopen", "disposable", "merge"])
+    act.add_argument("slug", nargs="?")
     act.add_argument("value", nargs="?", help="reply text, or the status state")
     args = parser.parse_args()
 

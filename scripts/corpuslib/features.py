@@ -25,6 +25,7 @@ AREAS = {
         ("Whitespace-only files, hide-whitespace toggle, `whitespace`/`meaningful`", "`tracker.py` and `rates.py` in filters; about 100 files in huge", ["filters", "huge"]),
         ("Grouping rules, batches, panes and pane layouts; custom rule", "built-in pairs; add the Go rule from `guide files`", ["grouping"]),
         ("Manual groups (Review together), viewed marks, progress, `batch next|back|walk`", "group two shards; mark and unmark", ["grouping", "huge"]),
+        ("`viewed mark --sync`: viewed marks sent to GitHub", "mark files, then check the Viewed boxes on the web page (`reset` does not untick them)", ["grouping"]),
         ("Tree view with compressed single-child folders", "`packaging/linux/usr/share/...`", ["edge-files", "huge"]),
     ],
     "Diff": [
@@ -34,7 +35,7 @@ AREAS = {
         ("Files over 5 MB are placeholders; very long lines, horizontal scroll and zoom", "`data/events.csv`, `data/index.json`, `config/long-line.txt`", ["large-files", "edge-files"]),
         ("Renames: pure, with edits, case-only, binary, picture; old side under the old name", "`cat --at base`", ["renames", "huge"]),
         ("Added and deleted files (single column)", "", ["old-side", "binary-images"]),
-        ("Binary files and pictures Before/After (PNG, BMP, SVG; over 8 MB stays a note)", "`assets/poster.png`", ["binary-images", "renames"]),
+        ("Binary files and pictures Before/After (PNG, JPEG, GIF, WebP, BMP, TIFF, ICO, SVG; over 8 MB stays a note)", "`assets/formats/`, `assets/poster.png`", ["binary-images", "renames"]),
         ("Symlinks, mode changes, empty file, CRLF, no newline at end, unicode and spaced paths", "", ["edge-files"]),
         ("Rendered Markdown diff, `m` toggle, commenting on blocks (also removed ones)", "", ["markdown"]),
         ("`search` on new, old and both sides, `--whole-files`", "`search unwrap`, `search formatWeight --side old`", ["filters", "old-side"]),
@@ -45,6 +46,7 @@ AREAS = {
         ("New commits: banner, `review check|update`, drafts move, viewed marks dropped", "`review open --head <first commit>`, draft, mark viewed, `review update`; or `activity push-more`", ["new-commits"]),
         ("Force-push detection, lost drafts, `comment relocate`, outdated threads", "open the old head (`--head`, see PR timeline) or run `activity force-push` with a draft open", ["force-push"]),
         ("`watch`, desktop notifications (commits, force-push, checks, threads, close, reopen)", "`watch --jsonl`, then use `activity ...`", ["new-commits", "force-push", "closed"]),
+        ("Merge event and notification while watching", "`activity disposable`, `watch` it, then `activity merge tmp-...`", ["any"]),
     ],
     "Comments and threads": [
         ("Draft comments: single, range, general, suggestion; edit, delete, import, export", "", ["threads", "old-side"]),

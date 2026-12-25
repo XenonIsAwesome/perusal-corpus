@@ -14,6 +14,7 @@ from dataclasses import dataclass, field
 
 from .content import bmp, disc, noise, png, svg
 from .history import EXEC, History, at
+from .pics import picture
 
 FIXTURES = os.path.join(os.path.dirname(__file__), "..", "..", "fixtures", "base")
 TRUNK = "corpus/trunk"
@@ -291,7 +292,9 @@ def renames(h, trunk):
 
 @scenario
 def binary_images(h, trunk):
-    tip = trunk[-1]
+    formats = {"jpg": "jpeg", "gif": "gif", "webp": "webp", "ico": "ico", "tiff": "tiff"}
+    tip = on(h, trunk[-1], at(4, 6, 12), "mira", "assets: pictures in other formats", edit={
+        f"assets/formats/dot.{ext}": picture(f"{kind}_old") for ext, kind in formats.items()})
     head = on(h, tip, at(4, 7), "mira", "assets: new logo, photos and fixtures",
               delete=["assets/banner.png"], edit={
                   "assets/logo.png": png(128, 128, disc(128, 128, (180, 40, 60))),
@@ -301,13 +304,15 @@ def binary_images(h, trunk):
                   "assets/banner.svg": svg("#102030", "Lanternfish"),
                   "assets/sample.bin": noise("sample-v2", 6000),
                   "assets/firmware.bin": noise("firmware", 20000),
+                  **{f"assets/formats/dot.{ext}": picture(f"{kind}_new") for ext, kind in formats.items()},
                   # Over 8 MB: Perusal keeps the binary note instead of drawing it.
                   "assets/poster.png": png(1800, 1800, lambda x, y: ((x // 200) * 28, (y // 200) * 28, 120)),
               })
     return Request(
         "binary-images", "assets: new logo, photos and fixtures",
-        "Changed, added and deleted pictures (PNG, BMP, SVG), changed and added binaries, and one picture over 8 MB.",
-        head=head, labels=["assets"])
+        "Changed, added and deleted pictures (PNG, BMP, SVG, and changed JPEG, GIF, WebP, ICO, TIFF), changed "
+        "and added binaries, and one picture over 8 MB.",
+        head=head, start=tip, base="corpus/base/binary-images", base_commit=tip, labels=["assets"])
 
 
 def lines(count, make):
@@ -738,12 +743,10 @@ def languages(h, trunk):
         "samples/Makefile": "all:\n\techo ok\n",
     }
     tip = trunk[-1]
-    base = on(h, tip, at(5, 6), "mira", "samples: one file per language", edit=files)
-    head = on(h, base, at(5, 7), "mira", "samples: add a line to every language", edit={
-        path: append({"py": "# more\n", "json": "\n", "yaml": "b: 2\n", "sh": "# more\n"}.get(
-            path.rsplit(".", 1)[-1], "\n// more 123 \"string\"\n")) for path in files})
-    return Request("languages", "samples: add a line to every language",
-                   "One changed file per highlighted language, plus lexical-fallback and unknown ones.",
+    base = on(h, tip, at(5, 6), "mira", "samples: empty files, one per language", edit={path: "" for path in files})
+    head = on(h, base, at(5, 7), "mira", "samples: fill in one file per language", edit=files)
+    return Request("languages", "samples: fill in one file per language",
+                   "One whole file per highlighted language, plus lexical-fallback and unknown ones.",
                    head=head, start=base, base="corpus/base/languages", base_commit=base)
 
 
