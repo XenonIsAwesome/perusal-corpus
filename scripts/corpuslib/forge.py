@@ -66,6 +66,9 @@ class GitHub:
     def repair_closed(self, number, request):
         pass
 
+    def restore_state(self, request, info):
+        pass
+
     def api(self, method, path, data=None, attempts=5):
         command = ["gh", "api", "--method", method, path]
         if data is not None:
