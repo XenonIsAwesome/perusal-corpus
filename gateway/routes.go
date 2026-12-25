@@ -25,8 +25,8 @@ func (s *store) get(id string) (string, bool) {
 
 func routes(s *store) *http.ServeMux {
 	mux := http.NewServeMux()
-	mux.HandleFunc("/parcels/", func(w http.ResponseWriter, r *http.Request) {
-		id := strings.TrimPrefix(r.URL.Path, "/parcels/")
+	mux.HandleFunc("/v2/parcels/", func(w http.ResponseWriter, r *http.Request) {
+		id := strings.TrimPrefix(r.URL.Path, "/v2/parcels/")
 		state, ok := s.get(id)
 		if !ok {
 			http.NotFound(w, r)
