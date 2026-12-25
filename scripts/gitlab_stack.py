@@ -12,6 +12,7 @@ GITLAB_STACK_PORT (8929), GITLAB_STACK_HOST (localhost), GITLAB_STACK_BIND (127.
 The credentials below are public test values for a throwaway instance on your own machine. Never expose it.
 """
 
+import ipaddress
 import json
 import os
 import shlex
@@ -26,6 +27,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 STATE = os.path.join(ROOT, ".build", "gitlab-stack")
 SSL = os.path.join(STATE, "ssl")
 CA = os.path.join(SSL, "ca.crt")
+BUNDLE = os.path.join(SSL, "bundle.crt")     # the system's CAs plus ours, so public hosts keep working
 COMPOSE = os.path.join(ROOT, "docker", "gitlab", "compose.yaml")
 
 HOST = os.environ.get("GITLAB_STACK_HOST", "localhost")
@@ -62,14 +64,18 @@ def environment():
         "GIT_CONFIG_KEY_1": key, "GIT_CONFIG_VALUE_1": helper,
         "GITLAB_URL": URL, "GITLAB_TOKEN": TOKEN, "GITLAB_BOT_TOKEN": BOT_TOKEN, "GITLAB_PROJECT": PROJECT,
         "GITLAB_HOST_NAME": f"{HOST}:{PORT}", "GITLAB_USER": USER, "GITLAB_PASSWORD": PASSWORD,
-        "SSL_CERT_FILE": CA, "GIT_SSL_CAINFO": CA, "PERUSAL_CA_FILE": CA,
+        "SSL_CERT_FILE": BUNDLE, "GIT_SSL_CAINFO": BUNDLE, "PERUSAL_CA_FILE": CA,
     }
 
 
 def certificates():
-    """A CA and a server certificate, made once. Perusal only speaks HTTPS."""
-    if os.path.exists(os.path.join(SSL, "server.crt")):
-        return
+    """A CA and a server certificate, made once per host name. Perusal only speaks HTTPS. True if just made."""
+    made_for = os.path.join(SSL, "host")
+    if os.path.exists(made_for):
+        with open(made_for) as handle:
+            if handle.read() == HOST:
+                bundle()
+                return False
     os.makedirs(SSL, exist_ok=True)
 
     def openssl(*args):
@@ -80,11 +86,29 @@ def certificates():
             "-keyout", "ca.key", "-out", "ca.crt")
     openssl("req", "-newkey", "rsa:2048", "-nodes", "-subj", f"/CN={HOST}", "-keyout", "server.key",
             "-out", "server.csr")
-    names = ["DNS:localhost", "IP:127.0.0.1"] + ([f"DNS:{HOST}"] if HOST != "localhost" else [])
+    names = ["DNS:localhost", "IP:127.0.0.1"]
+    if HOST not in ("localhost", "127.0.0.1"):
+        try:
+            names.append(f"IP:{ipaddress.ip_address(HOST)}")
+        except ValueError:
+            names.append(f"DNS:{HOST}")
     with open(os.path.join(SSL, "server.ext"), "w") as handle:
         handle.write(f"subjectAltName={','.join(names)}\nbasicConstraints=CA:FALSE\nextendedKeyUsage=serverAuth\n")
     openssl("x509", "-req", "-in", "server.csr", "-CA", "ca.crt", "-CAkey", "ca.key", "-CAcreateserial",
             "-days", "825", "-extfile", "server.ext", "-out", "server.crt")
+    with open(made_for, "w") as handle:
+        handle.write(HOST)
+    bundle()
+    return True
+
+
+def bundle():
+    system = ssl.get_default_verify_paths().openssl_cafile
+    with open(BUNDLE, "w") as out:
+        for path in (system, CA):
+            if path and os.path.exists(path):
+                with open(path) as handle:
+                    out.write(handle.read() + "\n")
 
 
 def api(method, path, data=None, token=TOKEN):
@@ -136,7 +160,7 @@ def rails(script, **variables):
 def make_token(username, token):
     rails("""
 user = User.find_by_username!(ENV['QA_USER'])
-user.personal_access_tokens.where(name: 'corpus-qa').find_each(&:revoke!)
+user.personal_access_tokens.where(name: 'corpus-qa').find_each(&:destroy!)
 pat = user.personal_access_tokens.new(name: 'corpus-qa', scopes: [:api, :read_repository, :write_repository],
                                       expires_at: 360.days.from_now)
 pat.organization = user.organizations.first || Organizations::Organization.first if pat.respond_to?(:organization=)
@@ -172,18 +196,27 @@ def accounts():
 
 
 def seed():
+    """The exit code of `recreate`: 0, or 3 when the project is seeded but no longer matches the definitions."""
     env = dict(os.environ, **environment())
-    run([sys.executable, os.path.join(ROOT, "scripts", "corpus.py"), "--forge", "gitlab", "recreate"], env=env)
+    command = [sys.executable, os.path.join(ROOT, "scripts", "corpus.py"), "--forge", "gitlab", "recreate"]
+    code = subprocess.run(command, env=env).returncode
+    if code not in (0, 3):
+        sys.exit("seeding failed; run `up` again to finish it")
+    return code
 
 
 def up():
-    certificates()
-    compose("up", "-d")
+    # A running GitLab keeps serving the certificate it started with, so new ones need a new container.
+    compose("up", "-d", *(["--force-recreate"] if certificates() else []))
     wait()
     accounts()
-    seed()
+    code = seed()
     print(f"\nready: {URL}/{PROJECT}\nsign in: {USER} / {PASSWORD}\ntoken:   {TOKEN}\n"
           f"CA file: {CA}\nshell:   eval \"$(python3 scripts/gitlab_stack.py env)\"")
+    if code:
+        print("\nit differs from the definitions (see verify above); after QA activity, restore it with\n"
+              "  python3 scripts/gitlab_stack.py run python3 scripts/corpus.py --forge gitlab reset")
+        sys.exit(code)
 
 
 def main():

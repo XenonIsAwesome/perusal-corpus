@@ -130,6 +130,8 @@ Needs Docker with compose, `openssl`, `git`, Python 3.9+, about 5 GB of free mem
 | CA file | `.build/gitlab-stack/ssl/ca.crt` |
 
 These are public test values for a throwaway instance that listens on your machine only. Do not expose it.
+`up` exits 3 if the instance is running but the requests no longer match the definitions (say, after QA activity);
+`reset` restores them, and `down` then `up` gives a clean one.
 
 ### Automated tests and CI
 
