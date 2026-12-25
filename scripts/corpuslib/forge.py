@@ -60,6 +60,12 @@ class GitHub:
     def sync_ci(self, request, sha):
         pass
 
+    def wait_pipeline(self, number, request):
+        pass
+
+    def repair_closed(self, number, request):
+        pass
+
     def api(self, method, path, data=None, attempts=5):
         command = ["gh", "api", "--method", method, path]
         if data is not None:

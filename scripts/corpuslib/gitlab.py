@@ -205,6 +205,23 @@ class GitLab:
                 return
             time.sleep(2)
 
+    def wait_pipeline(self, number, request, timeout=300):
+        """GitLab attaches the pipeline in the background, and stops doing so once a request is closed."""
+        deadline = time.time() + timeout
+        while request.ci and not self.mr(number).get("head_pipeline"):
+            if time.time() > deadline:
+                print(f"  warning: !{number} has no pipeline yet (is Sidekiq running?)")
+                return
+            time.sleep(2)
+
+    def repair_closed(self, number, request):
+        """A request closed before its pipeline was attached gets it by being open for a moment."""
+        if request.ci and not self.mr(number).get("head_pipeline"):
+            self.reopen(number)
+            self.wait_pipeline(number, request)
+            self.close(number)
+            print(f"!{number} {request.slug}: reopened and closed again to attach its pipeline")
+
     # ---- discussion
 
     def conversation(self, number):

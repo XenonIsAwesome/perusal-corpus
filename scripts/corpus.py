@@ -197,6 +197,8 @@ def recreate(forge, args):
         number = info["number"]
         if info["state"] != "open":
             forge.sync_ci(r, heads.get(r.branch))
+            if r.then == "close" and not info["merged"]:
+                forge.repair_closed(number, r)
             continue
         # A request already advanced or rewritten keeps its discussion; posting again would misplace it.
         if heads.get(r.branch) == r.head.sha:
@@ -208,10 +210,12 @@ def recreate(forge, args):
             forge.wait_head(number, r.final.sha)
             forge.sync_ci(r, r.final.sha)
         elif r.then in ("merge", "ff"):
+            forge.wait_pipeline(number, r)
             push(forge, [f"{r.final.sha}:refs/heads/{r.base}"], force=False)
             print(f"#{number} {r.slug}: merged")
             forge.wait_merged(number)
         elif r.then == "close":
+            forge.wait_pipeline(number, r)
             forge.close(number)
             print(f"#{number} {r.slug}: closed")
     write_features(forge.name)
