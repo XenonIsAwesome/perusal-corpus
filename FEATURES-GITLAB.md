@@ -42,7 +42,7 @@ source branch, `corpus/pr/<name>`. On a new, empty project the numbers are 1 to 
 
 | Feature or workflow | How | Requests |
 | --- | --- | --- |
-| Open by URL, short form (`host/group/project!N`), saved review `!N`, `@last` | `review open <request URL>`; the short forms are `gitlab.com/group/project!N` and saved `!N` | small-fix |
+| Open by URL, short form (`host/group/project!N`), saved review `#N`, `@last` | `review open <request URL>` or `gitlab.com/group/project!N`; a saved review is `#ID` (`review list`), `@last` | small-fix |
 | Local branch review (`path:branch`, `:branch`, `.`, `--base`) | clone the GitLab project, `review open .:corpus/pr/multi-commit --base corpus/trunk` | multi-commit |
 | `review open` options `--head`, `--no-fetch`, `--dry-run`, offline | pin an older head, then go offline | new-commits |
 | My reviews list and its filters (author, assignee, label, state, search qualifiers) | `label:needs-review`, `is:draft`, `state:merged`, free text `kingfisher` | draft-overview, merged, closed, small-fix |
@@ -70,7 +70,7 @@ source branch, `corpus/pr/<name>`. On a new, empty project the numbers are 1 to 
 | Whitespace-only files, hide-whitespace toggle, `whitespace`/`meaningful` | `tracker.py` and `rates.py` in filters; about 100 files in huge | filters, huge |
 | Grouping rules, batches, panes and pane layouts; custom rule | built-in pairs; add the Go rule from `guide files` | grouping |
 | Manual groups (Review together), viewed marks, progress, `batch next\|back\|walk` | group two shards; mark and unmark | grouping, huge |
-| `viewed mark --sync`: viewed marks sent to the host | **Not on GitLab.** Its API has no per-file viewed state; `--sync` is refused and marks stay local. | grouping |
+| `viewed mark --sync`: viewed marks sent to the host | **Not on GitLab.** Its API has no per-file viewed state; `--sync` warns (`sync_not_supported`) and the marks stay local. | grouping |
 | Tree view with compressed single-child folders | `packaging/linux/usr/share/...` | edge-files, huge |
 
 ## Diff

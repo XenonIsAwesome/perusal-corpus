@@ -109,12 +109,12 @@ PURPOSE = {
 # with NO means GitLab has nothing to exercise the row with. `check` fails if a key stops matching.
 NO = "**Not on GitLab.** "
 GITLAB = {
-    "Open by URL": "`review open <request URL>`; the short forms are `gitlab.com/group/project!N` and saved `!N`",
+    "Open by URL": "`review open <request URL>` or `gitlab.com/group/project!N`; a saved review is `#ID` (`review list`), `@last`",
     "Local branch review": "clone the GitLab project, `review open .:corpus/pr/multi-commit --base corpus/trunk`",
     "Browse a repository": "`mr list gitlab.com/GROUP/PROJECT --role any --state all`; `mr find` from a checked-out head branch",
     "`mr request-review`": "`--dry-run` (needs a second project member to really send)",
     "Overview tab": "table, code block, link, quote render; the title starts with `Draft: `",
-    "`viewed mark --sync`": NO + "Its API has no per-file viewed state; `--sync` is refused and marks stay local.",
+    "`viewed mark --sync`": NO + "Its API has no per-file viewed state; `--sync` warns (`sync_not_supported`) and the marks stay local.",
     "Force-push detection": "open the old head (`--head`) or run `activity force-push` with a draft open",
     "`watch`, desktop notifications": "`watch --jsonl`, then use `activity ...` (checks are commit statuses)",
     "Existing threads": "`thread list --state all`, `--unresolved`, `--author`; a general (unpositioned) thread is not set up",
@@ -171,7 +171,7 @@ def render(requests, repo, numbers, forge="github", web=None):
             covered.update(slugs)
             if gitlab:
                 how = gitlab_how(feature, how)
-                feature = feature.replace("`github.com/o/r#N`", "`host/group/project!N`").replace("#N", "!N")
+                feature = feature.replace("`github.com/o/r#N`", "`host/group/project!N`")
                 feature = feature.replace("sent to GitHub", "sent to the host")
             cells = [feature, how, ", ".join(link(s) for s in slugs)]
             out.append("| " + " | ".join(c.replace("|", "\\|") for c in cells) + " |")
