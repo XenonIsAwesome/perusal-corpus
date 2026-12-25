@@ -60,6 +60,9 @@ done
 python3 scripts/corpus.py recreate    # replies to the bot once its review is there
 ```
 
+Run these from your own machine with your own token. Pushes made from a Claude Code cloud session started no
+workflow runs, even with Actions on (cause not confirmed).
+
 ## Using it for QA
 
 Sign in (`perusal-cli auth login github.com --from-cli`), pick a row in FEATURES.md and open the request:

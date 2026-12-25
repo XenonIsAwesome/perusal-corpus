@@ -243,7 +243,7 @@ def reset(forge, args):
 
 # ------------------------------------------------------------------------------------------ activity
 
-def add_commit(forge, branch, amend):
+def add_commit(forge, branch, amend, note=""):
     """A new (non-deterministic) commit on the live branch; with `amend` it replaces the tip."""
     git("fetch", "--quiet", "--force", forge.git_url, f"refs/heads/{branch}:refs/activity/tip")
     tip = git("rev-parse", "refs/activity/tip")
@@ -256,7 +256,7 @@ def add_commit(forge, branch, amend):
     git("update-index", "--add", "--cacheinfo", f"100644,{blob},docs/qa-activity/{stamp}.md", env=env)
     tree = git("write-tree", env=env)
     parent = git("rev-parse", f"{tip}^") if amend else tip
-    commit = git("commit-tree", tree, "-p", parent, "-m", f"qa: activity {stamp}", env=env)
+    commit = git("commit-tree", tree, "-p", parent, "-m", f"qa: activity {stamp}{note}", env=env)
     push(forge, [f"{commit}:refs/heads/{branch}"], force=amend)
     print(f"{branch} is now {commit[:12]}")
 
@@ -287,9 +287,9 @@ def activity(forge, args):
     info = existing[branch]
     number = info["number"]
     if args.action == "rerun-ci":
-        # Two pushes: a temporary commit, then the old head again, so workflows run on the canonical head.
+        # Two pushes: a temporary commit, then the old head again, so workflows run on the canonical head only.
         build()
-        add_commit(forge, branch, False)
+        add_commit(forge, branch, False, " [skip ci]")     # only the old head should get runs
         time.sleep(10)
         git("fetch", "--quiet", forge.git_url, f"pull/{number}/head")
         push(forge, [f"{info['head']}:refs/heads/{branch}"])
